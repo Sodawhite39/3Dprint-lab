@@ -1566,10 +1566,10 @@
       ],
       "designSheet": {
         "src": "./images/gyutaro-green-ears.webp",
-        "title": "上弦之陆 · 妓夫太郎 设计原图（V2 绿耳黑衬版）",
-        "spec": "正面 / 侧前 / 背面 · 全绿发壳绿耳 + 炭黑耳衬 + 干净面壳设定",
+        "title": "上弦之陆 · 妓夫太郎 设计原图（V2 绿耳·全身毛绒版）",
+        "spec": "正视图 / 侧视图 / 背面 · 全绿发壳绿耳黑衬 + 全身深灰黑毛绒双腿 + 双血镰",
         "downloadUrl": "./downloads/gyutaro-turnaround.jpg",
-        "downloadSize": "276 KB",
+        "downloadSize": "268 KB",
         "palette": [
           "#74c828",
           "#1f2024",
@@ -1578,13 +1578,44 @@
           "#f1be9d"
         ]
       },
+      "designVersions": [
+        {
+          "id": "v2-full-fur",
+          "short": "V2 全身毛绒",
+          "label": "V2 · 绿耳黑衬 + 全身深灰黑毛绒腿（最新）",
+          "src": "./images/gyutaro-green-ears.webp",
+          "title": "上弦之陆 · 妓夫太郎 三视图（V2 全身毛绒版）",
+          "spec": "正视图 / 侧视图 / 背面 · 绿耳黑衬 + 全身深灰黑毛绒腿 + 绯红梅紫腰带双血镰",
+          "downloadUrl": "./downloads/gyutaro-turnaround.jpg",
+          "downloadSize": "268 KB",
+          "filename": "上弦之陆-妓夫太郎-V2全身毛绒版-设计三视图.jpg"
+        },
+        {
+          "id": "v1-pants",
+          "short": "V1 绿耳·黑裤",
+          "label": "V1 · 绿耳黑衬 + 墨黑宽裤版（新标准三视图）",
+          "src": "./images/gyutaro-v1-pants.webp",
+          "title": "上弦之陆 · 妓夫太郎 三视图（V1 绿耳黑裤版）",
+          "spec": "正视图 / 侧视图 / 背面 · 绿耳黑衬 + 灰黑毛绒上身 + 墨黑宽裤与双血镰",
+          "downloadUrl": "./downloads/gyutaro-v1-pants.jpg",
+          "downloadSize": "265 KB",
+          "filename": "上弦之陆-妓夫太郎-V1绿耳黑裤版-设计三视图.jpg"
+        }
+      ],
       "finishedPhotos": [
         {
-          "id": "green-render",
-          "title": "全绿发 · 绿耳黑衬版（V2 设计定稿）",
+          "id": "green-fur",
+          "title": "V2 绿耳黑衬 · 全身毛绒腿版（最新三视图）",
           "edition": "全绿发 · 绿耳黑衬",
           "src": "./images/gyutaro-green-ears.webp",
-          "desc": "高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。"
+          "desc": "全身连贯深灰黑毛绒双腿设计，与 LABUBU 怪兽系列比例高度统一。"
+        },
+        {
+          "id": "green-pants",
+          "title": "V1 绿耳黑衬 · 墨黑宽裤版（标准三视图）",
+          "edition": "全绿发 · 绿耳黑衬",
+          "src": "./images/gyutaro-v1-pants.webp",
+          "desc": "高饱和嫩绿发壳配炭黑内耳、墨黑宽裤与血纹双镰，与 V2.1 3D 实模一致。"
         },
         {
           "id": "v21-render",
@@ -1642,19 +1673,33 @@
           "desc": "29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览"
         },
         {
-          "title": "高清设计原图三视图（V2 绿耳黑衬版）",
+          "title": "高清设计原图三视图（V2 全身毛绒版 · 最新）",
           "format": "JPG",
-          "size": "276 KB",
+          "size": "268 KB",
           "url": "./downloads/gyutaro-turnaround.jpg",
-          "filename": "上弦之陆-妓夫太郎-V2绿耳黑衬版-设计三视图.jpg",
-          "desc": "正/侧前/背三视角高分辨率 V2 定稿设计图"
+          "filename": "上弦之陆-妓夫太郎-V2全身毛绒版-设计三视图.jpg",
+          "desc": "正/侧/背标准三视角高分辨率全身毛绒腿设计图"
+        },
+        {
+          "title": "高清设计原图三视图（V1 绿耳黑裤版）",
+          "format": "JPG",
+          "size": "265 KB",
+          "url": "./downloads/gyutaro-v1-pants.jpg",
+          "filename": "上弦之陆-妓夫太郎-V1绿耳黑裤版-设计三视图.jpg",
+          "desc": "正/侧/背标准三视角高分辨率黑裤版设计图"
         }
       ],
       "gallery": [
         {
-          "id": "turn",
-          "title": "妓夫太郎 V2 · 全绿发绿耳黑衬版",
+          "id": "turn-v2",
+          "title": "妓夫太郎 V2 · 绿耳全身毛绒版",
           "src": "./images/gyutaro-green-ears.webp",
+          "kind": "turnaround"
+        },
+        {
+          "id": "turn-v1",
+          "title": "妓夫太郎 V1 · 绿耳黑裤版",
+          "src": "./images/gyutaro-v1-pants.webp",
           "kind": "turnaround"
         },
         {
@@ -3419,40 +3464,62 @@
       ],
       "designSheet": {
         "src": "./images/tanjiro-turnaround.webp",
-        "title": "LABUBU × 灶门炭治郎 3D 建模三视图（V2 毛绒胸版）",
-        "spec": "正视图 / 侧视图 / 背面 · 米黄毛绒内胸 + 绿黑市松格羽织 + 花札耳坠",
+        "title": "LABUBU × 灶门炭治郎 3D 建模三视图（V4 酒红全毛版）",
+        "spec": "正视图 / 侧视图 / 背面 · 全身酒红毛绒 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪",
         "downloadUrl": "./downloads/tanjiro-turnaround.jpg",
-        "downloadSize": "222 KB",
+        "downloadSize": "227 KB",
         "palette": [
           "#208462",
           "#702e39",
-          "#e2cfa8",
           "#1d2023",
+          "#f2f0ea",
           "#b6242d"
         ]
       },
       "designVersions": [
         {
-          "id": "v2-fur",
-          "short": "V2 毛绒胸版",
-          "label": "V2 · LABUBU 毛绒胸口版（最新）",
+          "id": "v4-burgundy-fur",
+          "short": "V4 酒红全毛",
+          "label": "V4 · 全身酒红毛绒 + 银扣白腰带 + 怪兽脚爪（最新）",
           "src": "./images/tanjiro-turnaround.webp",
-          "title": "LABUBU × 灶门炭治郎 3D 建模三视图（V2 毛绒胸版）",
-          "spec": "正视图 / 侧视图 / 背面 · 米黄毛绒内胸 + 绿黑市松格羽织 + 花札耳坠",
+          "title": "LABUBU × 灶门炭治郎 三视图（V4 酒红全毛版）",
+          "spec": "全身酒红毛绒与发壳一体呼应 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪（最新迭代）",
           "downloadUrl": "./downloads/tanjiro-turnaround.jpg",
+          "downloadSize": "227 KB",
+          "filename": "灶门炭治郎-V4酒红全毛版-设计三视图.jpg"
+        },
+        {
+          "id": "v3-beige-fur",
+          "short": "V3 米黄全毛",
+          "label": "V3 · 全身米黄毛绒 + 银扣白腰带 + 怪兽脚爪",
+          "src": "./images/tanjiro-v3-beige-fur.webp",
+          "title": "LABUBU × 灶门炭治郎 三视图（V3 米黄全毛版）",
+          "spec": "全身米黄毛绒身体与双腿 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪",
+          "downloadUrl": "./downloads/tanjiro-v3-beige-fur.jpg",
+          "downloadSize": "220 KB",
+          "filename": "灶门炭治郎-V3米黄全毛版-设计三视图.jpg"
+        },
+        {
+          "id": "v2-fur-chest",
+          "short": "V2 毛绒胸·黑裤",
+          "label": "V2 · 米黄毛绒内胸 + 墨黑队服裤草履版",
+          "src": "./images/tanjiro-v2-fur-chest.webp",
+          "title": "LABUBU × 灶门炭治郎 三视图（V2 毛绒胸黑裤版）",
+          "spec": "米黄毛绒内胸 + 墨黑队服宽裤与绑腿草履 + 绿黑市松格羽织",
+          "downloadUrl": "./downloads/tanjiro-v2-fur-chest.jpg",
           "downloadSize": "222 KB",
-          "filename": "灶门炭治郎-V2毛绒胸版-高清建模设计三视图.jpg"
+          "filename": "灶门炭治郎-V2毛绒胸黑裤版-设计三视图.jpg"
         },
         {
           "id": "v1-uniform",
-          "short": "V1 队服金扣版",
+          "short": "V1 队服金扣",
           "label": "V1 · 鬼杀队服金扣内衬版",
           "src": "./images/tanjiro-v1-uniform.webp",
-          "title": "LABUBU × 灶门炭治郎 3D 建模三视图（V1 队服金扣版）",
-          "spec": "正视图 / 侧视图 / 背面 · 墨黑队服金扣内衬 + 绿黑市松格羽织 + 花札耳坠",
+          "title": "LABUBU × 灶门炭治郎 三视图（V1 队服金扣版）",
+          "spec": "墨黑鬼杀队立领金扣内衬 + 绿黑市松格羽织 + 花札耳坠（对应 V5 3D 实模）",
           "downloadUrl": "./downloads/tanjiro-v1-uniform.jpg",
           "downloadSize": "237 KB",
-          "filename": "灶门炭治郎-V1队服金扣版-高清建模设计三视图.jpg"
+          "filename": "灶门炭治郎-V1队服金扣版-设计三视图.jpg"
         }
       ],
       "finishedPhotos": [
@@ -3464,11 +3531,25 @@
           "desc": "肤色浮雕眉骨 + 11 色 PLA 分色直出，呈现细腻手工潮玩质感。"
         },
         {
-          "id": "orig-v2",
-          "title": "V2 毛绒胸口版设计三视图",
+          "id": "orig-v4",
+          "title": "V4 酒红全毛 + 白腰带版三视图（最新）",
           "edition": "市松正统",
           "src": "./images/tanjiro-turnaround.webp",
-          "desc": "最新 LABUBU 毛绒内胸造型定稿，与善逸/伊之助/童磨系列风格统一。"
+          "desc": "全身酒红毛绒与发色一体呼应，配银扣白腰带与怪兽脚爪。"
+        },
+        {
+          "id": "orig-v3",
+          "title": "V3 米黄全毛 + 白腰带版三视图",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-v3-beige-fur.webp",
+          "desc": "全身米黄毛绒身体双腿配银扣白腰带，纯正 LABUBU 潮玩质感。"
+        },
+        {
+          "id": "orig-v2",
+          "title": "V2 毛绒胸口 + 黑裤草履版三视图",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-v2-fur-chest.webp",
+          "desc": "米黄毛绒内胸衔接墨黑队服宽裤与日式草履。"
         },
         {
           "id": "orig-v1",
@@ -3547,32 +3628,60 @@
           "desc": "35 个独立分件彩模，兼容 Blender / Web / 手机端查看"
         },
         {
-          "title": "高清建模设计三视图（V2 毛绒胸版）",
+          "title": "高清设计三视图（V4 酒红全毛版 · 最新）",
           "format": "JPG",
-          "size": "222 KB",
+          "size": "227 KB",
           "url": "./downloads/tanjiro-turnaround.jpg",
-          "filename": "灶门炭治郎-V2毛绒胸版-高清建模设计三视图.jpg",
-          "desc": "最新 LABUBU 毛绒内胸正/侧/背高分辨率三视图"
+          "filename": "灶门炭治郎-V4酒红全毛版-设计三视图.jpg",
+          "desc": "全身酒红毛绒 + 银扣白腰带最新迭代原图"
         },
         {
-          "title": "高清建模设计三视图（V1 队服金扣版）",
+          "title": "高清设计三视图（V3 米黄全毛版）",
+          "format": "JPG",
+          "size": "220 KB",
+          "url": "./downloads/tanjiro-v3-beige-fur.jpg",
+          "filename": "灶门炭治郎-V3米黄全毛版-设计三视图.jpg",
+          "desc": "全身米黄毛绒 + 银扣白腰带迭代原图"
+        },
+        {
+          "title": "高清设计三视图（V2 毛绒胸黑裤版）",
+          "format": "JPG",
+          "size": "222 KB",
+          "url": "./downloads/tanjiro-v2-fur-chest.jpg",
+          "filename": "灶门炭治郎-V2毛绒胸黑裤版-设计三视图.jpg",
+          "desc": "米黄毛绒内胸 + 墨黑队服裤草履版原图"
+        },
+        {
+          "title": "高清设计三视图（V1 队服金扣版）",
           "format": "JPG",
           "size": "237 KB",
           "url": "./downloads/tanjiro-v1-uniform.jpg",
-          "filename": "灶门炭治郎-V1队服金扣版-高清建模设计三视图.jpg",
-          "desc": "初代墨黑队服金扣内衬高分辨率三视图原稿"
+          "filename": "灶门炭治郎-V1队服金扣版-设计三视图.jpg",
+          "desc": "初代墨黑队服金扣内衬三视图原稿"
         }
       ],
       "gallery": [
         {
-          "id": "turn",
-          "title": "炭治郎 V2 · 毛绒胸口版三视图",
+          "id": "turn-v4",
+          "title": "炭治郎 V4 · 酒红全毛版",
           "src": "./images/tanjiro-turnaround.webp",
           "kind": "turnaround"
         },
         {
+          "id": "turn-v3",
+          "title": "炭治郎 V3 · 米黄全毛版",
+          "src": "./images/tanjiro-v3-beige-fur.webp",
+          "kind": "turnaround"
+        },
+        {
+          "id": "turn-v2",
+          "title": "炭治郎 V2 · 毛绒胸黑裤版",
+          "src": "./images/tanjiro-v2-fur-chest.webp",
+          "kind": "turnaround"
+        },
+        {
           "id": "turn-v1",
-          "title": "炭治郎 V1 · 队服金扣版三视图",
+          "title": "炭治郎 V1 · 队服金扣版",
           "src": "./images/tanjiro-v1-uniform.webp",
           "kind": "turnaround"
         },

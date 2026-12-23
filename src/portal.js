@@ -38,7 +38,7 @@ export class PortalController {
         ? (ch.finishedPhotos?.[0]?.src || ch.designSheet.src)
         : ch.designSheet.src;
       const card = document.createElement('article');
-      card.className = 'hero-card';
+      card.className = 'hero-card ' + (ch.has3D ? 'span-3' : 'span-2');
       card.style.setProperty('--card-accent', ch.accent);
       card.innerHTML = `
         <div class="hero-card-media">
@@ -67,8 +67,9 @@ export class PortalController {
     for (const ch of this.catalog.characters) {
       const ds = ch.designSheet;
       const card = document.createElement('article');
-      card.className = 'design-card';
+      card.className = 'design-card ' + (ch.has3D ? 'span-3' : 'span-2');
       card.style.setProperty('--card-accent', ch.accent);
+      const dlFilename = `${ch.rankLabel}-${ch.name}-高清设计原图.jpg`;
       card.innerHTML = `
         <div class="design-media" data-zoom-char="${ch.id}">
           <img src="${ds.src}" alt="${ds.title}">
@@ -87,7 +88,7 @@ export class PortalController {
           <div class="design-actions">
             <button type="button" class="act-primary" data-act="zoom">看原图</button>
             <button type="button" data-act="studio">${ch.has3D ? '3D 对照' : '标尺检视'}</button>
-            <a href="${ds.downloadUrl}" download>下载 (${ds.downloadSize})</a>
+            <a href="${ds.downloadUrl}" download="${dlFilename}">下载 (${ds.downloadSize})</a>
           </div>
         </div>
       `;
@@ -282,6 +283,7 @@ export class PortalController {
       tanjiro: '灶门炭治郎 (V5 内耳分件版)',
       akaza: '上弦之叁 · 猗窝座 (预约 3D 建模/打印)',
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
+      zenitsu: '我妻善逸 (预约 3D 建模/打印)',
     };
     if (map[charId]) $('#cfChar').value = map[charId];
     if (colorwayName) $('#cfColorway').value = colorwayName;

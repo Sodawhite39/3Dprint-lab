@@ -342,11 +342,13 @@ SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc
 SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1_1798005559785.jpg'
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
+SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
 img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
+img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -413,6 +415,7 @@ dl_tan_bom, sz_tan_bom = build_zip(
 dl_tan_img, sz_tan_img = stage_download_file(SRC_TANJIRO, 'tanjiro-turnaround.jpg')
 dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg')
 dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
+dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -720,6 +723,47 @@ catalog = {
             ],
             'gallery': [
                 {'id': 'turn', 'title': 'LABUBU × 祢豆子 3D 建模三视图', 'src': img_nezuko, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'zenitsu',
+            'faction': 'slayer',
+            'rankKanji': '善',
+            'rankLabel': '鬼杀队',
+            'name': '我妻善逸',
+            'enName': 'ZENITSU AGATSUMA',
+            'subtitle': '雷之呼吸 · 霹雳一闪 · 鳞纹羽织与雷纹日轮刀',
+            'tagline': '明黄炽橙方尾短发 · 三角鳞纹羽织 · 黑身金雷纹日轮刀三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#f5c238',
+            'accent2': '#ef7d22',
+            'sizeMm': [114.0, 160.0, 76.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 16 盘', 'colors': 8, 'weight': '预计 225 g', 'time': '可预约加急建模'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '明黄渐变炽橙方尾发壳', 'detail': '双层块状发梢天然适配双色分区，搭配橙尖明黄兔耳与樱粉耳衬。'},
+                {'title': '白三角鳞纹黄橙羽织', 'detail': '羽织表面浮雕白色等边三角鳞纹，与米金毛绒内身独立分件插接。'},
+                {'title': '雷之呼吸 · 金雷纹日轮刀', 'detail': '墨黑刀身镶嵌贯穿金雷纹，配四瓣白底金边刀镡与白绫缠柄。'},
+            ],
+            'designSheet': {
+                'src': img_zenitsu,
+                'title': 'LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 黄橙方尾短发 + 三角鳞纹羽织 + 金雷纹日轮刀',
+                'downloadUrl': dl_zen_img,
+                'downloadSize': sz_zen_img,
+                'palette': ['#f5cc38', '#ef7d22', '#e8d0a0', '#1d2024', '#ffffff'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）', 'edition': '雷之呼吸标准配色', 'src': img_zenitsu, 'desc': '已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_zen_img, 'url': dl_zen_img, 'filename': '鬼杀队-我妻善逸-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 我妻善逸 3D 建模三视图', 'src': img_zenitsu, 'kind': 'turnaround'},
             ],
         },
     ],

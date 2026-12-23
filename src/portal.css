@@ -243,12 +243,19 @@ body.paper-mode .hero-copy h1 em {
   color: var(--ink-dim);
 }
 
-/* Hero Right 3-Character Card Showcase (Balanced Wide Top + Dual Bottom) */
+/* Hero Right 5-Character Card Showcase (Top 2 Wide 3D + Bottom 3 Balanced 2D) */
 .hero-showcase {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
 }
+.hero-card.span-3 { grid-column: span 3; }
+.hero-card.span-2 { grid-column: span 2; }
+.hero-card.span-2 .hero-card-media { aspect-ratio: 4 / 3; padding: 6px; }
+.hero-card.span-2 .hero-card-body { padding: 10px 11px; }
+.hero-card.span-2 .hero-card-body b { font-size: 13.5px; }
+.hero-card.span-2 .hero-card-body span { font-size: 10.5px; }
+.hero-card.span-2 .hero-card-pill { display: none; }
 .hero-card {
   position: relative;
   border-radius: 20px;
@@ -400,11 +407,21 @@ body.paper-mode .hero-copy h1 em {
   color: var(--ink-dim);
 }
 
-/* ===== Section 2: Design Originals Gallery (Balanced 2x2 Grid for 4 Sheets) ===== */
+/* ===== Section 2: Design Originals Gallery (Balanced 2 Top + 3 Bottom Grid) ===== */
 .design-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 20px;
+}
+.design-card.span-3 { grid-column: span 3; }
+.design-card.span-2 { grid-column: span 2; }
+.design-card.span-2 .design-body { padding: 15px 16px; }
+.design-card.span-2 .design-actions { gap: 6px; }
+.design-card.span-2 .design-actions button,
+.design-card.span-2 .design-actions a {
+  font-size: 11.5px;
+  padding: 0 6px;
+  white-space: nowrap;
 }
 .design-card {
   border-radius: 22px;
@@ -464,6 +481,9 @@ body.paper-mode .hero-copy h1 em {
   font-size: 11.5px;
   color: var(--card-accent, var(--gold));
   font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .design-swatches {
   display: flex;
@@ -1185,12 +1205,14 @@ body.paper-mode #siteFooter { background: rgba(235, 232, 224, 0.5); }
 @media (max-width: 1040px) {
   .hero-grid, .studio-cards, .print-workbench, .custom-grid { grid-template-columns: 1fr; }
   .design-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .design-card.span-3, .design-card.span-2 { grid-column: span 1; }
   .workflow-ribbon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-links { display: none; }
 }
 @media (max-width: 680px) {
   .design-grid, .hero-metrics, .workflow-ribbon, .form-row-2, .dl-stats-grid, .edition-grid { grid-template-columns: 1fr; }
-  .hero-showcase { grid-template-columns: 1fr; grid-template-rows: auto; }
+  .hero-showcase { grid-template-columns: 1fr; }
+  .hero-card.span-3, .hero-card.span-2 { grid-column: span 1; }
   .hero-card.featured { grid-row: auto; }
   .studio-card { grid-template-columns: 1fr; }
 }

@@ -3577,6 +3577,98 @@
           "kind": "turnaround"
         }
       ]
+    },
+    {
+      "id": "zenitsu",
+      "faction": "slayer",
+      "rankKanji": "善",
+      "rankLabel": "鬼杀队",
+      "name": "我妻善逸",
+      "enName": "ZENITSU AGATSUMA",
+      "subtitle": "雷之呼吸 · 霹雳一闪 · 鳞纹羽织与雷纹日轮刀",
+      "tagline": "明黄炽橙方尾短发 · 三角鳞纹羽织 · 黑身金雷纹日轮刀三视图",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#f5c238",
+      "accent2": "#ef7d22",
+      "sizeMm": [
+        114.0,
+        160.0,
+        76.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 16 盘",
+        "colors": 8,
+        "weight": "预计 225 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "明黄渐变炽橙方尾发壳",
+          "detail": "双层块状发梢天然适配双色分区，搭配橙尖明黄兔耳与樱粉耳衬。"
+        },
+        {
+          "title": "白三角鳞纹黄橙羽织",
+          "detail": "羽织表面浮雕白色等边三角鳞纹，与米金毛绒内身独立分件插接。"
+        },
+        {
+          "title": "雷之呼吸 · 金雷纹日轮刀",
+          "detail": "墨黑刀身镶嵌贯穿金雷纹，配四瓣白底金边刀镡与白绫缠柄。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/zenitsu-turnaround.webp",
+        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 黄橙方尾短发 + 三角鳞纹羽织 + 金雷纹日轮刀",
+        "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
+        "downloadSize": "231 KB",
+        "palette": [
+          "#f5cc38",
+          "#ef7d22",
+          "#e8d0a0",
+          "#1d2024",
+          "#ffffff"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）",
+          "edition": "雷之呼吸标准配色",
+          "src": "./images/zenitsu-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "231 KB",
+          "url": "./downloads/zenitsu-turnaround.jpg",
+          "filename": "鬼杀队-我妻善逸-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 我妻善逸 3D 建模三视图",
+          "src": "./images/zenitsu-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
     }
   ]
 }

@@ -341,7 +341,6 @@ def parse_parts_and_plates(glb_meta: dict, parts_csv: str, plates_csv: str, colo
 SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_0_1798005559785.jpg'
 SRC_TANJIRO_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1_1798005559785.jpg'
 SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028489072.jpg'
-SRC_GYUTARO_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798004109178.jpg'
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
 SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
@@ -352,11 +351,11 @@ SRC_DOUMA_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2
 SRC_DOUMA_V2 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029114074.jpg'
 SRC_DOUMA_V3 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029595143.jpg'
 SRC_DOUMA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029597398.jpg'
+SRC_GYOKKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031087712.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro_v1 = copy_img(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
-img_gyutaro_v1 = copy_img(SRC_GYUTARO_V1, 'gyutaro-v1-black-ears.webp')
 img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
@@ -367,6 +366,7 @@ img_douma_v1 = copy_img(SRC_DOUMA_V1, 'douma-v1-hakama.webp')
 img_douma_v2 = copy_img(SRC_DOUMA_V2, 'douma-v2-hakama-refined.webp')
 img_douma_v3 = copy_img(SRC_DOUMA_V3, 'douma-v3-fur-belt.webp')
 img_douma = copy_img(SRC_DOUMA, 'douma-turnaround.webp')
+img_gyokko = copy_img(SRC_GYOKKO, 'gyokko-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -403,7 +403,6 @@ dl_gyu_bom, sz_gyu_bom = build_zip(
     ]
 )
 dl_gyu_img, sz_gyu_img = stage_download_file(SRC_GYUTARO, 'gyutaro-turnaround.jpg')
-dl_gyu_img_v1, sz_gyu_img_v1 = stage_download_file(SRC_GYUTARO_V1, 'gyutaro-v1-black-ears.jpg')
 
 dl_tan_pdf, sz_tan_pdf = stage_download_file(
     '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/X2D_160mm_炭治郎_内耳与侧耳分件版_插销装配图册.pdf',
@@ -443,6 +442,7 @@ dl_dou_img, sz_dou_img = stage_download_file(SRC_DOUMA, 'douma-turnaround.jpg')
 dl_dou_img_v3, sz_dou_img_v3 = stage_download_file(SRC_DOUMA_V3, 'douma-v3-fur-belt.jpg')
 dl_dou_img_v2, sz_dou_img_v2 = stage_download_file(SRC_DOUMA_V2, 'douma-v2-hakama-refined.jpg')
 dl_dou_img_v1, sz_dou_img_v1 = stage_download_file(SRC_DOUMA_V1, 'douma-v1-hakama.jpg')
+dl_gyo_img, sz_gyo_img = stage_download_file(SRC_GYOKKO, 'gyokko-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -553,11 +553,11 @@ catalog = {
             'name': '鬼灭之刃 × LABUBU 精密分色实验线',
             'enName': 'DEMON SLAYER × LABUBU CRAFT LAB',
             'subtitle': '验证 29–35 件实心插销免胶免手涂多色结构工艺',
-            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 8 款高清三视图供工艺交流。',
+            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 9 款高清三视图供工艺交流。',
             'accent': '#2c8c5e',
             'accent2': '#c94a3d',
             'highlights': ['工艺演示 · 开源交流', '29–35 件插销分色', '网页 3D 拆解验货样机', 'PDF + 3MF 图纸直下'],
-            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '8 款三视图档案开放检视'],
+            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '9 款三视图档案开放检视'],
         },
         {
             'id': 'pokemon-life',
@@ -665,33 +665,8 @@ catalog = {
                 'downloadSize': sz_gyu_img,
                 'palette': ['#74c828', '#1f2024', '#d4262a', '#713649', '#f1be9d'],
             },
-            'designVersions': [
-                {
-                    'id': 'v2-green-ears',
-                    'short': 'V2 绿耳黑衬版',
-                    'label': 'V2 · 全绿发绿耳黑衬版（定稿）',
-                    'src': img_gyutaro,
-                    'title': '上弦之陆 · 妓夫太郎 设计原图（V2 全绿发绿耳版）',
-                    'spec': '正面 / 侧前 / 背面 · 全绿发壳绿耳 + 炭黑耳衬 + 干净面壳设定',
-                    'downloadUrl': dl_gyu_img,
-                    'downloadSize': sz_gyu_img,
-                    'filename': '上弦之陆-妓夫太郎-V2绿耳黑衬版-设计三视图.jpg',
-                },
-                {
-                    'id': 'v1-black-ears',
-                    'short': 'V1 黑耳绿衬版',
-                    'label': 'V1 · 黑耳绿衬斑纹初版',
-                    'src': img_gyutaro_v1,
-                    'title': '上弦之陆 · 妓夫太郎 设计原图（V1 黑耳绿衬斑纹版）',
-                    'spec': '正面 / 侧前 / 背面 · 炭黑双耳绿耳衬 + 额头与两颊血斑纹初版设定',
-                    'downloadUrl': dl_gyu_img_v1,
-                    'downloadSize': sz_gyu_img_v1,
-                    'filename': '上弦之陆-妓夫太郎-V1黑耳绿衬版-设计三视图.jpg',
-                },
-            ],
             'finishedPhotos': [
                 {'id': 'green-render', 'title': '全绿发 · 绿耳黑衬版（V2 设计定稿）', 'edition': '全绿发 · 绿耳黑衬', 'src': img_gyutaro, 'desc': '高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。'},
-                {'id': 'v1-orig',      'title': '黑耳绿衬 · 面部斑纹版（V1 原图归档）', 'edition': '黑绿挑染 · 粉耳原版', 'src': img_gyutaro_v1, 'desc': '早期炭黑外耳配嫩绿耳衬与面部散斑方案，保留完整版本对比。'},
                 {'id': 'v21-render',   'title': 'V2.1 黑绿挑染 · 粉耳标准成品', 'edition': '黑绿挑染 · 粉耳原版', 'src': gyu_prod_3view, 'desc': '拓竹 X2D 双喷头直出 12 盘多色 PLA 分区渲染效果。'},
                 {'id': 'face-diff',    'title': 'V2.1 面部精修微距对比', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_face, 'desc': '移除额头与两颊散斑，保留干净肤色面壳、鼻梁黑纹与九齿笑线。'},
                 {'id': 'pegs-check',   'title': '颈肩实心方块插销结构预览', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_pegs, 'desc': '含 00 盘三档尺寸试配销，先试手感再印大件，免胶稳固承托双镰。'},
@@ -702,13 +677,11 @@ catalog = {
                 {'title': '逐盘装料表与逐件壁厚清单', 'format': 'CSV ZIP', 'size': sz_gyu_bom, 'url': dl_gyu_bom, 'filename': '上弦之陆-妓夫太郎-V2.1-装料表与壁厚清单.zip', 'desc': '耗材克重估算、打印时长、填充与每件最薄壁厚抽样数据'},
                 {'title': '轻量化 3D 预览彩模（GLB）', 'format': 'GLB', 'size': gyu_glb_sz, 'url': './models/gyutaro-v2.1.glb', 'filename': '上弦之陆-妓夫太郎-V2.1-3D彩模.glb', 'desc': '29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览'},
                 {'title': '高清设计原图三视图（V2 绿耳黑衬版）', 'format': 'JPG', 'size': sz_gyu_img, 'url': dl_gyu_img, 'filename': '上弦之陆-妓夫太郎-V2绿耳黑衬版-设计三视图.jpg', 'desc': '正/侧前/背三视角高分辨率 V2 定稿设计图'},
-                {'title': '高清设计原图三视图（V1 黑耳绿衬斑纹版）', 'format': 'JPG', 'size': sz_gyu_img_v1, 'url': dl_gyu_img_v1, 'filename': '上弦之陆-妓夫太郎-V1黑耳绿衬版-设计三视图.jpg', 'desc': '早期炭黑双耳、绿耳衬与面部斑纹初版设计原图归档'},
             ],
             'gallery': [
-                {'id': 'turn',    'title': '妓夫太郎 V2 · 全绿发绿耳黑衬版', 'src': img_gyutaro, 'kind': 'turnaround'},
-                {'id': 'turn-v1', 'title': '妓夫太郎 V1 · 黑耳绿衬斑纹版', 'src': img_gyutaro_v1, 'kind': 'turnaround'},
-                {'id': 'prod',    'title': 'V2.1 工程分色三面预览', 'src': gyu_prod_3view, 'kind': 'render'},
-                {'id': 'face',    'title': 'V2.1 面部微调对比图', 'src': gyu_prod_face, 'kind': 'diff'},
+                {'id': 'turn', 'title': '妓夫太郎 V2 · 全绿发绿耳黑衬版', 'src': img_gyutaro, 'kind': 'turnaround'},
+                {'id': 'prod', 'title': 'V2.1 工程分色三面预览', 'src': gyu_prod_3view, 'kind': 'render'},
+                {'id': 'face', 'title': 'V2.1 面部微调对比图', 'src': gyu_prod_face, 'kind': 'diff'},
             ],
         },
         {
@@ -997,6 +970,49 @@ catalog = {
             ],
             'gallery': [
                 {'id': 'turn', 'title': 'LABUBU × 猗窝座 3D 建模三视图', 'src': img_akaza, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'gyokko',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
+            'faction': 'upper',
+            'rankKanji': '伍',
+            'rankLabel': '上弦之伍',
+            'name': '玉壶',
+            'enName': 'GYOKKO',
+            'subtitle': '血鬼术 · 水狱钵 · 青绿鱼鳍与青花瓷玉壶三视图',
+            'tagline': '蔚蓝碧青尖刺发壳与侧鱼鳍 · 鎏金字瞳 · 紫纹腰裙与青花瓷壶水球三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#2689c8',
+            'accent2': '#42b8a8',
+            'sizeMm': [136.0, 160.0, 82.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 17 盘', 'colors': 9, 'weight': '预计 250 g', 'time': '工艺三视图已定稿'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '海蓝碧青挑染发壳 × 两侧透明感鱼鳍', 'detail': '波浪卷毛发壳带碧青尖刺与耳尖渐变，两侧向外舒展薄翼鱼鳍，独立插槽装配。'},
+                {'title': '上弦伍金瞳 × 紫波浪云领与褶裙', 'detail': '双瞳刻「上弦」「伍」配眉间紫点，肩部深蓝金边海浪披领衔接紫裙与金结腰带。'},
+                {'title': '右托蓝水球 × 左抱青花瓷波纹玉壶', 'detail': '白爪右手稳托珠光水球，左手怀抱白底青花海浪纹圆腹瓷壶，配件可拆卸展示。'},
+            ],
+            'designSheet': {
+                'src': img_gyokko,
+                'title': 'LABUBU × 上弦之伍 · 玉壶 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 海蓝碧青发壳鱼鳍 + 紫纹腰裙 + 青花瓷玉壶与水球',
+                'downloadUrl': dl_gyo_img,
+                'downloadSize': sz_gyo_img,
+                'palette': ['#2c7ec4', '#55c4b0', '#583482', '#d7a846', '#eef2f5'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '上弦之伍 · 玉壶 设计原画三视图（3D 建模中）', 'edition': '水狱钵青花瓷标准配色', 'src': img_gyokko, 'desc': '已完成高清三视图定稿，支持免费下载原图与结构参考检视。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_gyo_img, 'url': dl_gyo_img, 'filename': '上弦之伍-玉壶-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 玉壶 3D 建模三视图', 'src': img_gyokko, 'kind': 'turnaround'},
             ],
         },
         {

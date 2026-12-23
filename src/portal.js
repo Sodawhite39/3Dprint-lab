@@ -333,7 +333,7 @@ export class PortalController {
                 </button>
               `;
             }).join('')}
-            ${items.length % 4 !== 0 ? `<button type="button" class="series-mini-thumb series-mini-more" data-s-filter-more="${ser.id}"><b>+${items.length}</b><span>查看全部原图</span></button>` : ''}
+            ${items.length % 4 !== 0 ? `<button type="button" class="series-mini-thumb series-mini-more" style="grid-column: span ${4 - (items.length % 4)}; aspect-ratio: auto;" data-s-filter-more="${ser.id}"><b>共 ${items.length} 款三视图档案</b><span>点击筛选浏览全部高清原图 →</span></button>` : ''}
           </div>
         `;
 
@@ -745,6 +745,7 @@ export class PortalController {
       kokushibo: '上弦之壹 · 黑死牟（三视图参考）',
       douma: '上弦之贰 · 童磨（三视图参考）',
       akaza: '上弦之叁 · 猗窝座 (预约 3D 建模/打印)',
+      gyokko: '上弦之伍 · 玉壶（三视图参考）',
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',
       inosuke: '嘴平伊之助 (预约 3D 建模/打印)',

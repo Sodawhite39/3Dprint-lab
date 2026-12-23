@@ -4317,42 +4317,87 @@
       ],
       "designSheet": {
         "src": "./images/zenitsu-turnaround.webp",
-        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿",
-        "spec": "正视图 / 侧视图 / 背面 · 黄橙方尾短发 + 三角鳞纹羽织 + 金雷纹日轮刀",
+        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图（V2 金毛白腰带版）",
+        "spec": "正视图 / 侧视图 / 背面 · 亮金橙渐变毛绒身 + 鬼杀队银扣白腰带 + 金雷纹日轮刀",
         "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
         "downloadSize": "231 KB",
         "palette": [
           "#f5cc38",
           "#ef7d22",
-          "#e8d0a0",
+          "#e8a23e",
           "#1d2024",
           "#ffffff"
         ]
       },
+      "designVersions": [
+        {
+          "id": "v2-gold-belt",
+          "short": "V2 金毛·白腰带",
+          "label": "V2 · 亮金橙毛绒身 + 鬼杀队银扣白腰带（最新）",
+          "src": "./images/zenitsu-turnaround.webp",
+          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V2 金毛白腰带版）",
+          "spec": "亮金橙渐变毛绒内身 + 鬼杀队银扣白腰带 + 黑色指尖与金雷纹日轮刀（最新迭代）",
+          "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
+          "downloadSize": "231 KB",
+          "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg"
+        },
+        {
+          "id": "v1-beige-fur",
+          "short": "V1 浅米毛绒",
+          "label": "V1 · 浅米金毛绒无腰带初版",
+          "src": "./images/zenitsu-v1-beige-fur.webp",
+          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V1 浅米毛绒版）",
+          "spec": "明黄炽橙方尾短发 + 三角鳞纹羽织 + 浅米金毛绒内身初版归档",
+          "downloadUrl": "./downloads/zenitsu-v1-beige-fur.jpg",
+          "downloadSize": "231 KB",
+          "filename": "鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg"
+        }
+      ],
       "finishedPhotos": [
         {
-          "id": "turn",
-          "title": "鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）",
+          "id": "turn-v2",
+          "title": "我妻善逸 V2 · 亮金毛绒 + 鬼杀队白腰带版（最新）",
           "edition": "雷之呼吸标准配色",
           "src": "./images/zenitsu-turnaround.webp",
-          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+          "desc": "升级亮金橙渐变毛绒身体并新增银扣白腰带，与整体系列质感统一。"
+        },
+        {
+          "id": "turn-v1",
+          "title": "我妻善逸 V1 · 浅米毛绒初版归档",
+          "edition": "雷之呼吸标准配色",
+          "src": "./images/zenitsu-v1-beige-fur.webp",
+          "desc": "初版浅米金毛绒无腰带设计原稿完整留存，便于两版细节对比。"
         }
       ],
       "downloads": [
         {
-          "title": "高清建模设计三视图原稿",
+          "title": "高清建模设计三视图（V2 金毛白腰带版 · 最新）",
           "format": "JPG",
           "size": "231 KB",
           "url": "./downloads/zenitsu-turnaround.jpg",
-          "filename": "鬼杀队-我妻善逸-高清建模设计三视图.jpg",
-          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+          "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率 V2 亮金毛绒 + 银扣白腰带迭代原图"
+        },
+        {
+          "title": "高清建模设计三视图（V1 浅米毛绒初版）",
+          "format": "JPG",
+          "size": "231 KB",
+          "url": "./downloads/zenitsu-v1-beige-fur.jpg",
+          "filename": "鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg",
+          "desc": "正/侧/背三视角浅米毛绒初版原稿留存"
         }
       ],
       "gallery": [
         {
-          "id": "turn",
-          "title": "LABUBU × 我妻善逸 3D 建模三视图",
+          "id": "turn-v2",
+          "title": "我妻善逸 V2 · 金毛白腰带版",
           "src": "./images/zenitsu-turnaround.webp",
+          "kind": "turnaround"
+        },
+        {
+          "id": "turn-v1",
+          "title": "我妻善逸 V1 · 浅米毛绒版",
+          "src": "./images/zenitsu-v1-beige-fur.webp",
           "kind": "turnaround"
         }
       ]

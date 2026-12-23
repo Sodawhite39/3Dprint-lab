@@ -4317,27 +4317,38 @@
       ],
       "designSheet": {
         "src": "./images/zenitsu-turnaround.webp",
-        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图（V2 金毛白腰带版）",
-        "spec": "正视图 / 侧视图 / 背面 · 亮金橙渐变毛绒身 + 鬼杀队银扣白腰带 + 金雷纹日轮刀",
+        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图（V3 队服金扣版）",
+        "spec": "正视图 / 侧视图 / 背面 · 墨黑鬼杀队立领金扣制服 + 白腰带草履 + 金雷纹日轮刀",
         "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
-        "downloadSize": "231 KB",
+        "downloadSize": "237 KB",
         "palette": [
           "#f5cc38",
           "#ef7d22",
-          "#e8a23e",
           "#1d2024",
-          "#ffffff"
+          "#ffffff",
+          "#c7ab88"
         ]
       },
       "designVersions": [
         {
+          "id": "v3-uniform",
+          "short": "V3 队服金扣",
+          "label": "V3 · 鬼杀队立领金扣制服 + 白绑腿草履（最新）",
+          "src": "./images/zenitsu-turnaround.webp",
+          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V3 队服金扣版）",
+          "spec": "墨黑鬼杀队立领金扣制服 + 银扣白腰带 + 白绑腿黄系绳与日式草履（最新迭代）",
+          "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
+          "downloadSize": "237 KB",
+          "filename": "鬼杀队-我妻善逸-V3队服金扣版-设计三视图.jpg"
+        },
+        {
           "id": "v2-gold-belt",
           "short": "V2 金毛·白腰带",
-          "label": "V2 · 亮金橙毛绒身 + 鬼杀队银扣白腰带（最新）",
-          "src": "./images/zenitsu-turnaround.webp",
+          "label": "V2 · 亮金橙毛绒身 + 鬼杀队银扣白腰带",
+          "src": "./images/zenitsu-v2-gold-belt.webp",
           "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V2 金毛白腰带版）",
-          "spec": "亮金橙渐变毛绒内身 + 鬼杀队银扣白腰带 + 黑色指尖与金雷纹日轮刀（最新迭代）",
-          "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
+          "spec": "亮金橙渐变毛绒内身 + 鬼杀队银扣白腰带 + 黑色指尖与金雷纹日轮刀",
+          "downloadUrl": "./downloads/zenitsu-v2-gold-belt.jpg",
           "downloadSize": "231 KB",
           "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg"
         },
@@ -4355,28 +4366,43 @@
       ],
       "finishedPhotos": [
         {
-          "id": "turn-v2",
-          "title": "我妻善逸 V2 · 亮金毛绒 + 鬼杀队白腰带版（最新）",
+          "id": "turn-v3",
+          "title": "我妻善逸 V3 · 鬼杀队立领金扣制服版（最新）",
           "edition": "雷之呼吸标准配色",
           "src": "./images/zenitsu-turnaround.webp",
-          "desc": "升级亮金橙渐变毛绒身体并新增银扣白腰带，与整体系列质感统一。"
+          "desc": "墨黑鬼杀队金扣队服 + 银扣白腰带 + 白色绑腿与日式草履，还原动画正装造型。"
+        },
+        {
+          "id": "turn-v2",
+          "title": "我妻善逸 V2 · 亮金毛绒 + 鬼杀队白腰带版",
+          "edition": "雷之呼吸标准配色",
+          "src": "./images/zenitsu-v2-gold-belt.webp",
+          "desc": "亮金橙渐变毛绒身体配银扣白腰带与怪兽脚爪版本留存。"
         },
         {
           "id": "turn-v1",
           "title": "我妻善逸 V1 · 浅米毛绒初版归档",
           "edition": "雷之呼吸标准配色",
           "src": "./images/zenitsu-v1-beige-fur.webp",
-          "desc": "初版浅米金毛绒无腰带设计原稿完整留存，便于两版细节对比。"
+          "desc": "初版浅米金毛绒无腰带设计原稿完整留存，便于三版细节对比。"
         }
       ],
       "downloads": [
         {
-          "title": "高清建模设计三视图（V2 金毛白腰带版 · 最新）",
+          "title": "高清建模设计三视图（V3 队服金扣版 · 最新）",
+          "format": "JPG",
+          "size": "237 KB",
+          "url": "./downloads/zenitsu-turnaround.jpg",
+          "filename": "鬼杀队-我妻善逸-V3队服金扣版-设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率 V3 鬼杀队立领金扣制服原图"
+        },
+        {
+          "title": "高清建模设计三视图（V2 金毛白腰带版）",
           "format": "JPG",
           "size": "231 KB",
-          "url": "./downloads/zenitsu-turnaround.jpg",
+          "url": "./downloads/zenitsu-v2-gold-belt.jpg",
           "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg",
-          "desc": "正/侧/背三视角高分辨率 V2 亮金毛绒 + 银扣白腰带迭代原图"
+          "desc": "正/侧/背三视角高分辨率 V2 亮金毛绒 + 银扣白腰带原图"
         },
         {
           "title": "高清建模设计三视图（V1 浅米毛绒初版）",
@@ -4389,9 +4415,15 @@
       ],
       "gallery": [
         {
+          "id": "turn-v3",
+          "title": "我妻善逸 V3 · 队服金扣版",
+          "src": "./images/zenitsu-turnaround.webp",
+          "kind": "turnaround"
+        },
+        {
           "id": "turn-v2",
           "title": "我妻善逸 V2 · 金毛白腰带版",
-          "src": "./images/zenitsu-turnaround.webp",
+          "src": "./images/zenitsu-v2-gold-belt.webp",
           "kind": "turnaround"
         },
         {

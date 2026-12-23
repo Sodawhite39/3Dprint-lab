@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 import re
 import shutil
@@ -38,7 +39,8 @@ def copy_img(src: str, dst_name: str, max_dim: int = 2048):
             scale = max_dim / max(w, h)
             im = im.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
         im.save(dst_p, format='WEBP', quality=90, method=5)
-    return f'./images/{dst_name}'
+    h = hashlib.sha256(dst_p.read_bytes()).hexdigest()[:8]
+    return f'./images/{dst_name}?v={h}'
 
 def stage_download_file(src: str, dst_name: str):
     src_p = Path(src)
@@ -46,7 +48,8 @@ def stage_download_file(src: str, dst_name: str):
         raise FileNotFoundError(f'Missing download source: {src}')
     dst_p = DL_DIR / dst_name
     shutil.copy2(src_p, dst_p)
-    return f'./downloads/{dst_name}', fmt_size(dst_p.stat().st_size)
+    h = hashlib.sha256(dst_p.read_bytes()).hexdigest()[:8]
+    return f'./downloads/{dst_name}?v={h}', fmt_size(dst_p.stat().st_size)
 
 def build_zip(dst_name: str, entries: list[tuple[str, str]]):
     dst_p = DL_DIR / dst_name

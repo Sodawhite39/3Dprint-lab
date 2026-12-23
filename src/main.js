@@ -831,7 +831,7 @@ function bindUI() {
 async function boot() {
   document.body.classList.toggle('paper-mode', state.paperMode);
   bindUI();
-  const resp = await fetch('./data/catalog.json');
+  const resp = await fetch(`./data/catalog.json?t=${Date.now()}`, { cache: 'no-store' });
   state.catalog = await resp.json();
 
   portal = new PortalController(state.catalog, {

@@ -343,7 +343,8 @@ SRC_TANJIRO_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions
 SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028489072.jpg'
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
-SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
+SRC_ZENITSU_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
+SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031963623.jpg'
 SRC_INOSUKE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025660452.jpg'
 SRC_SQUIRTLE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025799069.jpg'
 SRC_KOKUSHIBO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028392333.jpg'
@@ -359,6 +360,7 @@ img_tanjiro_v1 = copy_img(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
 img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
+img_zenitsu_v1 = copy_img(SRC_ZENITSU_V1, 'zenitsu-v1-beige-fur.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
 img_inosuke = copy_img(SRC_INOSUKE, 'inosuke-turnaround.webp')
 img_squirtle = copy_img(SRC_SQUIRTLE, 'squirtle-turnaround.webp')
@@ -437,6 +439,7 @@ dl_tan_img_v1, sz_tan_img_v1 = stage_download_file(SRC_TANJIRO_V1, 'tanjiro-v1-u
 dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg')
 dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
 dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
+dl_zen_img_v1, sz_zen_img_v1 = stage_download_file(SRC_ZENITSU_V1, 'zenitsu-v1-beige-fur.jpg')
 dl_ino_img, sz_ino_img = stage_download_file(SRC_INOSUKE, 'inosuke-turnaround.jpg')
 dl_squ_img, sz_squ_img = stage_download_file(SRC_SQUIRTLE, 'squirtle-turnaround.jpg')
 dl_kok_img, sz_kok_img = stage_download_file(SRC_KOKUSHIBO, 'kokushibo-turnaround.jpg')
@@ -1131,20 +1134,47 @@ catalog = {
             ],
             'designSheet': {
                 'src': img_zenitsu,
-                'title': 'LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿',
-                'spec': '正视图 / 侧视图 / 背面 · 黄橙方尾短发 + 三角鳞纹羽织 + 金雷纹日轮刀',
+                'title': 'LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图（V2 金毛白腰带版）',
+                'spec': '正视图 / 侧视图 / 背面 · 亮金橙渐变毛绒身 + 鬼杀队银扣白腰带 + 金雷纹日轮刀',
                 'downloadUrl': dl_zen_img,
                 'downloadSize': sz_zen_img,
-                'palette': ['#f5cc38', '#ef7d22', '#e8d0a0', '#1d2024', '#ffffff'],
+                'palette': ['#f5cc38', '#ef7d22', '#e8a23e', '#1d2024', '#ffffff'],
             },
+            'designVersions': [
+                {
+                    'id': 'v2-gold-belt',
+                    'short': 'V2 金毛·白腰带',
+                    'label': 'V2 · 亮金橙毛绒身 + 鬼杀队银扣白腰带（最新）',
+                    'src': img_zenitsu,
+                    'title': 'LABUBU × 鬼杀队 · 我妻善逸 三视图（V2 金毛白腰带版）',
+                    'spec': '亮金橙渐变毛绒内身 + 鬼杀队银扣白腰带 + 黑色指尖与金雷纹日轮刀（最新迭代）',
+                    'downloadUrl': dl_zen_img,
+                    'downloadSize': sz_zen_img,
+                    'filename': '鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg',
+                },
+                {
+                    'id': 'v1-beige-fur',
+                    'short': 'V1 浅米毛绒',
+                    'label': 'V1 · 浅米金毛绒无腰带初版',
+                    'src': img_zenitsu_v1,
+                    'title': 'LABUBU × 鬼杀队 · 我妻善逸 三视图（V1 浅米毛绒版）',
+                    'spec': '明黄炽橙方尾短发 + 三角鳞纹羽织 + 浅米金毛绒内身初版归档',
+                    'downloadUrl': dl_zen_img_v1,
+                    'downloadSize': sz_zen_img_v1,
+                    'filename': '鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg',
+                },
+            ],
             'finishedPhotos': [
-                {'id': 'turn', 'title': '鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）', 'edition': '雷之呼吸标准配色', 'src': img_zenitsu, 'desc': '已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。'},
+                {'id': 'turn-v2', 'title': '我妻善逸 V2 · 亮金毛绒 + 鬼杀队白腰带版（最新）', 'edition': '雷之呼吸标准配色', 'src': img_zenitsu, 'desc': '升级亮金橙渐变毛绒身体并新增银扣白腰带，与整体系列质感统一。'},
+                {'id': 'turn-v1', 'title': '我妻善逸 V1 · 浅米毛绒初版归档', 'edition': '雷之呼吸标准配色', 'src': img_zenitsu_v1, 'desc': '初版浅米金毛绒无腰带设计原稿完整留存，便于两版细节对比。'},
             ],
             'downloads': [
-                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_zen_img, 'url': dl_zen_img, 'filename': '鬼杀队-我妻善逸-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+                {'title': '高清建模设计三视图（V2 金毛白腰带版 · 最新）', 'format': 'JPG', 'size': sz_zen_img, 'url': dl_zen_img, 'filename': '鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率 V2 亮金毛绒 + 银扣白腰带迭代原图'},
+                {'title': '高清建模设计三视图（V1 浅米毛绒初版）', 'format': 'JPG', 'size': sz_zen_img_v1, 'url': dl_zen_img_v1, 'filename': '鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg', 'desc': '正/侧/背三视角浅米毛绒初版原稿留存'},
             ],
             'gallery': [
-                {'id': 'turn', 'title': 'LABUBU × 我妻善逸 3D 建模三视图', 'src': img_zenitsu, 'kind': 'turnaround'},
+                {'id': 'turn-v2', 'title': '我妻善逸 V2 · 金毛白腰带版', 'src': img_zenitsu, 'kind': 'turnaround'},
+                {'id': 'turn-v1', 'title': '我妻善逸 V1 · 浅米毛绒版', 'src': img_zenitsu_v1, 'kind': 'turnaround'},
             ],
         },
         {

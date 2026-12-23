@@ -282,6 +282,8 @@ body.paper-mode .hero-copy h1 em {
 }
 .mosaic-tile {
   position: relative;
+  min-width: 0;
+  min-height: 0;
   border-radius: 8px;
   overflow: hidden;
   background: #ffffff;
@@ -351,6 +353,12 @@ body.paper-mode .hero-copy h1 em {
   height: 100%;
   display: block;
   color: #181a1f;
+  stroke: none;
+  stroke-width: 0;
+}
+.orig-cad-svg text {
+  stroke: none;
+  font-weight: 600;
 }
 .hero-card.featured {
   grid-column: 1 / -1;

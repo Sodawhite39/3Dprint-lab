@@ -80,7 +80,7 @@ export class TurnaroundViewer2D {
       this.placeholder.hidden = false;
       this.slotKanji.textContent = char.rankKanji;
       this.slotTitle.textContent = `${char.rankLabel} · ${char.name}`;
-      this.slotDesc.textContent = `该席位尚未检出本地三视图或 3D 工程。直接把设计图或 .glb 拖入窗口，即可立即点亮「${char.name}」无限城展台。`;
+      this.slotDesc.textContent = `该席位尚未检出本地三视图或 3D 工程。直接把设计图或 .glb 拖入窗口，即可立即点亮「${char.name}」三维工作台。`;
       this.slotNotes.innerHTML = (char.designNotes || []).map(
         (n) => `<div class="slot-note"><b>${n.title}</b><span>${n.detail}</span></div>`
       ).join('');

@@ -4,6 +4,7 @@ export class PortalController {
   constructor(catalog, callbacks) {
     this.catalog = catalog;
     this.cb = callbacks; // { openStudio(charId, mode?, presetId?), toggleTheme(), showToast(msg), getStudioState() }
+    this.activeSeriesFilter = 'all';
     this.activePrintCharId = catalog.characters[0]?.id || 'gyutaro';
     this.activePhotoIdx = 0;
     this.selectedEdition = {};
@@ -21,6 +22,8 @@ export class PortalController {
     }
 
     this._renderHeroShowcase();
+    this._renderSeriesShowcase();
+    this._renderDesignFilterBar();
     this._renderDesignGrid();
     this._renderStudioCards();
     this._renderPrintTabs();
@@ -30,30 +33,35 @@ export class PortalController {
     this._loadSavedReceipt();
   }
 
+  _seriesOf(ch) {
+    return (this.catalog.series || []).find((s) => s.id === ch.series) || this.catalog.series?.[0];
+  }
+
   _renderHeroShowcase() {
     const host = $('#heroShowcase');
     host.innerHTML = '';
     const chars3D = this.catalog.characters.filter((c) => c.has3D);
-    const chars2D = this.catalog.characters.filter((c) => !c.has3D);
+    const lifeSpotlight = this.catalog.characters.find((c) => c.series === 'pokemon-life');
+    const demon2D = this.catalog.characters.filter((c) => !c.has3D && c.series === 'demon-labubu');
 
-    const appendCard = (ch, spanClass) => {
+    const appendFeaturedCard = (ch, badgeText, subText, pillText) => {
       const thumb = ch.id === 'tanjiro'
         ? (ch.finishedPhotos?.[0]?.src || ch.designSheet.src)
         : ch.designSheet.src;
       const card = document.createElement('article');
-      card.className = `hero-card ${spanClass}`;
+      card.className = 'hero-card';
       card.style.setProperty('--card-accent', ch.accent);
       card.innerHTML = `
         <div class="hero-card-media">
           <img src="${thumb}" alt="${ch.name}">
-          <span class="hero-card-badge">${ch.rankLabel} · ${ch.has3D ? '3D 可拆解' : '原画定稿'}</span>
+          <span class="hero-card-badge">${badgeText}</span>
         </div>
         <div class="hero-card-body">
           <div>
             <b>${ch.name}</b>
-            <span>${ch.has3D ? `${ch.stats.parts} 件分色 · ${ch.stats.plates} 盘图纸` : '高清三视图 · 预约建模'}</span>
+            <span>${subText}</span>
           </div>
-          <span class="hero-card-pill">${ch.has3D ? '进入 3D' : '看原图'}</span>
+          <span class="hero-card-pill">${pillText}</span>
         </div>
       `;
       card.addEventListener('click', () => {
@@ -63,32 +71,198 @@ export class PortalController {
       host.appendChild(card);
     };
 
-    chars3D.forEach((ch) => appendCard(ch, 'span-3'));
-    chars2D.forEach((ch) => appendCard(ch, 'span-2 compact'));
+    // Row 1: Two Flagship 3D Demon Slayer × LABUBU Cards
+    chars3D.slice(0, 2).forEach((ch) => {
+      appendFeaturedCard(
+        ch,
+        `鬼灭 × LABUBU · 3D 可拆`,
+        `${ch.stats.parts} 件分色 · ${ch.stats.plates} 盘图纸`,
+        '进入 3D'
+      );
+    });
 
-    // Balance bottom 3-col grid with a studio custom-slot card whenever 2D count isn't a multiple of 3
-    const rem = chars2D.length % 3;
-    if (rem !== 0) {
-      const fillSpan = rem === 2 ? 'span-2' : 'span-4';
-      const cta = document.createElement('a');
-      cta.href = '#custom';
-      cta.className = `hero-card hero-cta-slot ${fillSpan}`;
-      cta.innerHTML = `
-        <div class="hero-cta-slot-inner">
-          <span class="cta-slot-plus">＋</span>
-          <b>来图新建模</b>
-          <span>已收录 ${this.catalog.characters.length} 款 · 支持私人定制</span>
+    // Row 2 Left: Pokémon × Lifestyle Flagship Spotlight
+    if (lifeSpotlight) {
+      appendFeaturedCard(
+        lifeSpotlight,
+        `宝可梦 × 生活器物 · 首发`,
+        `实用硬币存钱罐 · 背壳投币口三视图`,
+        '看原图'
+      );
+    }
+
+    // Row 2 Right: Compact 2x2 Mosaic of Demon Slayer 2D Turnaround Originals
+    if (demon2D.length) {
+      const mosaic = document.createElement('article');
+      mosaic.className = 'hero-card hero-mosaic-card';
+      mosaic.style.setProperty('--card-accent', '#dfb04c');
+      const tiles = demon2D.slice(0, 4).map((ch) => `
+        <button type="button" class="mosaic-tile" data-mosaic-id="${ch.id}" title="点击放大查看 ${ch.name} 三视图">
+          <img src="${ch.designSheet.src}" alt="${ch.name}">
+          <span>${ch.name}</span>
+        </button>
+      `).join('');
+      mosaic.innerHTML = `
+        <div class="mosaic-grid">${tiles}</div>
+        <div class="hero-card-body">
+          <div>
+            <b>鬼灭 × LABUBU 原画档案</b>
+            <span>${demon2D.map((c) => c.name.replace('灶门', '').replace('我妻', '').replace('嘴平', '')).join(' · ')} 共 ${demon2D.length} 款</span>
+          </div>
+          <a href="#designs" class="hero-card-pill" id="mosaicAllLink">全部原图</a>
         </div>
       `;
-      host.appendChild(cta);
+      mosaic.querySelectorAll('[data-mosaic-id]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const ch = demon2D.find((c) => c.id === btn.dataset.mosaicId);
+          if (ch) this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
+        });
+      });
+      host.appendChild(mosaic);
+    }
+  }
+
+  _renderSeriesShowcase() {
+    const host = $('#seriesShowcase');
+    if (!host) return;
+    host.innerHTML = '';
+
+    for (const ser of this.catalog.series || []) {
+      const items = this.catalog.characters.filter((c) => c.series === ser.id);
+      const count3D = items.filter((c) => c.has3D).length;
+      const isPokemon = ser.id === 'pokemon-life';
+      const card = document.createElement('article');
+      card.className = `series-card ${isPokemon ? 'is-lifestyle' : 'is-figure'}`;
+      card.style.setProperty('--series-accent', ser.accent);
+      card.style.setProperty('--series-accent2', ser.accent2);
+
+      const previewHtml = isPokemon
+        ? `
+          <div class="series-life-stage">
+            <button type="button" class="series-life-hero" data-s-open="${items[0]?.id || ''}">
+              <img src="${items[0]?.designSheet.src || ''}" alt="${items[0]?.name || ''}">
+              <span class="series-life-tag">首发实用款 · 背部硬币投币口</span>
+            </button>
+            <div class="series-roadmap">
+              <div class="roadmap-title">生活实用器物矩阵</div>
+              <div class="roadmap-pills">
+                <span class="rm-live">硬币存钱罐 · 已定稿</span>
+                <span>桌面笔筒 · 规划中</span>
+                <span>耳机/钥匙收纳 · 规划中</span>
+                <span>抽纸盒 / 手机支架 · 可定制</span>
+              </div>
+            </div>
+          </div>
+        `
+        : `
+          <div class="series-thumb-strip">
+            ${items.map((ch) => {
+              const src = ch.id === 'tanjiro' ? (ch.finishedPhotos?.[0]?.src || ch.designSheet.src) : ch.designSheet.src;
+              return `
+                <button type="button" class="series-mini-thumb" data-s-open="${ch.id}" title="${ch.rankLabel} · ${ch.name}">
+                  <img src="${src}" alt="${ch.name}">
+                  <span class="smt-label">${ch.name.replace('灶门', '').replace('我妻', '').replace('嘴平', '')}</span>
+                  ${ch.has3D ? '<i class="smt-3d">3D</i>' : ''}
+                </button>
+              `;
+            }).join('')}
+          </div>
+        `;
+
+      card.innerHTML = `
+        <div class="series-card-head">
+          <span class="series-badge">${ser.badge}</span>
+          <span class="series-count">${items.length} 款档案${count3D ? ` · ${count3D} 款 3D 可拆` : ' · 持续上新'}</span>
+        </div>
+        <h3>${ser.name}</h3>
+        <div class="series-sub">${ser.subtitle}</div>
+        <p class="series-desc">${ser.desc}</p>
+        ${previewHtml}
+        <div class="series-highlights">
+          ${ser.highlights.map((h) => `<span>${h}</span>`).join('')}
+        </div>
+        <div class="series-actions">
+          <button type="button" class="cta-gold" data-s-filter="${ser.id}">筛选查看本系列原图 (${items.length})</button>
+          ${isPokemon
+            ? `<button type="button" class="cta-ghost" data-s-custom="pokemon">定制宝可梦生活用品</button>`
+            : `<button type="button" class="cta-ghost" data-s-studio="gyutaro">进入 3D 拆解展台</button>`
+          }
+        </div>
+      `;
+
+      card.querySelectorAll('[data-s-open]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const ch = items.find((c) => c.id === btn.dataset.sOpen);
+          if (!ch) return;
+          if (ch.has3D) this.cb.openStudio(ch.id, 'assembled');
+          else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
+        });
+      });
+      card.querySelector('[data-s-filter]').addEventListener('click', () => {
+        this.activeSeriesFilter = ser.id;
+        this._renderDesignFilterBar();
+        this._renderDesignGrid();
+        $('#designs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      const studioBtn = card.querySelector('[data-s-studio]');
+      if (studioBtn) {
+        studioBtn.addEventListener('click', () => this.cb.openStudio(studioBtn.dataset.sStudio, 'assembled'));
+      }
+      const customBtn = card.querySelector('[data-s-custom]');
+      if (customBtn) {
+        customBtn.addEventListener('click', () => {
+          $('#cfChar').value = '宝可梦 × 生活用品定制（笔筒/收纳盒/纸巾盒/支架）';
+          $('#cfService').value = 'IP × 生活实用器物定制（存钱罐/收纳/笔筒等）';
+          $('#cfColorway').value = '经典动漫原色 / 可自定义桌面配色';
+          $('#custom').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          this.cb.showToast('已为你选中「宝可梦 × 生活实用器物」定制入口');
+        });
+      }
+      host.appendChild(card);
+    }
+  }
+
+  _renderDesignFilterBar() {
+    const host = $('#designSeriesFilter');
+    if (!host) return;
+    host.innerHTML = '';
+    const total = this.catalog.characters.length;
+    const filters = [
+      { id: 'all', label: '全部系列作品', count: total, accent: '#dfb04c' },
+      ...(this.catalog.series || []).map((s) => ({
+        id: s.id,
+        label: s.shortName,
+        count: this.catalog.characters.filter((c) => c.series === s.id).length,
+        accent: s.accent,
+      })),
+    ];
+
+    for (const f of filters) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'series-filter-pill' + (this.activeSeriesFilter === f.id ? ' active' : '');
+      btn.style.setProperty('--pill-accent', f.accent);
+      btn.innerHTML = `<i class="sf-dot"></i><span>${f.label}</span><b>${f.count}</b>`;
+      btn.addEventListener('click', () => {
+        this.activeSeriesFilter = f.id;
+        this._renderDesignFilterBar();
+        this._renderDesignGrid();
+      });
+      host.appendChild(btn);
     }
   }
 
   _renderDesignGrid() {
     const grid = $('#designGrid');
     grid.innerHTML = '';
-    for (const ch of this.catalog.characters) {
+    const list = this.activeSeriesFilter === 'all'
+      ? this.catalog.characters
+      : this.catalog.characters.filter((c) => c.series === this.activeSeriesFilter);
+
+    for (const ch of list) {
       const ds = ch.designSheet;
+      const ser = this._seriesOf(ch);
       const card = document.createElement('article');
       card.className = 'design-card';
       card.style.setProperty('--card-accent', ch.accent);
@@ -96,6 +270,7 @@ export class PortalController {
       card.innerHTML = `
         <div class="design-media" data-zoom-char="${ch.id}">
           <img src="${ds.src}" alt="${ds.title}">
+          <span class="design-series-tag" style="--tag-accent:${ser?.accent || ch.accent}">${ser?.shortName || ch.rankLabel} · ${ch.categoryTag || '设计稿'}</span>
           <span class="design-zoom-tag">
             <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>
             高清放大原图
@@ -127,25 +302,49 @@ export class PortalController {
       grid.appendChild(card);
     }
 
-    // Balance 3-column Design Originals grid cleanly with a Custom Commission slot if remainder exists
-    const rem = this.catalog.characters.length % 3;
+    // Balance 3-column Design Originals grid cleanly with a contextual Custom/Upcoming slot
+    const rem = list.length % 3;
     if (rem !== 0) {
       const fillCols = 3 - rem;
+      const isLifeOnly = this.activeSeriesFilter === 'pokemon-life';
       const slot = document.createElement('article');
-      slot.className = `design-card design-custom-slot span-cols-${fillCols}`;
-      slot.innerHTML = `
-        <div class="custom-slot-inner">
-          <div class="custom-slot-badge">CUSTOM COMMISSION SLOT</div>
-          <h3>你的专属角色席位 · 来图新建模</h3>
-          <p>支持任意动漫 IP、原创潮玩或实用存钱罐三视图转 3D 精密分件建模、拓竹多色切片排盘与成品代打交付。</p>
-          <div class="custom-slot-tags">
-            <span>正/侧/背来图即建</span>
-            <span>免手涂插销分色</span>
-            <span>支持改尺寸与配色</span>
+      slot.className = `design-card design-custom-slot span-cols-${fillCols}${isLifeOnly ? ' is-life-slot' : ''}`;
+      slot.innerHTML = isLifeOnly
+        ? `
+          <div class="custom-slot-inner">
+            <div class="custom-slot-badge">POKÉMON × LIFESTYLE · 持续扩展</div>
+            <h3>更多宝可梦实用生活器物开发中</h3>
+            <p>除首发「坐姿杰尼龟存钱罐」外，本系列正围绕桌面与居家实用场景拓展多色 3D 打印器物。想把你最爱的宝可梦做成日常好物？可直接发起点单定制。</p>
+            <div class="custom-slot-tags">
+              <span>皮卡丘 / 妙蛙种子桌面笔筒</span>
+              <span>卡比兽 / 耿鬼小物收纳盒</span>
+              <span>可达鸭抽纸盒 / 手机支架</span>
+              <span>免手涂多色分件直印</span>
+            </div>
+            <button type="button" class="cta-gold" id="lifeSlotCta">预约宝可梦生活用品定制 →</button>
           </div>
-          <a href="#custom" class="cta-gold">预约来图定制 →</a>
-        </div>
-      `;
+        `
+        : `
+          <div class="custom-slot-inner">
+            <div class="custom-slot-badge">CUSTOM COMMISSION SLOT</div>
+            <h3>你的专属角色 / 生活器物席位</h3>
+            <p>支持鬼灭 × LABUBU 新角色、宝可梦生活用品（存钱罐 / 笔筒 / 收纳盒 / 纸巾盒）或任意原创 IP 来图建模，全套输出免手涂多色 3MF 与 PDF 图纸。</p>
+            <div class="custom-slot-tags">
+              <span>正/侧/背来图即建</span>
+              <span>潮玩手办 &amp; 实用生活器物</span>
+              <span>支持改尺寸与配色</span>
+            </div>
+            <a href="#custom" class="cta-gold">预约来图定制 →</a>
+          </div>
+        `;
+      const lifeBtn = slot.querySelector('#lifeSlotCta');
+      if (lifeBtn) {
+        lifeBtn.addEventListener('click', () => {
+          $('#cfChar').value = '宝可梦 × 生活用品定制（笔筒/收纳盒/纸巾盒/支架）';
+          $('#cfService').value = 'IP × 生活实用器物定制（存钱罐/收纳/笔筒等）';
+          $('#custom').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
       grid.appendChild(slot);
     }
   }
@@ -194,7 +393,17 @@ export class PortalController {
   _renderPrintTabs() {
     const host = $('#printTabs');
     host.innerHTML = '';
+    let lastSeries = null;
     for (const ch of this.catalog.characters) {
+      if (ch.series !== lastSeries) {
+        const ser = this._seriesOf(ch);
+        const tag = document.createElement('span');
+        tag.className = 'print-series-chip';
+        tag.style.setProperty('--chip-accent', ser?.accent || '#dfb04c');
+        tag.textContent = ser?.shortName || ch.rankLabel;
+        host.appendChild(tag);
+        lastSeries = ch.series;
+      }
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'print-tab' + (ch.id === this.activePrintCharId ? ' active' : '');
@@ -246,7 +455,7 @@ export class PortalController {
     edGrid.innerHTML = '';
     const editions = ch.presets?.length
       ? ch.presets
-      : [{ id: 'default', name: ch.finishedPhotos?.[0]?.edition || '标准原画配色', desc: '160mm 原画设定色（支持预约首发）', swatches: ch.designSheet.palette }];
+      : [{ id: 'default', name: ch.finishedPhotos?.[0]?.edition || '标准原画配色', desc: `${ch.nominalHeightMm}mm 原画设定色（支持预约首发）`, swatches: ch.designSheet.palette }];
 
     const activeEdName = this.selectedEdition[ch.id] || editions[0].name;
     $('#editionSelectedBadge').textContent = `已选：${activeEdName}`;
@@ -330,7 +539,7 @@ export class PortalController {
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',
       inosuke: '嘴平伊之助 (预约 3D 建模/打印)',
-      squirtle: '杰尼龟存钱罐 (预约 3D 建模/打印)',
+      squirtle: '宝可梦 · 杰尼龟存钱罐 (预约 3D 建模/打印)',
     };
     if (map[charId]) $('#cfChar').value = map[charId];
     if (colorwayName) $('#cfColorway').value = colorwayName;
@@ -440,11 +649,11 @@ export class PortalController {
     $('#customForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const now = new Date();
-      const code = `KZ-${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}-${Math.floor(1000 + Math.random() * 9000)}`;
+      const code = `PL-${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}-${Math.floor(1000 + Math.random() * 9000)}`;
       const summary = [
-        `【弦月造物 · 定制委托单】`,
+        `【造物工坊 3DPRINT LAB · 定制委托单】`,
         `委托编号：${code}`,
-        `定制角色：${$('#cfChar').value}`,
+        `定制作品：${$('#cfChar').value}`,
         `服务类型：${$('#cfService').value}`,
         `配色方案：${$('#cfColorway').value || '官方标准配色'}`,
         `高度规格：${$('#cfScale').value}`,
@@ -505,7 +714,7 @@ export class PortalController {
     }, { passive: false });
 
     // Scroll-spy for active top nav link
-    const sections = ['hero', 'designs', 'studioPreview', 'prints', 'custom'];
+    const sections = ['hero', 'series', 'designs', 'studioPreview', 'prints', 'custom'];
     window.addEventListener('scroll', () => {
       if (document.body.classList.contains('in-studio')) return;
       const y = window.scrollY + 140;

@@ -456,19 +456,49 @@ tan_glb_sz = fmt_size((ROOT / 'public' / 'models' / 'tanjiro-v5.glb').stat().st_
 
 catalog = {
     'brand': {
-        'name': '弦月造物',
-        'en': 'KIZUKI LAB',
-        'tagline': '鬼灭 × LABUBU · 160mm 精密分色潮玩工坊',
+        'name': '造物工坊',
+        'en': '3DPRINT LAB',
+        'tagline': '跨 IP 精密分色潮玩 × 宝可梦生活器物 · 3D 打印设计与开源图纸工坊',
         'contact': {
-            'wechat': 'KIZUKI_LAB_3D',
-            'email': 'studio@kizukilab.design',
+            'wechat': '3DPRINT_LAB_STUDIO',
+            'email': 'studio@3dprint-lab.design',
             'hours': '周一至周日 10:00 – 22:00（48 小时内响应定制评估）',
-            'note': '支持来图建模、拓竹 X2D 多色代打精修、专属改色与 200mm 典藏放大定制',
+            'note': '支持鬼灭 × LABUBU 分色潮玩与宝可梦生活器物代打、改色、尺寸定制及来图全新建模',
         },
     },
+    'series': [
+        {
+            'id': 'demon-labubu',
+            'badge': 'SERIES 01 · 潮玩收藏线',
+            'shortName': '鬼灭 × LABUBU',
+            'name': '鬼灭之刃 × LABUBU 精密分色潮玩',
+            'enName': 'DEMON SLAYER × LABUBU FIGURES',
+            'subtitle': '160mm 实心插销免手涂分色收藏手办',
+            'desc': '将鬼灭之刃人气角色与 LABUBU 潮玩比例融合，采用 29–35 件实心插销独立分色结构；现已开放 2 款完整网页 3D 爆炸拆解与换色工程，以及 6 款高清三视图档案。',
+            'accent': '#9be346',
+            'accent2': '#e2535f',
+            'highlights': ['160mm 标准收藏高', '29–35 件插销分色', '网页 3D 拆解换色', 'PDF + 3MF 图纸直下'],
+            'roadmap': ['妓夫太郎 V2.1（3D 就绪）', '灶门炭治郎 V5（3D 就绪）', '上弦与主角团持续建模'],
+        },
+        {
+            'id': 'pokemon-life',
+            'badge': 'SERIES 02 · 生活器物线',
+            'shortName': '宝可梦 × 生活用品',
+            'name': '宝可梦 × 实用生活器物系列',
+            'enName': 'POKÉMON × EVERYDAY OBJECTS',
+            'subtitle': '把经典宝可梦造型融入每日可见的实用桌面好物',
+            'desc': '不止摆着好看，更能天天用起来——从背壳隐藏硬币投币口的坐姿杰尼龟存钱罐出发，围绕桌搭与家居场景持续开发笔筒、收纳盒、纸巾盒与支架，同样采用免手涂多色分件直印。',
+            'accent': '#55b4e8',
+            'accent2': '#e5b95b',
+            'highlights': ['实用生活功能结构', '免手涂多色分件直出', '桌搭 / 礼赠高颜值', '支持指定器物定制'],
+            'roadmap': ['杰尼龟存钱罐（首发定稿）', '桌面笔筒 / 耳机收纳（规划）', '抽纸盒 / 手机支架（可定制）'],
+        },
+    ],
     'characters': [
         {
             'id': 'gyutaro',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'upper',
             'rankKanji': '陆',
             'rankLabel': '上弦之陆',
@@ -577,6 +607,8 @@ catalog = {
         },
         {
             'id': 'tanjiro',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'slayer',
             'rankKanji': '炭',
             'rankLabel': '鬼杀队',
@@ -651,6 +683,8 @@ catalog = {
         },
         {
             'id': 'akaza',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'upper',
             'rankKanji': '叁',
             'rankLabel': '上弦之叁',
@@ -692,6 +726,8 @@ catalog = {
         },
         {
             'id': 'nezuko',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'slayer',
             'rankKanji': '祢',
             'rankLabel': '鬼杀队',
@@ -733,6 +769,8 @@ catalog = {
         },
         {
             'id': 'zenitsu',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'slayer',
             'rankKanji': '善',
             'rankLabel': '鬼杀队',
@@ -774,6 +812,8 @@ catalog = {
         },
         {
             'id': 'inosuke',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
             'faction': 'slayer',
             'rankKanji': '猪',
             'rankLabel': '鬼杀队',
@@ -815,6 +855,8 @@ catalog = {
         },
         {
             'id': 'squirtle',
+            'series': 'pokemon-life',
+            'categoryTag': '实用生活 · 存钱罐',
             'faction': 'pokemon',
             'rankKanji': '龟',
             'rankLabel': '宝可梦',

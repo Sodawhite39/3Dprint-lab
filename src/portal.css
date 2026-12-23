@@ -1,5 +1,5 @@
 /* =========================================================
-   MATURE BRAND PORTAL STYLES (KIZUKI LAB · 弦月造物)
+   MATURE BRAND PORTAL STYLES (3DPRINT LAB · 造物工坊)
    ========================================================= */
 
 html { scroll-behavior: smooth; }
@@ -243,52 +243,56 @@ body.paper-mode .hero-copy h1 em {
   color: var(--ink-dim);
 }
 
-/* Hero Right Multi-Character Showcase (Top 2 Wide 3D + 3-Col Compact 2D + Auto Balance Slot) */
+/* Hero Right 2x2 Dual-Series Macro Showcase */
 .hero-showcase {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 11px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
 }
-.hero-card.span-3 { grid-column: span 3; }
-.hero-card.span-2 { grid-column: span 2; }
-.hero-card.span-4 { grid-column: span 4; }
-.hero-card.compact .hero-card-media { aspect-ratio: 16 / 10; padding: 5px; }
-.hero-card.compact .hero-card-badge { top: 6px; left: 6px; padding: 2px 7px; font-size: 9.5px; }
-.hero-card.compact .hero-card-body { padding: 8px 10px; }
-.hero-card.compact .hero-card-body b { font-size: 13px; margin-bottom: 1px; }
-.hero-card.compact .hero-card-body span { font-size: 10px; }
-.hero-card.compact .hero-card-pill { display: none; }
-.hero-cta-slot {
-  border: 1.5px dashed rgba(223, 176, 76, 0.45);
-  background: linear-gradient(155deg, rgba(223, 176, 76, 0.09), rgba(223, 176, 76, 0.02));
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  min-height: 152px;
-}
-.hero-cta-slot:hover { border-color: var(--gold); background: rgba(223, 176, 76, 0.14); }
-.hero-cta-slot-inner {
-  padding: 14px 10px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-}
-.cta-slot-plus {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  border: 1px solid var(--gold-soft);
-  background: rgba(223, 176, 76, 0.12);
-  color: var(--gold);
+.hero-mosaic-card .mosaic-grid {
+  aspect-ratio: 16 / 10;
   display: grid;
-  place-items: center;
-  font-size: 18px;
-  font-weight: 600;
-  margin-bottom: 2px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  padding: 5px;
+  background: #f5f5f7;
 }
-.hero-cta-slot-inner b { font-family: var(--font-serif); font-size: 14px; color: var(--gold); }
-.hero-cta-slot-inner span { font-size: 10.5px; color: var(--ink-dim); line-height: 1.4; }
+.mosaic-tile {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(20, 16, 30, 0.08);
+  padding: 2px;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.mosaic-tile:hover {
+  transform: scale(1.03);
+  border-color: var(--gold);
+  z-index: 2;
+}
+.mosaic-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.mosaic-tile span {
+  position: absolute;
+  left: 4px;
+  bottom: 3px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 600;
+  background: rgba(14, 10, 24, 0.78);
+  color: #f3ead9;
+}
 .hero-card {
   position: relative;
   border-radius: 20px;
@@ -438,6 +442,291 @@ body.paper-mode .hero-copy h1 em {
   font-size: 13.5px;
   line-height: 1.7;
   color: var(--ink-dim);
+}
+
+/* ===== Section 1.5: Dual Product Collections Showcase ===== */
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.series-card {
+  position: relative;
+  border-radius: 26px;
+  padding: 26px;
+  background:
+    radial-gradient(ellipse 80% 60% at 100% 0%, color-mix(in srgb, var(--series-accent) 16%, transparent), transparent 65%),
+    var(--surface);
+  border: 1px solid color-mix(in srgb, var(--series-accent) 30%, var(--border));
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform .22s ease, border-color .2s ease;
+}
+.series-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--series-accent);
+}
+.series-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.series-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--series-accent) 16%, transparent);
+  color: var(--series-accent);
+  border: 1px solid color-mix(in srgb, var(--series-accent) 44%, transparent);
+}
+.series-count {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-dim);
+}
+.series-card h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 2vw, 25px);
+  letter-spacing: .02em;
+}
+.series-sub {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--series-accent);
+  margin-top: -8px;
+}
+.series-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.68;
+  color: var(--ink-dim);
+}
+.series-thumb-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 2px;
+}
+.series-mini-thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  padding: 4px;
+  cursor: pointer;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.series-mini-thumb:hover {
+  transform: translateY(-2px);
+  border-color: var(--series-accent);
+}
+.series-mini-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.smt-label {
+  position: absolute;
+  left: 6px;
+  bottom: 5px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(14, 10, 24, 0.82);
+  color: #f3ead9;
+}
+.smt-3d {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--gold);
+  color: #161024;
+}
+.series-life-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+  flex: 1;
+}
+.series-life-hero {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  padding: 8px;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 186px;
+  transition: border-color .18s ease, transform .18s ease;
+}
+.series-life-hero:hover { border-color: var(--series-accent); transform: translateY(-2px); }
+.series-life-hero img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.series-life-tag {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  background: rgba(14, 10, 24, 0.84);
+  color: #9ed9fa;
+  border: 1px solid rgba(85, 180, 232, 0.4);
+}
+.series-roadmap {
+  border-radius: 16px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+body.paper-mode .series-roadmap { background: rgba(0, 0, 0, 0.025); }
+.roadmap-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: .04em;
+}
+.roadmap-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.roadmap-pills span {
+  font-size: 11.5px;
+  color: var(--ink-dim);
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border-subtle);
+}
+body.paper-mode .roadmap-pills span { background: rgba(0, 0, 0, 0.03); }
+.roadmap-pills span.rm-live {
+  color: var(--series-accent);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--series-accent) 14%, transparent);
+  border-color: color-mix(in srgb, var(--series-accent) 44%, transparent);
+}
+.series-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.series-highlights span {
+  font-size: 11.5px;
+  color: var(--ink);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+}
+body.paper-mode .series-highlights span { background: rgba(0, 0, 0, 0.035); }
+.series-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 6px;
+  margin-top: auto;
+}
+.series-actions button { flex: 1; min-width: 170px; justify-content: center; }
+
+/* Series Filter Bar in Design Originals */
+.series-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+.series-filter-pill {
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink-dim);
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color .18s, background .18s, color .18s;
+}
+.series-filter-pill:hover { color: var(--ink); border-color: var(--pill-accent, var(--gold)); }
+.series-filter-pill .sf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pill-accent, var(--gold));
+}
+.series-filter-pill b {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--ink);
+}
+body.paper-mode .series-filter-pill b { background: rgba(0, 0, 0, 0.06); }
+.series-filter-pill.active {
+  color: var(--ink);
+  font-weight: 600;
+  border-color: var(--pill-accent, var(--gold));
+  background: color-mix(in srgb, var(--pill-accent, var(--gold)) 18%, var(--surface));
+}
+
+/* Series Tag Pill on Design Card Media */
+.design-series-tag {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  background: rgba(14, 10, 24, 0.84);
+  color: #f6efe2;
+  border: 1px solid color-mix(in srgb, var(--tag-accent, var(--gold)) 55%, rgba(255, 255, 255, 0.2));
+  backdrop-filter: blur(8px);
+}
+
+/* Print Tabs Series Divider Chip */
+.print-series-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--chip-accent, var(--gold));
+  background: color-mix(in srgb, var(--chip-accent, var(--gold)) 13%, transparent);
+  border: 1px solid color-mix(in srgb, var(--chip-accent, var(--gold)) 36%, transparent);
 }
 
 /* ===== Section 2: Design Originals Gallery (Balanced 3-Col Grid + Auto Balance Custom Slot) ===== */
@@ -1288,18 +1577,27 @@ body.paper-mode #siteFooter { background: rgba(235, 232, 224, 0.5); }
 }
 .qr-id-pill b { font-family: var(--font-mono); color: var(--gold); }
 
+.design-custom-slot.is-life-slot {
+  border-color: rgba(85, 180, 232, 0.45);
+  background: radial-gradient(ellipse at top right, rgba(85, 180, 232, 0.16), transparent 62%), var(--surface);
+}
+.design-custom-slot.is-life-slot .custom-slot-badge {
+  color: #7ccbf7;
+  background: rgba(85, 180, 232, 0.14);
+  border-color: rgba(85, 180, 232, 0.42);
+}
+
 /* ===== Responsive ===== */
 @media (max-width: 1040px) {
-  .hero-grid, .studio-cards, .print-workbench, .custom-grid { grid-template-columns: 1fr; }
+  .hero-grid, .series-grid, .studio-cards, .print-workbench, .custom-grid { grid-template-columns: 1fr; }
   .design-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .design-custom-slot.span-cols-2, .design-custom-slot.span-cols-1 { grid-column: span 1; }
   .workflow-ribbon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-links { display: none; }
 }
 @media (max-width: 680px) {
-  .design-grid, .hero-metrics, .workflow-ribbon, .form-row-2, .dl-stats-grid, .edition-grid { grid-template-columns: 1fr; }
+  .design-grid, .hero-metrics, .workflow-ribbon, .form-row-2, .dl-stats-grid, .edition-grid, .series-life-stage { grid-template-columns: 1fr; }
   .hero-showcase { grid-template-columns: 1fr; }
-  .hero-card.span-3, .hero-card.span-2, .hero-card.span-4 { grid-column: span 1; }
   .hero-card.featured { grid-row: auto; }
   .studio-card { grid-template-columns: 1fr; }
 }

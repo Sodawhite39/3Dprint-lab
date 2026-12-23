@@ -619,7 +619,7 @@ function toggleTheme() {
   state.paperMode = !state.paperMode;
   document.body.classList.toggle('paper-mode', state.paperMode);
   engine.setTheme(state.paperMode, state.char?.accent || '#dfb04c');
-  showToast(state.paperMode ? '已切换至暖白工业画纸风格' : '已切换至鬼灭无限城暗夜风格');
+  showToast(state.paperMode ? '已切换至暖白工业画纸风格' : '已切换至暗夜展台风格');
 }
 
 async function openStudio(charId = 'gyutaro', initialMode = 'assembled', presetId = null) {

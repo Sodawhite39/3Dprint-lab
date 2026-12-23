@@ -341,7 +341,7 @@ def parse_parts_and_plates(glb_meta: dict, parts_csv: str, plates_csv: str, colo
     return parts_out, plates_out, colors_out
 
 # ===== 1. Design Original Turnaround Sheets (原图照片 · 唯一最终定稿) =====
-SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_0_1798005559785.jpg'
+SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798043344032.jpg'
 SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798042669462.jpg'
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_5_1798042531521.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798042531521.jpg'
@@ -979,38 +979,38 @@ catalog = {
             'rankLabel': '鬼杀队',
             'name': '灶门祢豆子',
             'enName': 'NEZUKO KAMADO',
-            'subtitle': '血鬼术 · 爆血 · 竹筒麻叶纹和服三视图',
-            'tagline': '墨黑炽橙波浪长发 · 翡翠竹筒与樱粉麻叶纹和服 · 3D 分件排期中',
+            'subtitle': '血鬼术 · 爆血 · 翡翠竹筒、黑羽织与市松腰封毛绒版',
+            'tagline': '墨黑炽橙波浪长发 · 翡翠竹筒与樱粉发结 · 敞怀黑羽织、红白市松腰封与浅棕毛绒全身腿',
             'has3D': False,
             'printReady': False,
             'accent': '#f28ab2',
             'accent2': '#63b468',
             'sizeMm': [102.0, 160.0, 76.0],
             'nominalHeightMm': 160.0,
-            'stats': {'parts': '建模排期中', 'plates': '规划 16 盘', 'colors': 9, 'weight': '预计 210 g', 'time': '可预约加急建模'},
+            'stats': {'parts': '建模排期中', 'plates': '规划 16 盘', 'colors': 9, 'weight': '预计 210 g', 'time': '工艺三视图已定稿'},
             'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
             'defaultVersion': 'design-v1',
             'designNotes': [
-                {'title': '墨黑波浪长发 × 炽橙发梢', 'detail': '波浪发梢分色接缝沿卷度自然过渡，附左耳樱粉蝴蝶结独立小件。'},
-                {'title': '翡翠竹筒与绯红系带', 'detail': '竹节凸环独立插接，卡位贴合面部腮弧，避免遮挡樱粉圆瞳。'},
-                {'title': '麻叶纹粉和服 × 红白市松腰带', 'detail': '黑色羽织外罩 + 浮雕麻叶纹粉色和服 + 红白格腰封，层次分明。'},
+                {'title': '墨黑波浪长发 × 炽橙发梢与樱粉蝴蝶结', 'detail': '波浪发梢分色接缝沿卷度自然过渡，配黑毛长耳、樱粉内耳与左侧粉色发结独立小件。'},
+                {'title': '翡翠竹筒与绯红系带', 'detail': '竹节凸环独立插接，卡位贴合面部腮弧，衬托明亮樱粉大眼与红晕表情。'},
+                {'title': '敞怀墨黑羽织 × 红白市松腰封 × 全身浅棕毛绒腿', 'detail': '墨黑敞怀羽织衔接红白格子腰封与翠绿腰绳，搭配全身连贯浅驼棕毛绒双腿与怪兽脚爪。'},
             ],
             'designSheet': {
                 'src': img_nezuko,
-                'title': 'LABUBU × 灶门祢豆子 3D 建模三视图原稿',
-                'spec': '正视图 / 侧面 / 背面 · 麻叶纹和服 + 翡翠竹筒设定',
+                'title': 'LABUBU × 鬼杀队 · 灶门祢豆子 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 墨黑炽橙波浪发 + 翡翠竹筒 + 黑羽织红白市松腰封与全身浅棕毛绒腿',
                 'downloadUrl': dl_nez_img,
                 'downloadSize': sz_nez_img,
-                'palette': ['#1e1e24', '#ff7a1f', '#f28ab2', '#63b468', '#d9363e'],
+                'palette': ['#1e1e24', '#ff6d1f', '#a6896b', '#63a65c', '#c8343c'],
             },
             'finishedPhotos': [
-                {'id': 'turn', 'title': '设计原画三视图（3D 建模中）', 'edition': '标准麻叶纹配色', 'src': img_nezuko, 'desc': '已完成高清三视图定稿，支持预约 3D 分件加急建模与首发成品打印。'},
+                {'id': 'turn', 'title': '鬼杀队 · 灶门祢豆子 设计原画三视图（3D 建模中）', 'edition': '黑羽织毛绒定稿版', 'src': img_nezuko, 'desc': '墨黑炽橙波浪长发、翡翠竹筒与樱粉发结，搭配敞怀黑羽织、红白市松腰封与全身浅棕毛绒双腿定稿三视图。'},
             ],
             'downloads': [
-                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_nez_img, 'url': dl_nez_img, 'filename': '灶门祢豆子-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_nez_img, 'url': dl_nez_img, 'filename': '鬼杀队-灶门祢豆子-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计定稿图，可直接用于参考建模'},
             ],
             'gallery': [
-                {'id': 'turn', 'title': 'LABUBU × 祢豆子 3D 建模三视图', 'src': img_nezuko, 'kind': 'turnaround'},
+                {'id': 'turn', 'title': 'LABUBU × 灶门祢豆子 3D 建模三视图', 'src': img_nezuko, 'kind': 'turnaround'},
             ],
         },
         {

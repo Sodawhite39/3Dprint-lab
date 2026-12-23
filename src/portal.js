@@ -745,6 +745,7 @@ export class PortalController {
       kokushibo: '上弦之壹 · 黑死牟（三视图参考）',
       douma: '上弦之贰 · 童磨（三视图参考）',
       akaza: '上弦之叁 · 猗窝座 (预约 3D 建模/打印)',
+      zohakuten: '上弦之肆 · 憎珀天（三视图参考）',
       gyokko: '上弦之伍 · 玉壶（三视图参考）',
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',

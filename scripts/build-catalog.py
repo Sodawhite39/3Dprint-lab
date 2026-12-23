@@ -352,6 +352,7 @@ SRC_DOUMA_V2 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2
 SRC_DOUMA_V3 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029595143.jpg'
 SRC_DOUMA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029597398.jpg'
 SRC_GYOKKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031087712.jpg'
+SRC_ZOHAKUTEN = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031424476.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro_v1 = copy_img(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.webp')
@@ -367,6 +368,7 @@ img_douma_v2 = copy_img(SRC_DOUMA_V2, 'douma-v2-hakama-refined.webp')
 img_douma_v3 = copy_img(SRC_DOUMA_V3, 'douma-v3-fur-belt.webp')
 img_douma = copy_img(SRC_DOUMA, 'douma-turnaround.webp')
 img_gyokko = copy_img(SRC_GYOKKO, 'gyokko-turnaround.webp')
+img_zohakuten = copy_img(SRC_ZOHAKUTEN, 'zohakuten-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -443,6 +445,7 @@ dl_dou_img_v3, sz_dou_img_v3 = stage_download_file(SRC_DOUMA_V3, 'douma-v3-fur-b
 dl_dou_img_v2, sz_dou_img_v2 = stage_download_file(SRC_DOUMA_V2, 'douma-v2-hakama-refined.jpg')
 dl_dou_img_v1, sz_dou_img_v1 = stage_download_file(SRC_DOUMA_V1, 'douma-v1-hakama.jpg')
 dl_gyo_img, sz_gyo_img = stage_download_file(SRC_GYOKKO, 'gyokko-turnaround.jpg')
+dl_zoh_img, sz_zoh_img = stage_download_file(SRC_ZOHAKUTEN, 'zohakuten-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -553,11 +556,11 @@ catalog = {
             'name': '鬼灭之刃 × LABUBU 精密分色实验线',
             'enName': 'DEMON SLAYER × LABUBU CRAFT LAB',
             'subtitle': '验证 29–35 件实心插销免胶免手涂多色结构工艺',
-            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 9 款高清三视图供工艺交流。',
+            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：现已集齐上弦壹至陆全员与鬼杀队主角团共 10 款高清三视图，并开放 2 款完整网页 3D 爆炸拆解工程供工艺交流。',
             'accent': '#2c8c5e',
             'accent2': '#c94a3d',
-            'highlights': ['工艺演示 · 开源交流', '29–35 件插销分色', '网页 3D 拆解验货样机', 'PDF + 3MF 图纸直下'],
-            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '9 款三视图档案开放检视'],
+            'highlights': ['上弦壹至陆全员集齐', '29–35 件插销分色', '网页 3D 拆解验货样机', 'PDF + 3MF 图纸直下'],
+            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '10 款三视图档案开放检视'],
         },
         {
             'id': 'pokemon-life',
@@ -970,6 +973,49 @@ catalog = {
             ],
             'gallery': [
                 {'id': 'turn', 'title': 'LABUBU × 猗窝座 3D 建模三视图', 'src': img_akaza, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'zohakuten',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
+            'faction': 'upper',
+            'rankKanji': '肆',
+            'rankLabel': '上弦之肆',
+            'name': '憎珀天',
+            'enName': 'ZOHAKUTEN',
+            'subtitle': '血鬼术 · 五面憎字雷鼓环 · 古金领饰与双牙鼓槌',
+            'tagline': '墨黑刺发双褐角 · 背负五面「憎」字木纹雷鼓环 · 深棕毛绒身与古金褶领三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#b8832c',
+            'accent2': '#5f402e',
+            'sizeMm': [148.0, 160.0, 88.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 18 盘', 'colors': 9, 'weight': '预计 275 g', 'time': '工艺三视图已定稿'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '墨黑双角刺发 × 上弦肆金瞳与菱纹', 'detail': '双侧褐角独立插接于黑发壳，额心深褐菱形印记与「上弦」「肆」鎏金字瞳清晰锐利。'},
+                {'title': '背部五面「憎」字铆钉木纹雷鼓环', 'detail': '青铜木环串联五面带黑色铆钉与立体「憎」字鼓面的雷神太鼓，背部插销支撑稳固。'},
+                {'title': '古金折扇领 × 深棕毛绒身 × 双牙鼓槌', 'detail': '鎏金褶领配素白绳结腰带与深褐毛绒全身，左右手对称握持金柄双獠牙雷鼓槌。'},
+            ],
+            'designSheet': {
+                'src': img_zohakuten,
+                'title': 'LABUBU × 上弦之肆 · 憎珀天 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与双牙鼓槌',
+                'downloadUrl': dl_zoh_img,
+                'downloadSize': sz_zoh_img,
+                'palette': ['#232328', '#5b4030', '#caa044', '#ece0c6', '#f2f0ea'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '上弦之肆 · 憎珀天 设计原画三视图（3D 建模中）', 'edition': '五雷鼓古金标准配色', 'src': img_zohakuten, 'desc': '已完成高清三视图定稿，补齐上弦壹至陆全员三视图档案。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_zoh_img, 'url': dl_zoh_img, 'filename': '上弦之肆-憎珀天-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 憎珀天 3D 建模三视图', 'src': img_zohakuten, 'kind': 'turnaround'},
             ],
         },
         {

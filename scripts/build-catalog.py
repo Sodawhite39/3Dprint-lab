@@ -1,0 +1,731 @@
+import csv
+import json
+import re
+import shutil
+import struct
+import zipfile
+from pathlib import Path
+import numpy as np
+from PIL import Image
+
+ROOT = Path('/Users/qianzhang/Documents/guoguo-company/upper-moon-showcase')
+IMG_DIR = ROOT / 'public' / 'images'
+DL_DIR = ROOT / 'public' / 'downloads'
+DATA_DIR = ROOT / 'public' / 'data'
+IMG_DIR.mkdir(parents=True, exist_ok=True)
+DL_DIR.mkdir(parents=True, exist_ok=True)
+DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+def fmt_size(num_bytes: int) -> str:
+    if num_bytes >= 1024 * 1024:
+        return f'{num_bytes / (1024 * 1024):.1f} MB'
+    return f'{max(1, round(num_bytes / 1024))} KB'
+
+def copy_img(src: str, dst_name: str, max_dim: int = 2048):
+    src_p = Path(src)
+    if not src_p.exists():
+        raise FileNotFoundError(f'Missing image: {src}')
+    dst_p = IMG_DIR / dst_name
+    with Image.open(src_p) as im:
+        if im.mode in ('RGBA', 'LA') or (im.mode == 'P' and 'transparency' in im.info):
+            rgba = im.convert('RGBA')
+            bg = Image.new('RGBA', rgba.size, (255, 255, 255, 255))
+            im = Image.alpha_composite(bg, rgba).convert('RGB')
+        else:
+            im = im.convert('RGB')
+        w, h = im.size
+        if max(w, h) > max_dim:
+            scale = max_dim / max(w, h)
+            im = im.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
+        im.save(dst_p, format='WEBP', quality=90, method=5)
+    return f'./images/{dst_name}'
+
+def stage_download_file(src: str, dst_name: str):
+    src_p = Path(src)
+    if not src_p.exists():
+        raise FileNotFoundError(f'Missing download source: {src}')
+    dst_p = DL_DIR / dst_name
+    shutil.copy2(src_p, dst_p)
+    return f'./downloads/{dst_name}', fmt_size(dst_p.stat().st_size)
+
+def build_zip(dst_name: str, entries: list[tuple[str, str]]):
+    dst_p = DL_DIR / dst_name
+    with zipfile.ZipFile(dst_p, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=5) as zf:
+        for src_str, arc_base in entries:
+            src_p = Path(src_str)
+            if src_p.is_dir():
+                for child in sorted(src_p.rglob('*')):
+                    if child.is_file() and not child.name.startswith('.'):
+                        zf.write(child, arcname=f'{arc_base}/{child.relative_to(src_p)}')
+            elif src_p.is_file():
+                zf.write(src_p, arcname=arc_base)
+    return f'./downloads/{dst_name}', fmt_size(dst_p.stat().st_size)
+
+def read_csv_rows(path_str: str):
+    if not path_str:
+        return []
+    p = Path(path_str)
+    if not p.is_file():
+        return []
+    with p.open('r', encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+def read_glb_nodes(glb_path: str):
+    p = Path(glb_path)
+    with p.open('rb') as f:
+        f.read(12)
+        clen, _ = struct.unpack('<I4s', f.read(8))
+        j = json.loads(f.read(clen).decode('utf-8'))
+    nodes = j.get('nodes', [])
+    meshes = j.get('meshes', [])
+    accs = j.get('accessors', [])
+    mats = j.get('materials', [])
+    mat_list = []
+    for m in mats:
+        bcf = m.get('pbrMetallicRoughness', {}).get('baseColorFactor', [0.8, 0.8, 0.8, 1.0])
+        def lin2srgb(c):
+            c = max(0.0, min(1.0, float(c)))
+            return 12.92 * c if c <= 0.0031308 else 1.055 * (c ** (1.0 / 2.4)) - 0.055
+        hex_c = '#' + ''.join(f'{int(round(lin2srgb(v) * 255)):02x}' for v in bcf[:3])
+        mat_list.append({'name': m.get('name', ''), 'hex': hex_c})
+
+    info = {}
+    gmin = np.array([1e9, 1e9, 1e9])
+    gmax = np.array([-1e9, -1e9, -1e9])
+    for n in nodes:
+        if 'mesh' not in n:
+            continue
+        m = meshes[n['mesh']]
+        t = np.array(n.get('translation', [0, 0, 0]), dtype=float)
+        nmin = np.array([1e9, 1e9, 1e9])
+        nmax = np.array([-1e9, -1e9, -1e9])
+        used_mats = []
+        for pr in m.get('primitives', []):
+            acc = accs[pr['attributes']['POSITION']]
+            if 'min' in acc and 'max' in acc:
+                nmin = np.minimum(nmin, np.array(acc['min']) + t)
+                nmax = np.maximum(nmax, np.array(acc['max']) + t)
+            if 'material' in pr:
+                mn = mats[pr['material']].get('name', '')
+                if mn not in used_mats:
+                    used_mats.append(mn)
+        gmin = np.minimum(gmin, nmin)
+        gmax = np.maximum(gmax, nmax)
+        info[n['name']] = {
+            'min': (nmin * 1000).tolist(),
+            'max': (nmax * 1000).tolist(),
+            'center': (((nmin + nmax) / 2) * 1000).tolist(),
+            'size': ((nmax - nmin) * 1000).tolist(),
+            'materials': used_mats,
+        }
+    return {
+        'boundsMin': (gmin * 1000).tolist(),
+        'boundsMax': (gmax * 1000).tolist(),
+        'sizeMm': ((gmax - gmin) * 1000).tolist(),
+        'materials': mat_list,
+        'nodes': info,
+    }
+
+def classify_part(code: str, name: str):
+    if code.startswith('P') or '销' in name or '方块' in name or '方柱' in name or '支架' in name:
+        return 'pins', '内部插销'
+    if any(k in name for k in ['镰', '刀', '刃', '镡', '柄', '尾帽', '手', '臂', '袖']):
+        return 'arms', '双臂与兵器'
+    if any(k in name for k in ['耳坠', '耳内衬', '耳心', '耳廓', '外耳', '内耳', '小耳朵']):
+        return 'ears', '双耳与配饰'
+    if code.startswith('F') or any(k in name for k in ['脸', '面', '眼', '瞳', '齿', '鼻', '眉', '笑', '下巴', '火焰纹']):
+        return 'face', '面部与五官'
+    if code.startswith('H') or any(k in name for k in ['发', '后脑']):
+        return 'head', '发壳与头雕'
+    if any(k in name for k in ['足', '脚', '履', '鞋']):
+        return 'feet', '双足与草履'
+    return 'torso', '躯干与衣装'
+
+def compute_offsets(glb_meta: dict, real_offsets=None):
+    grouped = {}
+    exploded = {}
+    group_vec = {
+        'feet':  [0.0, -14.0, 0.0],
+        'torso': [0.0, 4.0, 0.0],
+        'pins':  [0.0, 14.0, -18.0],
+        'arms':  [0.0, 10.0, 10.0],
+        'head':  [0.0, 44.0, -8.0],
+        'face':  [0.0, 44.0, 42.0],
+        'ears':  [0.0, 62.0, 16.0],
+    }
+    for node_name, nd in glb_meta['nodes'].items():
+        code = node_name.split()[0]
+        grp, _ = classify_part(code, node_name)
+        cx, cy, cz = nd['center']
+        gx, gy, gz = list(group_vec.get(grp, [0.0, 0.0, 0.0]))
+        if grp == 'arms':
+            gx += (36.0 if cx > 0 else -36.0)
+        elif grp == 'feet':
+            gx += (10.0 if cx > 0 else -10.0)
+        elif grp == 'ears':
+            gx += (22.0 if cx > 2 else (-22.0 if cx < -2 else 0.0))
+        grouped[node_name] = [round(gx, 2), round(gy, 2), round(gz, 2)]
+
+        if real_offsets and node_name in real_offsets:
+            exploded[node_name] = real_offsets[node_name]
+            continue
+
+        ex, ey, ez = gx * 1.15, gy * 1.25, gz * 1.15
+        if grp == 'feet':
+            ey = -22.0
+            ex = 18.0 if cx > 0 else -18.0
+            ez = 8.0
+        elif grp == 'torso':
+            if any(k in node_name for k in ['裤', '袴']):
+                ey = -4.0
+            elif any(k in node_name for k in ['腰', '带']):
+                ey = 12.0
+                ez = 16.0
+            elif any(k in node_name for k in ['领', '胸袋', '金扣']):
+                ey = 28.0
+                ez = 34.0 + (4.0 if '上排' in node_name else (-4.0 if '下排' in node_name else 0.0))
+            else:
+                ey = 24.0
+        elif grp == 'arms':
+            side = 1.0 if cx >= 0 else -1.0
+            if any(k in node_name for k in ['袖', '臂']):
+                ex = side * 44.0
+                ey = 24.0
+            elif any(k in node_name for k in ['刀镡', '镡']):
+                ex = side * 86.0
+                ey = 30.0
+                ez = 34.0
+            elif any(k in node_name for k in ['尾帽']):
+                ex = side * 74.0
+                ey = 4.0
+                ez = 12.0
+            elif any(k in node_name for k in ['柄']):
+                ex = side * 82.0
+                ey = 18.0
+                ez = 24.0
+            else:
+                ex = side * 98.0
+                ey = 42.0
+                ez = 42.0
+        elif grp == 'head':
+            ey = 58.0
+            ez = -12.0
+        elif grp == 'face':
+            ey = 58.0
+            if any(k in node_name for k in ['面壳']):
+                ez = 44.0
+            elif any(k in node_name for k in ['火焰']):
+                ez = 76.0
+                ey = 66.0
+                ex = cx * 0.55
+            elif any(k in node_name for k in ['眼', '眉']):
+                ez = 68.0
+                ey = 62.0 if '眉' in node_name else 58.0
+            elif any(k in node_name for k in ['齿', '笑']):
+                ez = 64.0
+                ey = 48.0
+            else:
+                ez = 62.0
+        elif grp == 'ears':
+            side = 1.0 if cx >= 0 else -1.0
+            if '耳坠' in node_name:
+                ex = side * 44.0
+                ey = 50.0
+                ez = 16.0
+            elif '小耳朵' in node_name:
+                ex = side * 34.0
+                ey = 58.0
+                ez = 6.0
+            elif '内耳' in node_name or '耳内衬' in node_name:
+                ex = side * 24.0
+                ey = 84.0
+                ez = 28.0
+            else:
+                ex = side * 22.0
+                ey = 90.0
+                ez = -8.0
+        elif grp == 'pins':
+            if '火焰' in node_name:
+                ex = cx * 0.55
+                ey = 64.0
+                ez = 60.0
+            else:
+                ex = cx * 0.8
+                ey = (cy - 75.0) * 0.75 + 24.0
+                ez = 22.0 if '面' in node_name else (-22.0 if cz < 0 else 16.0)
+        exploded[node_name] = [round(float(ex), 2), round(float(ey), 2), round(float(ez), 2)]
+    return grouped, exploded
+
+def parse_parts_and_plates(glb_meta: dict, parts_csv: str, plates_csv: str, colors_csv: str):
+    parts_rows = read_csv_rows(parts_csv)
+    plates_rows = read_csv_rows(plates_csv)
+    colors_rows = read_csv_rows(colors_csv)
+
+    by_code = {}
+    for r in parts_rows:
+        code = (r.get('编号') or r.get('件号') or '').strip()
+        if code:
+            by_code[code] = r
+
+    parts_out = []
+    for node_name, nd in glb_meta['nodes'].items():
+        code = node_name.split()[0]
+        label = node_name[len(code):].strip() or node_name
+        grp, grp_label = classify_part(code, node_name)
+        r = by_code.get(code, {})
+        plate = (r.get('盘号') or r.get('工程文件') or '').strip()
+        filament = (r.get('材质颜色') or r.get('耗材') or r.get('成品用色') or '').strip()
+        tip = (
+            r.get('装配与打印提示')
+            or r.get('装配提示')
+            or r.get('装配提示（左右均按正面图）')
+            or r.get('装配与方向')
+            or r.get('备注')
+            or ''
+        ).strip()
+        min_wall = (r.get('抽样最薄 mm') or r.get('壁厚抽样低值 mm') or '').strip()
+        parts_out.append({
+            'nodeName': node_name,
+            'code': code,
+            'label': label,
+            'group': grp,
+            'groupLabel': grp_label,
+            'plate': plate,
+            'filament': filament,
+            'tip': tip,
+            'minWallMm': min_wall,
+            'sizeMm': [round(v, 2) for v in nd['size']],
+            'centerMm': [round(v, 2) for v in nd['center']],
+            'materials': nd['materials'],
+        })
+
+    plates_out = []
+    for r in plates_rows:
+        pno = (r.get('盘号') or r.get('工程') or '').strip()
+        if not pno or not re.match(r'^\d', pno):
+            continue
+        pno_clean = pno.replace('.3mf', '')
+        parts_str = (r.get('打印件') or r.get('零件编号') or r.get('编号') or '').strip()
+        part_codes = re.findall(r'[A-Z]\d{2}', parts_str)
+        c1 = (r.get('耗材 1') or r.get('左 1 保持') or '').strip()
+        c2 = (r.get('耗材 2') or r.get('右 2 起始') or '').strip()
+        c3 = (r.get('右 2 暂停后换入') or '').strip()
+        colors_list = [x for x in [c1, c2, c3] if x and x != '闲置']
+        weight_str = (r.get('总耗材 g（含支撑、擦料等）') or r.get('本盘切片合计 g') or '').strip()
+        time_str = (r.get('预计用时') or r.get('时长（小时:分钟）') or '').strip()
+        title_str = (r.get('用途') or r.get('打印内容') or '').strip()
+        if not title_str and not parts_str:
+            continue
+        plates_out.append({
+            'plate': pno_clean,
+            'title': title_str,
+            'parts': parts_str,
+            'partCodes': part_codes,
+            'colors': ' + '.join(colors_list),
+            'weight': f"{weight_str} g" if weight_str and not weight_str.endswith('g') else weight_str,
+            'time': time_str,
+            'note': (r.get('注意事项') or r.get('摆放与拆料') or '').strip(),
+        })
+
+    colors_out = []
+    for r in colors_rows:
+        cname = (r.get('色名') or r.get('颜色') or r.get('耗材颜色') or r.get('名称') or '').strip()
+        chex = (r.get('参考色') or r.get('屏幕参考色') or r.get('色号') or '').strip()
+        grams = (r.get('正式用量估计 g') or r.get('正式盘估算 g') or r.get('总克数 g') or '').strip()
+        pl = (r.get('对应正式盘号') or r.get('左 1 盘号') or r.get('涉及盘号') or '').strip()
+        if cname:
+            colors_out.append({'name': cname, 'hex': chex, 'grams': grams, 'plates': pl})
+    return parts_out, plates_out, colors_out
+
+# ===== 1. Design Original Turnaround Sheets (原图照片) =====
+SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_0_1798005559785.jpg'
+SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1_1798005559785.jpg'
+SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
+SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
+
+img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
+img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
+img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
+img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
+
+# ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
+gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
+gyu_prod_pegs  = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/方块插接预览.png', 'gyutaro-prod-pegs.webp')
+gyu_prod_face  = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/面部调整对比.png', 'gyutaro-prod-face.webp')
+
+tan_prod_hero   = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/彩色成品渲染.png', 'tanjiro-prod-hero.webp')
+tan_prod_3view  = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/三视尺寸图.png', 'tanjiro-prod-3view.webp')
+tan_prod_head   = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/头部拆件总览.png', 'tanjiro-prod-head.webp')
+tan_prod_exp    = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/插销装配分解图.png', 'tanjiro-prod-explode.webp')
+tan_prod_plates = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/20盘换料清单.png', 'tanjiro-prod-plates.webp')
+tan_prod_face   = copy_img('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/肤色眉骨斜侧.png', 'tanjiro-prod-face.webp')
+
+# ===== 3. Stage Real Downloadable Print Packages & Blueprints (Clean ASCII URLs + Chinese download names) =====
+dl_gyu_pdf, sz_gyu_pdf = stage_download_file(
+    '/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/00-打印与插销装配图纸.pdf',
+    'gyutaro-v2.1-blueprint.pdf'
+)
+dl_gyu_3mf, sz_gyu_3mf = build_zip(
+    'gyutaro-v2.1-3mf-kit.zip',
+    [
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/3MF', '3MF'),
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/逐盘装料表.csv', '逐盘装料表.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/零件与壁厚.csv', '零件与壁厚.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/00-先读我.txt', '00-先读我.txt'),
+    ]
+)
+dl_gyu_bom, sz_gyu_bom = build_zip(
+    'gyutaro-v2.1-bom.zip',
+    [
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/逐盘装料表.csv', '逐盘装料表.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/零件与壁厚.csv', '零件与壁厚.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/00-先读我.txt', '00-先读我.txt'),
+    ]
+)
+dl_gyu_img, sz_gyu_img = stage_download_file(SRC_GYUTARO, 'gyutaro-turnaround.jpg')
+
+dl_tan_pdf, sz_tan_pdf = stage_download_file(
+    '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/X2D_160mm_炭治郎_内耳与侧耳分件版_插销装配图册.pdf',
+    'tanjiro-v5-blueprint.pdf'
+)
+dl_tan_3mf, sz_tan_3mf = build_zip(
+    'tanjiro-v5-3mf-kit.zip',
+    [
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/3MF', '3MF'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/20盘换料清单.png', '20盘换料清单.png'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/分色备料.csv', '分色备料.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/逐盘装料与换色.csv', '逐盘装料与换色.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/零件尺寸与壁厚.csv', '零件尺寸与壁厚.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/先读我.txt', '先读我.txt'),
+    ]
+)
+dl_tan_bom, sz_tan_bom = build_zip(
+    'tanjiro-v5-bom.zip',
+    [
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/20盘换料清单.png', '20盘换料清单.png'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/三视尺寸图.png', '三视尺寸图.png'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/分色备料.csv', '分色备料.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/逐盘装料与换色.csv', '逐盘装料与换色.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/零件尺寸与壁厚.csv', '零件尺寸与壁厚.csv'),
+        ('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/先读我.txt', '先读我.txt'),
+    ]
+)
+dl_tan_img, sz_tan_img = stage_download_file(SRC_TANJIRO, 'tanjiro-turnaround.jpg')
+dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg')
+dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
+
+# ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
+gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
+gyu_exp = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-分解示意.glb')
+gyu_real_offsets = {}
+for name, n_asm in gyu_asm['nodes'].items():
+    if name in gyu_exp['nodes']:
+        c0 = np.array(n_asm['center'])
+        c1 = np.array(gyu_exp['nodes'][name]['center'])
+        gyu_real_offsets[name] = [round(float(v), 2) for v in (c1 - c0)]
+
+tanjiro_glb = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/预览/160mm_彩色装配.glb')
+
+gyu_grp, gyu_exp_map = compute_offsets(gyu_asm, gyu_real_offsets)
+tan_grp, tan_exp = compute_offsets(tanjiro_glb)
+
+gyu_parts, gyu_plates, _ = parse_parts_and_plates(
+    gyu_asm,
+    '/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/零件与壁厚.csv',
+    '/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/逐盘装料表.csv',
+    '',
+)
+tan_parts, tan_plates, tan_colors = parse_parts_and_plates(
+    tanjiro_glb,
+    '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/零件尺寸与壁厚.csv',
+    '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/逐盘装料与换色.csv',
+    '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/分色备料.csv',
+)
+
+gyu_glb_sz = fmt_size((ROOT / 'public' / 'models' / 'gyutaro-v2.1.glb').stat().st_size) if (ROOT / 'public' / 'models' / 'gyutaro-v2.1.glb').exists() else '5.7 MB'
+tan_glb_sz = fmt_size((ROOT / 'public' / 'models' / 'tanjiro-v5.glb').stat().st_size) if (ROOT / 'public' / 'models' / 'tanjiro-v5.glb').exists() else '3.8 MB'
+
+catalog = {
+    'brand': {
+        'name': '弦月造物',
+        'en': 'KIZUKI LAB',
+        'tagline': '鬼灭 × LABUBU · 160mm 精密分色潮玩工坊',
+        'contact': {
+            'wechat': 'KIZUKI_LAB_3D',
+            'email': 'studio@kizukilab.design',
+            'hours': '周一至周日 10:00 – 22:00（48 小时内响应定制评估）',
+            'note': '支持来图建模、拓竹 X2D 多色代打精修、专属改色与 200mm 典藏放大定制',
+        },
+    },
+    'characters': [
+        {
+            'id': 'gyutaro',
+            'faction': 'upper',
+            'rankKanji': '陆',
+            'rankLabel': '上弦之陆',
+            'name': '妓夫太郎',
+            'enName': 'GYUTARO',
+            'subtitle': '双血镰 · V2.1 面部微调版 · 29 件方块插销装配',
+            'tagline': '全绿发绿耳与黑绿挑染双配色方案 · 实心方块零胶定位',
+            'has3D': True,
+            'printReady': True,
+            'accent': '#85d62d',
+            'accent2': '#e23f4d',
+            'sizeMm': [round(v, 2) for v in gyu_asm['sizeMm']],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': 29, 'plates': 13, 'colors': 10, 'weight': '275.7 g', 'time': '29h 59m'},
+            'versions': [
+                {'id': 'v2.1', 'label': 'Ver. 2.1 面部微调版', 'short': 'V2.1', 'model': './models/gyutaro-v2.1.glb', 'note': '移除额头与两颊散斑，保留鼻梁黑纹、鼻头与笑线，29 件方块插销装配'},
+            ],
+            'defaultVersion': 'v2.1',
+            'materialNames': {
+                'ink': '炭黑发/裤', 'lime': '嫩芽绿发梢', 'olive': '橄榄黄字瞳', 'pink': '耳衬色',
+                'red': '血镰绯红', 'wine': '血纹暗红', 'plum': '暗梅紫腰带', 'ash': '石墨灰毛衣',
+                'skin': '蜜桃肤', 'snow': '暖白齿眼'
+            },
+            'materials': gyu_asm['materials'],
+            'presets': [
+                {
+                    'id': 'green-full-black-inner',
+                    'name': '全绿发 · 绿耳黑衬',
+                    'desc': '与设计原图一致（全绿发耳 + 炭黑内耳）',
+                    'swatches': ['#74c828', '#1f2024', '#d4262a', '#4c4c50'],
+                    'overrides': {'lime': '#83d633'},
+                    'nodeOverrides': {
+                        'H01 发壳与双耳': {'ink': '#70c226', 'lime': '#86d936'},
+                        'H02 左耳内衬': {'pink': '#1f2024'},
+                        'H03 右耳内衬': {'pink': '#1f2024'},
+                    }
+                },
+                {
+                    'id': 'v2-original',
+                    'name': '黑绿挑染 · 粉耳原版',
+                    'desc': 'X2D V2.1 实切原厂黑发绿梢 + 藕粉内耳',
+                    'swatches': ['#242326', '#A4C43C', '#E8949B', '#B53332'],
+                    'overrides': {},
+                    'nodeOverrides': {}
+                },
+                {
+                    'id': 'blood-toxic',
+                    'name': '血镰幽毒',
+                    'desc': '荧毒翠发 × 炽绯血镰 × 玄黑毛衣',
+                    'swatches': ['#5ee048', '#15151a', '#ff2e3d', '#541a31'],
+                    'overrides': {'lime': '#5ee048', 'red': '#ff2e3d', 'ash': '#2a2b33'},
+                    'nodeOverrides': {
+                        'H01 发壳与双耳': {'ink': '#3da82d', 'lime': '#6cf054'},
+                        'H02 左耳内衬': {'pink': '#18181f'},
+                        'H03 右耳内衬': {'pink': '#18181f'},
+                    }
+                },
+                {
+                    'id': 'resin',
+                    'name': '素模灰阶',
+                    'desc': '工业雕塑审形灰模',
+                    'swatches': ['#8f939e', '#636875', '#b8bcc7', '#d8dbe3'],
+                    'overrides': {'ink': '#585d69', 'lime': '#9ca1ad', 'olive': '#b3b8c4', 'pink': '#a6abb8', 'red': '#7c818f', 'wine': '#626673', 'plum': '#6f7482', 'ash': '#7b808c', 'skin': '#aeb3bf', 'snow': '#d9dce6'},
+                    'nodeOverrides': {}
+                },
+            ],
+            'defaultPreset': 'green-full-black-inner',
+            'callouts': [
+                {'node': 'H01 发壳与双耳', 'label': '全绿发壳与双耳', 'side': 'right'},
+                {'node': 'F01 上脸面壳', 'label': '上弦陆精修面壳', 'side': 'left'},
+                {'node': 'D01 左镰刀与贯穿柄', 'label': '左血镰与贯穿柄', 'side': 'left'},
+                {'node': 'D02 右镰刀与贯穿柄', 'label': '右血镰与贯穿柄', 'side': 'right'},
+                {'node': 'B04 两色交叠腰带', 'label': '绯红暗梅交叠腰带', 'side': 'left'},
+                {'node': 'P02 腰部直方柱', 'label': '实心方块插销骨架', 'side': 'right'},
+            ],
+            'offsetsGrouped': gyu_grp,
+            'offsetsExploded': gyu_exp_map,
+            'parts': gyu_parts,
+            'plates': gyu_plates,
+            'designSheet': {
+                'src': img_gyutaro,
+                'title': '上弦之陆 · 妓夫太郎 全绿发三面设计原图',
+                'spec': '正面 / 侧前 / 背面 · 全绿发壳 + 双血镰设定',
+                'downloadUrl': dl_gyu_img,
+                'downloadSize': sz_gyu_img,
+                'palette': ['#74c828', '#1f2024', '#d4262a', '#713649', '#f1be9d'],
+            },
+            'finishedPhotos': [
+                {'id': 'green-render', 'title': '全绿发 · 绿耳黑衬版（推荐成品）', 'edition': '全绿发 · 绿耳黑衬', 'src': img_gyutaro, 'desc': '高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。'},
+                {'id': 'v21-render',   'title': 'V2.1 黑绿挑染 · 粉耳标准成品', 'edition': '黑绿挑染 · 粉耳原版', 'src': gyu_prod_3view, 'desc': '拓竹 X2D 双喷头直出 12 盘多色 PLA 分区渲染效果。'},
+                {'id': 'face-diff',    'title': 'V2.1 面部精修微距对比', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_face, 'desc': '移除额头与两颊散斑，保留干净肤色面壳、鼻梁黑纹与九齿笑线。'},
+                {'id': 'pegs-check',   'title': '颈肩实心方块插销结构预览', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_pegs, 'desc': '含 00 盘三档尺寸试配销，先试手感再印大件，免胶稳固承托双镰。'},
+            ],
+            'downloads': [
+                {'title': '打印与插销装配图纸（PDF 全册）', 'format': 'PDF', 'size': sz_gyu_pdf, 'url': dl_gyu_pdf, 'filename': '上弦之陆-妓夫太郎-V2.1-打印与插销装配图纸.pdf', 'desc': '含装料表、00 试配盘对照、可拆支撑标注与分步插销组装图'},
+                {'title': '拓竹 X2D 全套 13 盘 3MF 工程包', 'format': '3MF ZIP', 'size': sz_gyu_3mf, 'url': dl_gyu_3mf, 'filename': '上弦之陆-妓夫太郎-V2.1-X2D全套13盘3MF工程.zip', 'desc': '00_Fit 至 12_Scythes 完整 3MF 切片工程 + CSV + 先读我'},
+                {'title': '逐盘装料表与逐件壁厚清单', 'format': 'CSV ZIP', 'size': sz_gyu_bom, 'url': dl_gyu_bom, 'filename': '上弦之陆-妓夫太郎-V2.1-装料表与壁厚清单.zip', 'desc': '耗材克重估算、打印时长、填充与每件最薄壁厚抽样数据'},
+                {'title': '轻量化 3D 预览彩模（GLB）', 'format': 'GLB', 'size': gyu_glb_sz, 'url': './models/gyutaro-v2.1.glb', 'filename': '上弦之陆-妓夫太郎-V2.1-3D彩模.glb', 'desc': '29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览'},
+                {'title': '高清设计原图三视图', 'format': 'JPG', 'size': sz_gyu_img, 'url': dl_gyu_img, 'filename': '上弦之陆-妓夫太郎-全绿发设计三视图.jpg', 'desc': '正/侧前/背三视角高分辨率原始设计图'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': '上弦之陆 · 妓夫太郎 全绿发三面设计图', 'src': img_gyutaro, 'kind': 'turnaround'},
+                {'id': 'prod', 'title': 'V2.1 工程分色三面预览', 'src': gyu_prod_3view, 'kind': 'render'},
+                {'id': 'face', 'title': 'V2.1 面部微调对比图', 'src': gyu_prod_face, 'kind': 'diff'},
+            ],
+        },
+        {
+            'id': 'tanjiro',
+            'faction': 'slayer',
+            'rankKanji': '炭',
+            'rankLabel': '鬼杀队',
+            'name': '灶门炭治郎',
+            'enName': 'TANJIRO KAMADO',
+            'subtitle': '水之呼吸 · V5 内耳与侧耳分件版 · 35 件插销装配',
+            'tagline': '肤色浮雕眉骨 · 独立樱粉内耳与额头火焰纹 · 20 盘双喷头工程',
+            'has3D': True,
+            'printReady': True,
+            'accent': '#2fb886',
+            'accent2': '#e05842',
+            'sizeMm': [round(v, 2) for v in tanjiro_glb['sizeMm']],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': len(tan_parts), 'plates': 20, 'colors': 11, 'weight': '259.9 g', 'time': '20 盘工程'},
+            'versions': [
+                {'id': 'v5', 'label': 'Ver. 5 内耳与侧耳分件版', 'short': 'V5', 'model': './models/tanjiro-v5.glb', 'note': '35 件最新最终版 · 独立粉色内耳、两侧小耳、额头火焰纹与隐藏斜销'},
+            ],
+            'defaultVersion': 'v5',
+            'materialNames': {
+                '松石绿': '市松翠绿', '炭黑': '队服炭黑', '酒红': '酒红发壳', '深枣红': '深枣红瞳鼻',
+                '朱红': '火焰纹朱红', '杏肤色': '杏桃肤色', '暖白': '腰带暖白', '金黄': '队服金扣',
+                '铁灰': '刀镡铁灰', '草履棕': '草履浅棕', '樱粉': '樱粉内耳'
+            },
+            'materials': tanjiro_glb['materials'],
+            'presets': [
+                {'id': 'default', 'name': '市松正统', 'desc': '绿黑格羽织 × 酒红发壳（官方原色）', 'swatches': ['#23966d', '#1b1d21', '#732631', '#c73a32'], 'overrides': {}},
+                {'id': 'hinokami', 'name': '火之神神乐', 'desc': '赤焰羽织 × 灼红日轮刀', 'swatches': ['#c73a2c', '#1b191d', '#8c1f2b', '#f2aa36'], 'overrides': {'松石绿': '#c73a2c', '铁灰': '#c73a2c', '金黄': '#f2aa36'}},
+                {'id': 'water', 'name': '苍浪水息', 'desc': '深海蓝格羽织 × 银辉刀镡', 'swatches': ['#2b7cc9', '#161b26', '#692530', '#cdd7e6'], 'overrides': {'松石绿': '#2b7cc9', '铁灰': '#a7b4c9'}},
+                {'id': 'resin', 'name': '素模灰阶', 'desc': '雕塑灰模审形', 'swatches': ['#8f939e', '#636875', '#b8bcc7', '#d8dbe3'], 'overrides': {'松石绿': '#808591', '炭黑': '#585d69', '酒红': '#6c707d', '深枣红': '#5c606c', '朱红': '#888d99', '杏肤色': '#aeb3bf', '暖白': '#dadde6', '金黄': '#c4c8d4', '铁灰': '#747985', '草履棕': '#9196a3', '樱粉': '#a1a6b3'}},
+            ],
+            'callouts': [
+                {'node': 'H05  垂手侧粉色内耳', 'label': '独立樱粉内耳嵌片', 'side': 'right'},
+                {'node': 'F05  额头火焰纹', 'label': '独立额头火焰纹与斜销', 'side': 'left'},
+                {'node': 'E01  持刀侧耳坠', 'label': '日轮花札耳坠', 'side': 'left'},
+                {'node': 'B01  市松羽织与上衣', 'label': '绿黑市松格羽织', 'side': 'right'},
+                {'node': 'K01  弧形钝刃与定向刀茎', 'label': '日轮黑刀与十四辐透空镡', 'side': 'left'},
+                {'node': 'P01  颈部大销', 'label': '全插销骨架系统', 'side': 'right'},
+            ],
+            'offsetsGrouped': tan_grp,
+            'offsetsExploded': tan_exp,
+            'parts': tan_parts,
+            'plates': tan_plates,
+            'filamentSummary': tan_colors,
+            'designSheet': {
+                'src': img_tanjiro,
+                'title': 'LABUBU × 灶门炭治郎 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 绿黑市松格羽织 + 花札耳坠',
+                'downloadUrl': dl_tan_img,
+                'downloadSize': sz_tan_img,
+                'palette': ['#208462', '#702e39', '#1d2023', '#b6242d', '#f4bf91'],
+            },
+            'finishedPhotos': [
+                {'id': 'hero',   'title': '160mm 彩色成品渲染正面', 'edition': '市松正统', 'src': tan_prod_hero, 'desc': '肤色浮雕眉骨 + 11 色 PLA 分色直出，呈现细腻手工潮玩质感。'},
+                {'id': '3view',  'title': 'A3 1:1 插销装配三视尺寸图', 'edition': '市松正统', 'src': tan_prod_3view, 'desc': '精确标注总高 160.00 mm × 宽 100.54 mm × 深 86.24 mm 与接缝基准。'},
+                {'id': 'head',   'title': '头部拆件总览（内耳/侧耳/火焰纹）', 'edition': '市松正统', 'src': tan_prod_head, 'desc': '独立樱粉内耳、两侧小耳、额头火焰纹与隐藏斜销一图看清。'},
+                {'id': 'exp',    'title': '全身 35 件插销装配分解示意', 'edition': '市松正统', 'src': tan_prod_exp, 'desc': '大销、肩销、面销、十四辐透空刀镡全结构分解路线。'},
+                {'id': 'plates', 'title': '20 盘换料顺序优化清单', 'edition': '市松正统', 'src': tan_prod_plates, 'desc': '按推荐顺序打印可将盘间换卷从 25 次缩减至 15 次。'},
+                {'id': 'face',   'title': '肤色眉骨斜侧微距渲染', 'edition': '市松正统', 'src': tan_prod_face, 'desc': '一体浮雕杏肤色眉骨，过渡自然无拼接缝隙。'},
+            ],
+            'downloads': [
+                {'title': '插销装配图册（16 页高清 PDF）', 'format': 'PDF', 'size': sz_tan_pdf, 'url': dl_tan_pdf, 'filename': '灶门炭治郎-V5-X2D插销装配图册.pdf', 'desc': 'A3 等比例三视图、逐盘装料表、拆支撑指引与头部/刀柄装配图解'},
+                {'title': '拓竹 X2D 全套 20 盘 3MF 工程包', 'format': '3MF ZIP', 'size': sz_tan_3mf, 'url': dl_tan_3mf, 'filename': '灶门炭治郎-V5-X2D全套20盘3MF工程.zip', 'desc': '00_Fit 至 20 盘完整 3MF 工程 + 换料清单图 + CSV + 先读我'},
+                {'title': '20 盘换料清单与尺寸壁厚包', 'format': 'BOM ZIP', 'size': sz_tan_bom, 'url': dl_tan_bom, 'filename': '灶门炭治郎-V5-20盘换料清单与尺寸表.zip', 'desc': '含换料清单 PNG、A3 三视尺寸图 PNG、分色备料与零件壁厚 CSV'},
+                {'title': '轻量化 3D 预览彩模（GLB）', 'format': 'GLB', 'size': tan_glb_sz, 'url': './models/tanjiro-v5.glb', 'filename': '灶门炭治郎-V5-3D彩模.glb', 'desc': '35 个独立分件彩模，兼容 Blender / Web / 手机端查看'},
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_tan_img, 'url': dl_tan_img, 'filename': '灶门炭治郎-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图'},
+            ],
+            'gallery': [
+                {'id': 'turn',  'title': 'LABUBU × 炭治郎 3D 建模三视图', 'src': img_tanjiro, 'kind': 'turnaround'},
+                {'id': 'hero',  'title': 'V5 彩色成品渲染正面', 'src': tan_prod_hero, 'kind': 'render'},
+                {'id': '3view', 'title': '160mm A3 等比例三视尺寸图', 'src': tan_prod_3view, 'kind': 'blueprint'},
+            ],
+        },
+        {
+            'id': 'akaza',
+            'faction': 'upper',
+            'rankKanji': '叁',
+            'rankLabel': '上弦之叁',
+            'name': '猗窝座',
+            'enName': 'AKAZA',
+            'subtitle': '破坏杀 · 玫粉短刺发 · 金边紫马甲三视图',
+            'tagline': '玫红短刺发壳 · 藏蓝武纹字瞳 · 暗紫金边短袍与红珠腕踝饰',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#eb5879',
+            'accent2': '#38a89d',
+            'sizeMm': [112.0, 160.0, 78.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 15 盘', 'colors': 9, 'weight': '预计 230 g', 'time': '可预约加急建模'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '玫红短刺发壳与粉耳衬', 'detail': '饱满层次感刺毛发雕配高对比浅粉内耳，适配双喷头分区打印。'},
+                {'title': '破坏杀藏蓝面纹与金黄字瞳', 'detail': '额头与面颊对称藏蓝刺青，左右字瞳刻「上弦」「叁」，保留九齿笑线。'},
+                {'title': '暗紫金边马甲 × 青翠腰绳 × 念珠腕踝', 'detail': '暗紫无袖背心镶古金滚边、翡翠青编织腰绳配白色武道宽裤与绯红念珠。'},
+            ],
+            'designSheet': {
+                'src': img_akaza,
+                'title': 'LABUBU × 上弦之叁 · 猗窝座 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 玫红刺发 + 藏蓝刺青 + 暗紫金边马甲',
+                'downloadUrl': dl_aka_img,
+                'downloadSize': sz_aka_img,
+                'palette': ['#e24d6e', '#253752', '#562b7c', '#2a9d8f', '#f2cb38'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '上弦之叁 · 猗窝座 设计原画三视图（3D 建模中）', 'edition': '标准破坏杀配色', 'src': img_akaza, 'desc': '已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_aka_img, 'url': dl_aka_img, 'filename': '上弦之叁-猗窝座-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 猗窝座 3D 建模三视图', 'src': img_akaza, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'nezuko',
+            'faction': 'slayer',
+            'rankKanji': '祢',
+            'rankLabel': '鬼杀队',
+            'name': '灶门祢豆子',
+            'enName': 'NEZUKO KAMADO',
+            'subtitle': '血鬼术 · 爆血 · 竹筒麻叶纹和服三视图',
+            'tagline': '墨黑炽橙波浪长发 · 翡翠竹筒与樱粉麻叶纹和服 · 3D 分件排期中',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#f28ab2',
+            'accent2': '#63b468',
+            'sizeMm': [102.0, 160.0, 76.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 16 盘', 'colors': 9, 'weight': '预计 210 g', 'time': '可预约加急建模'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '墨黑波浪长发 × 炽橙发梢', 'detail': '波浪发梢分色接缝沿卷度自然过渡，附左耳樱粉蝴蝶结独立小件。'},
+                {'title': '翡翠竹筒与绯红系带', 'detail': '竹节凸环独立插接，卡位贴合面部腮弧，避免遮挡樱粉圆瞳。'},
+                {'title': '麻叶纹粉和服 × 红白市松腰带', 'detail': '黑色羽织外罩 + 浮雕麻叶纹粉色和服 + 红白格腰封，层次分明。'},
+            ],
+            'designSheet': {
+                'src': img_nezuko,
+                'title': 'LABUBU × 灶门祢豆子 3D 建模三视图原稿',
+                'spec': '正视图 / 侧面 / 背面 · 麻叶纹和服 + 翡翠竹筒设定',
+                'downloadUrl': dl_nez_img,
+                'downloadSize': sz_nez_img,
+                'palette': ['#1e1e24', '#ff7a1f', '#f28ab2', '#63b468', '#d9363e'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '设计原画三视图（3D 建模中）', 'edition': '标准麻叶纹配色', 'src': img_nezuko, 'desc': '已完成高清三视图定稿，支持预约 3D 分件加急建模与首发成品打印。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_nez_img, 'url': dl_nez_img, 'filename': '灶门祢豆子-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 祢豆子 3D 建模三视图', 'src': img_nezuko, 'kind': 'turnaround'},
+            ],
+        },
+    ],
+}
+
+(DATA_DIR / 'catalog.json').write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding='utf-8')
+print('Wrote full portal catalog.json successfully!')
+for c in catalog['characters']:
+    print(f"  {c['rankLabel']} {c['name']}: 3D={c['has3D']}, photos={len(c['finishedPhotos'])}, downloads={len(c['downloads'])}, parts={len(c.get('parts', []))}")

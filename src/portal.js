@@ -268,7 +268,7 @@ export class PortalController {
         <div class="hero-card-body">
           <div>
             <b>IP 工艺实验档案</b>
-            <span>炭治郎 V5 (3D) + 5 款高精分色三视图</span>
+            <span>炭治郎 V5 (3D) + ${demonList.filter((c) => !c.has3D).length} 款高精分色三视图</span>
           </div>
           <a href="#designs" class="hero-card-pill" id="mosaicAllLink">全部档案</a>
         </div>
@@ -330,6 +330,7 @@ export class PortalController {
                 </button>
               `;
             }).join('')}
+            ${items.length % 4 !== 0 ? `<button type="button" class="series-mini-thumb series-mini-more" data-s-filter-more="${ser.id}"><b>+${items.length}</b><span>查看全部原图</span></button>` : ''}
           </div>
         `;
 
@@ -362,6 +363,15 @@ export class PortalController {
           else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
         });
       });
+      const filterMoreBtn = card.querySelector('[data-s-filter-more]');
+      if (filterMoreBtn) {
+        filterMoreBtn.addEventListener('click', () => {
+          this.activeSeriesFilter = ser.id;
+          this._renderDesignFilterBar();
+          this._renderDesignGrid();
+          $('#designs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
       card.querySelector('[data-s-filter]').addEventListener('click', () => {
         this.activeSeriesFilter = ser.id;
         this._renderDesignFilterBar();
@@ -700,6 +710,7 @@ export class PortalController {
     const map = {
       gyutaro: '上弦之陆 · 妓夫太郎 (V2.1)',
       tanjiro: '灶门炭治郎 (V5 内耳分件版)',
+      kokushibo: '上弦之壹 · 黑死牟（三视图参考）',
       akaza: '上弦之叁 · 猗窝座 (预约 3D 建模/打印)',
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',

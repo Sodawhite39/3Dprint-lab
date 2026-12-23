@@ -345,6 +345,7 @@ SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc7
 SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
 SRC_INOSUKE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025660452.jpg'
 SRC_SQUIRTLE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025799069.jpg'
+SRC_KOKUSHIBO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028392333.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
@@ -353,6 +354,7 @@ img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
 img_inosuke = copy_img(SRC_INOSUKE, 'inosuke-turnaround.webp')
 img_squirtle = copy_img(SRC_SQUIRTLE, 'squirtle-turnaround.webp')
+img_kokushibo = copy_img(SRC_KOKUSHIBO, 'kokushibo-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -422,6 +424,7 @@ dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
 dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
 dl_ino_img, sz_ino_img = stage_download_file(SRC_INOSUKE, 'inosuke-turnaround.jpg')
 dl_squ_img, sz_squ_img = stage_download_file(SRC_SQUIRTLE, 'squirtle-turnaround.jpg')
+dl_kok_img, sz_kok_img = stage_download_file(SRC_KOKUSHIBO, 'kokushibo-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -532,11 +535,11 @@ catalog = {
             'name': '鬼灭之刃 × LABUBU 精密分色实验线',
             'enName': 'DEMON SLAYER × LABUBU CRAFT LAB',
             'subtitle': '验证 29–35 件实心插销免胶免手涂多色结构工艺',
-            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 6 款高清三视图供工艺交流。',
+            'desc': '以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 7 款高清三视图供工艺交流。',
             'accent': '#2c8c5e',
             'accent2': '#c94a3d',
             'highlights': ['工艺演示 · 开源交流', '29–35 件插销分色', '网页 3D 拆解验货样机', 'PDF + 3MF 图纸直下'],
-            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '6 款三视图档案开放检视'],
+            'roadmap': ['妓夫太郎 V2.1（3D 可拆）', '灶门炭治郎 V5（3D 可拆）', '7 款三视图档案开放检视'],
         },
         {
             'id': 'pokemon-life',
@@ -737,6 +740,49 @@ catalog = {
                 {'id': 'turn',  'title': 'LABUBU × 炭治郎 3D 建模三视图', 'src': img_tanjiro, 'kind': 'turnaround'},
                 {'id': 'hero',  'title': 'V5 彩色成品渲染正面', 'src': tan_prod_hero, 'kind': 'render'},
                 {'id': '3view', 'title': '160mm A3 等比例三视尺寸图', 'src': tan_prod_3view, 'kind': 'blueprint'},
+            ],
+        },
+        {
+            'id': 'kokushibo',
+            'series': 'demon-labubu',
+            'categoryTag': '160mm 分色手办',
+            'faction': 'upper',
+            'rankKanji': '壹',
+            'rankLabel': '上弦之壹',
+            'name': '黑死牟',
+            'enName': 'KOKUSHIBO',
+            'subtitle': '月之呼吸 · 绯尖高马尾六目 · 虚哭神去血目长刀',
+            'tagline': '墨黑绯红挑染高马尾 · 六只红边金瞳与斑纹 · 血目日轮刀与黑刀鞘三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#b5283a',
+            'accent2': '#e2b23b',
+            'sizeMm': [126.0, 160.0, 96.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 18 盘', 'colors': 9, 'weight': '预计 270 g', 'time': '工艺三视图已定稿'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '墨黑绯红挑染刺发与高马尾', 'detail': '双层尖刺发簇与脑后层次高马尾均带暗绯红发梢，配绯尖黑兔耳与杏粉耳衬。'},
+                {'title': '六目红边金瞳与额颌斑纹', 'detail': '主眼刻「上弦」「壹」，上下辅眼对称排布并衔接额头与下颌绯红斑纹。'},
+                {'title': '虚哭神去血目长刀 × 素白腰带剑道袴', 'detail': '右手持嵌满金瞳的暗红肉刃长刀，左手握黑刀鞘，配白结腰带与褶皱墨黑武士袴。'},
+            ],
+            'designSheet': {
+                'src': img_kokushibo,
+                'title': 'LABUBU × 上弦之壹 · 黑死牟 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 绯尖高马尾 + 六目金瞳 + 虚哭神去血目长刀',
+                'downloadUrl': dl_kok_img,
+                'downloadSize': sz_kok_img,
+                'palette': ['#1e1f24', '#9e2030', '#e5bc3a', '#f2efe9', '#e8c4a6'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '上弦之壹 · 黑死牟 设计原画三视图（3D 建模中）', 'edition': '月之呼吸标准配色', 'src': img_kokushibo, 'desc': '已完成高清三视图定稿，支持免费下载原图与结构参考检视。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_kok_img, 'url': dl_kok_img, 'filename': '上弦之壹-黑死牟-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 黑死牟 3D 建模三视图', 'src': img_kokushibo, 'kind': 'turnaround'},
             ],
         },
         {

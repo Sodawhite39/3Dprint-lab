@@ -842,10 +842,22 @@ body:not(.paper-mode) .orig-actions .act-primary {
 }
 .series-thumb-strip {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
   margin-top: 2px;
 }
+.series-mini-more {
+  background: var(--surface-tinted) !important;
+  border-style: dashed !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--brand);
+}
+.series-mini-more b { font-family: var(--font-mono); font-size: 16px; line-height: 1; }
+.series-mini-more span { font-size: 10px; color: var(--ink-dim); }
 .series-mini-thumb {
   position: relative;
   aspect-ratio: 16 / 10;

@@ -2,20 +2,25 @@
    MATURE BRAND PORTAL STYLES (3DPRINT LAB · 造物工坊)
    ========================================================= */
 
-html { scroll-behavior: smooth; }
-
-/* Allow scrolling in Portal mode; lock viewport in Studio mode */
-html, body {
-  overflow-x: hidden;
+/* Native viewport scrolling in Portal mode; lock viewport ONLY in Studio mode */
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
   overflow-y: auto;
+  height: auto;
+}
+body {
+  overflow: visible;
   height: auto;
   min-height: 100%;
   user-select: text;
   -webkit-user-select: text;
 }
+html:has(body.in-studio),
 body.in-studio {
   overflow: hidden;
   height: 100%;
+  overscroll-behavior: none;
   user-select: none;
   -webkit-user-select: none;
 }

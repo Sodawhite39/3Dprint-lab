@@ -360,7 +360,7 @@ SRC_DOUMA_V2 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2
 SRC_DOUMA_V3 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029595143.jpg'
 SRC_DOUMA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029597398.jpg'
 SRC_GYOKKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031087712.jpg'
-SRC_ZOHAKUTEN = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798031424476.jpg'
+SRC_ZOHAKUTEN = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798039942229.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro_v1 = copy_img(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.webp')
@@ -1057,8 +1057,8 @@ catalog = {
             'rankLabel': '上弦之肆',
             'name': '憎珀天',
             'enName': 'ZOHAKUTEN',
-            'subtitle': '血鬼术 · 五面憎字雷鼓环 · 古金领饰与双牙鼓槌',
-            'tagline': '墨黑刺发双褐角 · 背负五面「憎」字木纹雷鼓环 · 深棕毛绒身与古金褶领三视图',
+            'subtitle': '血鬼术 · 五面憎字雷鼓环 · 古金领饰与双刃鼓槌',
+            'tagline': '墨黑刺发双褐角 · 正序「上弦」「肆」金瞳 · 背负五面「憎」字雷鼓环三视图',
             'has3D': False,
             'printReady': False,
             'accent': '#b8832c',
@@ -1069,14 +1069,14 @@ catalog = {
             'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
             'defaultVersion': 'design-v1',
             'designNotes': [
-                {'title': '墨黑双角刺发 × 上弦肆金瞳与菱纹', 'detail': '双侧褐角独立插接于黑发壳，额心深褐菱形印记与「上弦」「肆」鎏金字瞳清晰锐利。'},
+                {'title': '墨黑双角刺发 × 正序「上弦」「肆」金瞳', 'detail': '双侧褐角独立插接于黑发壳，额心深褐菱形印记与左「上弦」右「肆」鎏金字瞳清晰锐利。'},
                 {'title': '背部五面「憎」字铆钉木纹雷鼓环', 'detail': '青铜木环串联五面带黑色铆钉与立体「憎」字鼓面的雷神太鼓，背部插销支撑稳固。'},
-                {'title': '古金折扇领 × 深棕毛绒身 × 双牙鼓槌', 'detail': '鎏金褶领配素白绳结腰带与深褐毛绒全身，左右手对称握持金柄双獠牙雷鼓槌。'},
+                {'title': '古金折扇领 × 深棕毛绒身 × 金柄骨刃鼓槌', 'detail': '鎏金褶领配素白绳结腰带与深褐毛绒全身，左右手对称握持金柄象牙白双头鼓槌。'},
             ],
             'designSheet': {
                 'src': img_zohakuten,
                 'title': 'LABUBU × 上弦之肆 · 憎珀天 3D 建模三视图原稿',
-                'spec': '正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与双牙鼓槌',
+                'spec': '正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与金柄骨刃鼓槌',
                 'downloadUrl': dl_zoh_img,
                 'downloadSize': sz_zoh_img,
                 'palette': ['#232328', '#5b4030', '#caa044', '#ece0c6', '#f2f0ea'],

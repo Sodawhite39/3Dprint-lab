@@ -4099,8 +4099,8 @@
       "rankLabel": "上弦之肆",
       "name": "憎珀天",
       "enName": "ZOHAKUTEN",
-      "subtitle": "血鬼术 · 五面憎字雷鼓环 · 古金领饰与双牙鼓槌",
-      "tagline": "墨黑刺发双褐角 · 背负五面「憎」字木纹雷鼓环 · 深棕毛绒身与古金褶领三视图",
+      "subtitle": "血鬼术 · 五面憎字雷鼓环 · 古金领饰与双刃鼓槌",
+      "tagline": "墨黑刺发双褐角 · 正序「上弦」「肆」金瞳 · 背负五面「憎」字雷鼓环三视图",
       "has3D": false,
       "printReady": false,
       "accent": "#b8832c",
@@ -4130,24 +4130,24 @@
       "defaultVersion": "design-v1",
       "designNotes": [
         {
-          "title": "墨黑双角刺发 × 上弦肆金瞳与菱纹",
-          "detail": "双侧褐角独立插接于黑发壳，额心深褐菱形印记与「上弦」「肆」鎏金字瞳清晰锐利。"
+          "title": "墨黑双角刺发 × 正序「上弦」「肆」金瞳",
+          "detail": "双侧褐角独立插接于黑发壳，额心深褐菱形印记与左「上弦」右「肆」鎏金字瞳清晰锐利。"
         },
         {
           "title": "背部五面「憎」字铆钉木纹雷鼓环",
           "detail": "青铜木环串联五面带黑色铆钉与立体「憎」字鼓面的雷神太鼓，背部插销支撑稳固。"
         },
         {
-          "title": "古金折扇领 × 深棕毛绒身 × 双牙鼓槌",
-          "detail": "鎏金褶领配素白绳结腰带与深褐毛绒全身，左右手对称握持金柄双獠牙雷鼓槌。"
+          "title": "古金折扇领 × 深棕毛绒身 × 金柄骨刃鼓槌",
+          "detail": "鎏金褶领配素白绳结腰带与深褐毛绒全身，左右手对称握持金柄象牙白双头鼓槌。"
         }
       ],
       "designSheet": {
-        "src": "./images/zohakuten-turnaround.webp?v=914961e7",
+        "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
         "title": "LABUBU × 上弦之肆 · 憎珀天 3D 建模三视图原稿",
-        "spec": "正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与双牙鼓槌",
-        "downloadUrl": "./downloads/zohakuten-turnaround.jpg?v=6e8e522f",
-        "downloadSize": "293 KB",
+        "spec": "正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与金柄骨刃鼓槌",
+        "downloadUrl": "./downloads/zohakuten-turnaround.jpg?v=8d43a9e9",
+        "downloadSize": "294 KB",
         "palette": [
           "#232328",
           "#5b4030",
@@ -4161,7 +4161,7 @@
           "id": "turn",
           "title": "上弦之肆 · 憎珀天 设计原画三视图（3D 建模中）",
           "edition": "五雷鼓古金标准配色",
-          "src": "./images/zohakuten-turnaround.webp?v=914961e7",
+          "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
           "desc": "已完成高清三视图定稿，补齐上弦壹至陆全员三视图档案。"
         }
       ],
@@ -4169,8 +4169,8 @@
         {
           "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "293 KB",
-          "url": "./downloads/zohakuten-turnaround.jpg?v=6e8e522f",
+          "size": "294 KB",
+          "url": "./downloads/zohakuten-turnaround.jpg?v=8d43a9e9",
           "filename": "上弦之肆-憎珀天-高清建模设计三视图.jpg",
           "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
         }
@@ -4179,7 +4179,7 @@
         {
           "id": "turn",
           "title": "LABUBU × 憎珀天 3D 建模三视图",
-          "src": "./images/zohakuten-turnaround.webp?v=914961e7",
+          "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
           "kind": "turnaround"
         }
       ]

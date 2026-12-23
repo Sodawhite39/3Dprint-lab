@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>造物工坊 3DPRINT LAB · 跨 IP 分色潮玩与宝可梦生活器物 3D 打印工坊</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='2' width='28' height='28' rx='8' fill='%23161024' stroke='%23dfb04c' stroke-width='2'/><path d='M16 7 24 11.5v9L16 25l-8-4.5v-9L16 7Z' fill='none' stroke='%23dfb04c' stroke-width='1.8'/><path d='M16 16 24 11.5M16 16v9M16 16 8 11.5' stroke='%23dfb04c' stroke-width='1.5'/></svg>">
+<title>造物工坊 3DPRINT LAB · 原创实用生活器物 · 私人与企业 3D 打印定制工坊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='2' width='28' height='28' rx='8' fill='%23FAF8F4' stroke='%23181A1F' stroke-width='2'/><path d='M16 7 24 11.5v9L16 25l-8-4.5v-9L16 7Z' fill='none' stroke='%23181A1F' stroke-width='1.8'/><path d='M16 16 24 11.5M16 16v9M16 16 8 11.5' stroke='%23CF5628' stroke-width='1.8'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="paper-mode">
 <div id="backdrop" aria-hidden="true">
   <div class="shoji-grid"></div>
   <div class="stage-halo"></div>
@@ -33,21 +33,21 @@
         </div>
         <div class="site-logo-text">
           <strong>造物工坊 <em>3DPRINT LAB</em></strong>
-          <span>分色潮玩 × 宝可梦生活器物 · 3D 图纸工坊</span>
+          <span>原创生活器物 · 私人/企业定制 · 3D 验货工坊</span>
         </div>
       </a>
 
       <nav class="site-links" aria-label="主导航">
         <a href="#hero" class="active" data-nav="hero">首页</a>
-        <a href="#series" data-nav="series">两大系列</a>
+        <a href="#originals" data-nav="originals">原创与定制</a>
+        <a href="#series" data-nav="series">IP 工艺实验</a>
         <a href="#designs" data-nav="designs">设计原图</a>
-        <a href="#studioPreview" data-nav="studioPreview">3D 拆解</a>
         <a href="#prints" data-nav="prints">图纸与成品</a>
-        <a href="#custom" data-nav="custom">定制与联系</a>
+        <a href="#custom" data-nav="custom">发起定制</a>
       </nav>
 
       <div class="site-nav-actions">
-        <button type="button" id="portalThemeToggle" class="glass-pill icon-pill" aria-label="切换暗夜/纸白主题" title="切换暗夜展台 / 暖白纸面">
+        <button type="button" id="portalThemeToggle" class="glass-pill icon-pill" aria-label="切换暖白/暗夜主题" title="切换暖白美术馆 / 钛灰暗夜展台">
           <svg viewBox="0 0 24 24" class="icon-moon"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z"/></svg>
           <svg viewBox="0 0 24 24" class="icon-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
         </button>
@@ -66,93 +66,175 @@
         <div class="hero-copy">
           <div class="hero-eyebrow">
             <span class="pulse-dot"></span>
-            <span>3DPRINT LAB · 鬼灭 × LABUBU 潮玩手办 · 宝可梦 × 生活实用器物</span>
+            <span>3DPRINT LAB · 自有原创生活器物 · 私人与企业 3D 打印定制</span>
           </div>
-          <h1>从一纸设计原图，<br>打造<em>分色潮玩与实用生活器物</em></h1>
+          <h1>原创实用造物与专属定制，<br>打印前先在网页<em>3D 拆解调色</em></h1>
           <p class="hero-lead">
-            两大原创多色 3D 打印产品线同步开放：既有「鬼灭之刃 × LABUBU」精密分色收藏手办，
-            也有「宝可梦 × 生活用品」桌面实用器物（存钱罐、收纳、笔筒等）。原图放大、网页 3D 拆解换色、全套图纸直下与 1v1 定制一站直达。
+            专注高精度多色 3D 打印设计与柔性制造：推出自主版权原创桌面生活器物，提供 1v1 私人来图与企业小批量伴手礼定制（独家支持打印前网页 3D 拆解验货与实时换色），并开放跨 IP 工艺实验室与开源图纸。
           </p>
           <div class="hero-cta-row">
-            <button type="button" class="cta-gold cta-lg" id="heroEnterStudio">
-              <svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/></svg>
-              <span>进入 3D 拆解与换色展台</span>
-            </button>
-            <a href="#series" class="cta-ghost cta-lg">
-              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
-              <span>浏览两大产品线</span>
+            <a href="#custom" class="cta-gold cta-lg">
+              <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              <span>发起私人 / 企业定制</span>
             </a>
-            <a href="#prints" class="cta-text">自助下载图纸 →</a>
+            <button type="button" class="cta-ghost cta-lg" id="heroEnterStudio">
+              <svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/></svg>
+              <span>体验 3D 在线拆解验货</span>
+            </button>
+            <a href="#originals" class="cta-text">浏览原创器物 →</a>
           </div>
           <div class="hero-metrics">
-            <div class="metric-item"><strong>2 大系列</strong><span>潮玩手办 × 生活器物</span></div>
-            <div class="metric-item"><strong>7 款档案</strong><span>三视图定稿 &amp; 3D 可拆</span></div>
-            <div class="metric-item"><strong>PDF + 3MF</strong><span>开源图纸自助下载</span></div>
-            <div class="metric-item"><strong>1v1 定制</strong><span>代打 · 改色 · 来图建模</span></div>
+            <div class="metric-item"><strong>自主版权</strong><span>自有原创生活器物线</span></div>
+            <div class="metric-item"><strong>3D 在线验货</strong><span>打印前网页拆解与调色</span></div>
+            <div class="metric-item"><strong>1 件起订</strong><span>私人定制 &amp; 企业伴手礼</span></div>
+            <div class="metric-item"><strong>PDF + 3MF</strong><span>工艺实验图纸开源直下</span></div>
           </div>
         </div>
 
-        <div class="hero-showcase" id="heroShowcase" aria-label="双系列核心作品速览"></div>
+        <div class="hero-showcase" id="heroShowcase" aria-label="核心业务与作品矩阵速览"></div>
       </div>
 
       <!-- Workflow 4-Step Ribbon -->
       <div class="p-container">
         <div class="workflow-ribbon">
-          <a href="#series" class="wf-step">
+          <a href="#originals" class="wf-step">
             <span class="wf-num">01</span>
-            <div><b>按系列挑原图</b><span>鬼灭×LABUBU 潮玩 / 宝可梦生活器物</span></div>
+            <div><b>自有原创生活器物</b><span>自主版权桌面收纳 · 存钱罐 · 花器</span></div>
+          </a>
+          <a href="#customProcess" class="wf-step">
+            <span class="wf-num">02</span>
+            <div><b>私人 &amp; 企业伴手礼定制</b><span>1 件起订 / 10–500 件免开模直印</span></div>
           </a>
           <button type="button" class="wf-step" id="wfOpenStudio">
-            <span class="wf-num">02</span>
-            <div><b>3D 拆解与实时换色</b><span>正交 CAD 标尺 · 单件特写 · 调色</span></div>
+            <span class="wf-num">03</span>
+            <div><b>网页 3D 在线拆解验货</b><span>打印前审尺寸 · 拆结构 · 实时试色</span></div>
           </button>
           <a href="#prints" class="wf-step">
-            <span class="wf-num">03</span>
-            <div><b>图纸下载 &amp; 成品选配</b><span>PDF 图册 + 3MF 工程直下或选成品</span></div>
-          </a>
-          <a href="#custom" class="wf-step">
             <span class="wf-num">04</span>
-            <div><b>专属定制与联系</b><span>潮玩代打 · 生活用品改款 · 来图建模</span></div>
+            <div><b>IP 工艺实验 &amp; 开源图纸</b><span>鬼灭 / 宝可梦多色分件技术展示</span></div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 2. Dual Product Collections (两大产品线) -->
+    <!-- 2. Studio Originals & Bespoke 3D Verification Process (自有原创产品 + 私人/企业定制核心能力) -->
+    <section id="originals" class="p-section">
+      <div class="p-container">
+        <div class="sec-head">
+          <div>
+            <span class="sec-kicker">01 · STUDIO ORIGINALS · 自主版权产品线</span>
+            <h2>自有原创实用生活器物</h2>
+          </div>
+          <p>完全自主设计与版权的自有产品线，无第三方 IP 版权顾虑。围绕桌面效率与治愈系居家美学开发，支持个人选色直印、LOGO 浮雕刻字与企业小批量伴手礼交付。</p>
+        </div>
+
+        <div id="originalsGrid" class="originals-grid"></div>
+
+        <!-- Bespoke & B2B Custom Showcase with Web 3D Pre-Print Verification Moat -->
+        <div id="customProcess" class="custom-spotlight">
+          <div class="cs-head">
+            <div>
+              <span class="sec-kicker">02 · BESPOKE &amp; B2B CUSTOM · 差异化定制服务</span>
+              <h3>私人来图定制 &amp; 企业小批量伴手礼</h3>
+              <p>传统定制只能盲等实物，而在造物工坊，每一单定制都会为你生成专属「网页 3D 在线验货链接」——打印开机前即可亲手旋转核对毫米尺寸、爆炸检视壁厚插销并实时试配色。</p>
+            </div>
+            <div class="cs-cta-stack">
+              <a href="#custom" class="cta-gold">立即填写定制需求</a>
+              <button type="button" class="cta-ghost" id="csTry3DDemo">先体验 3D 验货样机 →</button>
+            </div>
+          </div>
+
+          <div class="cs-track-grid">
+            <div class="cs-track-card">
+              <div class="cs-track-top">
+                <span class="cs-pill terracotta">私人定制 · 1 件起订</span>
+                <span class="cs-leadtime">5–7 天交付</span>
+              </div>
+              <h4>来图造型 / 改色改款 / 专属礼物</h4>
+              <p>发来宠物照片、Q 版人像、喜爱角色草图，或挑选我们的原创实用器物定制配色与铭牌刻字，输出免手涂多色成品或全套 3MF 工程文件。</p>
+              <div class="cs-bullets">
+                <span>支持 120–240 mm 尺寸定制</span>
+                <span>可选成品代打或仅买图纸</span>
+                <span>免费提供 3 套配色方案试看</span>
+              </div>
+            </div>
+
+            <div class="cs-track-card">
+              <div class="cs-track-top">
+                <span class="cs-pill teal">企业 / 活动礼赠 · 10–500 件免开模</span>
+                <span class="cs-leadtime">支持打样与批量阶梯价</span>
+              </div>
+              <h4>品牌吉祥物手办 · 活动伴手礼 · 桌搭文创</h4>
+              <p>无需昂贵注塑开模费，通过多台拓竹 X2D 矩阵直接柔性生产：支持品牌吉祥物立体分色摆件、印刻 LOGO 原创收纳/存钱罐与独立限量编号包装。</p>
+              <div class="cs-bullets">
+                <span>零开模费 · 48h 快速打样</span>
+                <span>自主版权底模可合规商用</span>
+                <span>支持专属配色与品牌浮雕印记</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-steps">
+            <div class="cs-step">
+              <b>STEP 01 · 沟通与评估</b>
+              <span>发送参考图、使用场景或企业需求，48h 内给出分件方案与明确报价。</span>
+            </div>
+            <div class="cs-step">
+              <b>STEP 02 · 三视图定稿</b>
+              <span>输出正/侧/背高清三视图与分色色卡，先敲定外观比例与实用结构。</span>
+            </div>
+            <div class="cs-step is-moat">
+              <b>STEP 03 · 网页 3D 在线拆解验货 ★</b>
+              <span>发送专属 3D 审图链接：自己旋转测尺寸、爆炸看分件、切换配色，满意才打印。</span>
+            </div>
+            <div class="cs-step">
+              <b>STEP 04 · 多色直印与交付</b>
+              <span>0.12 mm 精细层高多色直出、手工精修质检发货，或交付完整 3MF + PDF 图册。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. IP Craft Lab Collections (IP 工艺实验室 · 技术背书与开源展示) -->
     <section id="series" class="p-section">
       <div class="p-container">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">01 · SIGNATURE COLLECTIONS</span>
-            <h2>两大原创 3D 打印产品线</h2>
+            <span class="sec-kicker">03 · IP CRAFT LAB · 工艺展示与开源交流</span>
+            <h2>跨 IP 多色结构工艺实验室</h2>
           </div>
-          <p>同一套高精度多色分件工业标准，衍生出「收藏级 IP 潮玩手办」与「高颜值实用生活器物」两条并行设计脉络，持续上新。</p>
+          <p>用高难度的跨界动漫角色与器物原型，公开验证我们的多色插销分件与工业 CAD 工程实力。</p>
+        </div>
+        <div class="ip-disclaimer">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4m0 4h.01"/></svg>
+          <span><strong>版权与定位说明：</strong>以下鬼灭之刃、宝可梦相关跨界作品为本工坊<strong>工艺演示与开源结构学习档案</strong>（非官方商用授权产品），用于直观展示多色分件、卡扣公差与实用功能融合水平；商业合作与批量定制请选用上方「自主版权原创器物」或委托专属原创设计。</span>
         </div>
         <div id="seriesShowcase" class="series-grid"></div>
       </div>
     </section>
 
-    <!-- 3. Design Original Sheets (设计图纸 / 原图照片) -->
+    <!-- 4. Design Original Sheets (设计图纸 / 原图照片) -->
     <section id="designs" class="p-section">
       <div class="p-container">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">02 · DESIGN ORIGINALS</span>
-            <h2>设计原图与三视图档案</h2>
+            <span class="sec-kicker">04 · DESIGN ARCHIVE · 三视图原图档案</span>
+            <h2>工艺实验三视图与原图档案</h2>
           </div>
-          <p>按系列筛选浏览所有正、侧、背三视图定稿。点击任意原图可进入无损放大灯箱，或直接切入工作台进行标尺检视与 3D 对照。</p>
+          <p>按系列筛选浏览所有高清正、侧、背三视图定稿。点击原图可无损放大，或切入工作台开启正交标尺与 3D 同屏对照。</p>
         </div>
         <div id="designSeriesFilter" class="series-filter-bar" role="tablist" aria-label="按系列筛选设计原图"></div>
         <div id="designGrid" class="design-grid"></div>
       </div>
     </section>
 
-    <!-- 4. Interactive 3D Studio Showcase (3D 拆解与调色入口) -->
+    <!-- 5. Interactive 3D Studio Showcase (3D 拆解与调色入口) -->
     <section id="studioPreview" class="p-section">
       <div class="p-container">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">03 · INTERACTIVE 3D CAD STUDIO</span>
+            <span class="sec-kicker">05 · INTERACTIVE 3D CAD STUDIO · 定制在线验货样机</span>
             <h2>三维正交拆解与实时耗材调色</h2>
           </div>
           <p>复刻精密工业 CAD 审图体验：真·正交无畸变视口、按真实工程坐标逐件爆炸分解、点按任意零件独立特写并支持 180° 正背翻转与逐通道换色。</p>
@@ -161,15 +243,15 @@
       </div>
     </section>
 
-    <!-- 5. Print Blueprints Downloads & Finished Product Gallery (打印图纸下载 + 成品图选择) -->
+    <!-- 6. Print Blueprints Downloads & Finished Product Gallery (打印图纸下载 + 成品图选择) -->
     <section id="prints" class="p-section">
       <div class="p-container">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">04 · PRINT BLUEPRINTS &amp; FINISHED EDITIONS</span>
-            <h2>打印图纸自助下载 · 成品图与配色选配</h2>
+            <span class="sec-kicker">06 · OPEN BLUEPRINTS &amp; SAMPLES · 开源图纸与工艺样件</span>
+            <h2>打印图纸自助下载 · 工艺样件与配色参考</h2>
           </div>
-          <p>切换鬼灭潮玩或宝可梦实用器物查看成品渲染与结构细节；所有 PDF 装配图册、拓竹 X2D 分盘 3MF 工程与设计原图均可在本站免费直下。</p>
+          <p>浏览真实多色渲染样件与结构细节；所有工艺实验 PDF 装配图册、拓竹 X2D 分盘 3MF 工程与三视图原稿均可免费直下参考。</p>
         </div>
 
         <div id="printTabs" class="print-tabs" role="tablist" aria-label="选择角色查看图纸与成品"></div>
@@ -237,15 +319,15 @@
       </div>
     </section>
 
-    <!-- 6. Bespoke Commission & Contact Us (定制与联系我们) -->
+    <!-- 7. Bespoke Commission & Contact Us (定制与联系我们) -->
     <section id="custom" class="p-section">
       <div class="p-container">
         <div class="sec-head">
           <div>
-            <span class="sec-kicker">05 · BESPOKE COMMISSION &amp; CONTACT</span>
-            <h2>专属定制与联系我们</h2>
+            <span class="sec-kicker">07 · COMMISSION &amp; CONTACT · 发起定制与商务合作</span>
+            <h2>专属定制委托与联系我们</h2>
           </div>
-          <p>无论是鬼灭 × LABUBU 成品代打改色，还是想把喜欢的宝可梦做成存钱罐、笔筒、收纳盒、纸巾盒等实用生活器物，欢迎随时联系工作室。</p>
+          <p>支持自有原创实用器物首发改色、1v1 私人来图建模、以及 10–500 件企业活动伴手礼柔性生产，每一单均可先在网页 3D 验货再开机。</p>
         </div>
 
         <div class="custom-grid">
@@ -253,16 +335,16 @@
           <div class="custom-info-col">
             <div class="tier-list">
               <div class="tier-card">
-                <div class="tier-head"><b>01 · 成品代打与精修组装</b><span class="tier-tag">5–7 天交付</span></div>
-                <p>拓竹 X2D 0.12 mm 精细层高多色直印，手工去撑、打磨接缝、插销试配校准，手办与生活器物均可开箱即用。</p>
+                <div class="tier-head"><b>01 · 自有原创器物选色与刻字</b><span class="tier-tag">自主版权 · 3–5 天</span></div>
+                <p>MOD-01 收纳组、BANK-02 存钱罐、VASE-03 花器、DOCK-04 支架均支持自由换色与底座铭牌/品牌 LOGO 浮雕定制。</p>
               </div>
               <div class="tier-card">
-                <div class="tier-head"><b>02 · 专属配色与尺寸定制</b><span class="tier-tag">支持 120–240mm</span></div>
-                <p>支持自由替换发色/战袍/器物主色（可先在 3D 展台调好方案）、定制刻字铭牌及生活器物开口/容量微调。</p>
+                <div class="tier-head"><b>02 · 私人来图 3D 建模与代打</b><span class="tier-tag">1 件起订 · 网页 3D 验货</span></div>
+                <p>发来宠物、人像、手绘草图或心仪造型，提供三视图定稿 + 专属网页 3D 在线拆解换色确认，满意后 0.12 mm 多色直印发货。</p>
               </div>
               <div class="tier-card">
-                <div class="tier-head"><b>03 · 潮玩 / 生活用品来图建模</b><span class="tier-tag">交付 3MF + PDF</span></div>
-                <p>提供角色三视图或生活器物想法（鬼灭全系列、宝可梦存钱罐/笔筒/收纳盒/纸巾盒等），输出完整分色 3MF 与装配图册。</p>
+                <div class="tier-head"><b>03 · 企业/活动小批量伴手礼</b><span class="tier-tag">10–500 件免开模</span></div>
+                <p>品牌吉祥物立体摆件、会议定制桌搭礼盒与限量编号周边，免注塑开模费，48h 打样确认后直接阵列生产交付。</p>
               </div>
             </div>
 
@@ -305,33 +387,37 @@
             <form id="customForm">
               <div class="form-row-2">
                 <label class="field">
-                  <span>定制作品 / 系列</span>
+                  <span>定制品类 / 作品</span>
                   <select id="cfChar" name="character">
-                    <optgroup label="系列一 · 鬼灭之刃 × LABUBU 潮玩手办">
-                      <option value="上弦之陆 · 妓夫太郎 (V2.1)">上弦之陆 · 妓夫太郎 (V2.1 · 3D 就绪)</option>
-                      <option value="灶门炭治郎 (V5 内耳分件版)">灶门炭治郎 (V5 内耳分件版 · 3D 就绪)</option>
-                      <option value="上弦之叁 · 猗窝座 (预约 3D 建模/打印)">上弦之叁 · 猗窝座 (预约 3D 建模/打印)</option>
-                      <option value="灶门祢豆子 (预约 3D 建模/打印)">灶门祢豆子 (预约 3D 建模/打印)</option>
-                      <option value="我妻善逸 (预约 3D 建模/打印)">我妻善逸 (预约 3D 建模/打印)</option>
-                      <option value="嘴平伊之助 (预约 3D 建模/打印)">嘴平伊之助 (预约 3D 建模/打印)</option>
+                    <optgroup label="自有原创实用生活器物（自主版权 · 个人/企业均可）">
+                      <option value="自有原创 · MOD-01 模块化桌面收纳与笔筒组">MOD-01 · 模块化桌面收纳与笔筒组</option>
+                      <option value="自有原创 · BANK-02 原创几何治愈系桌面存钱罐">BANK-02 · 原创几何治愈系桌面存钱罐</option>
+                      <option value="自有原创 · VASE-03 建筑棱纹干花花器与香薰底座">VASE-03 · 建筑棱纹干花花器与香薰底座</option>
+                      <option value="自有原创 · DOCK-04 手机/耳机/钥匙一体理线支架">DOCK-04 · 手机/耳机/钥匙一体理线支架</option>
                     </optgroup>
-                    <optgroup label="系列二 · 宝可梦 × 生活实用器物">
-                      <option value="宝可梦 · 杰尼龟存钱罐 (预约 3D 建模/打印)">宝可梦 · 杰尼龟存钱罐 (背壳投币口)</option>
-                      <option value="宝可梦 × 生活用品定制（笔筒/收纳盒/纸巾盒/支架）">宝可梦 × 生活用品定制（笔筒/收纳盒/纸巾盒等）</option>
+                    <optgroup label="私人来图 &amp; 企业伴手礼专属定制">
+                      <option value="企业/活动小批量伴手礼定制（吉祥物/LOGO 桌搭）">企业/活动伴手礼小批量定制（10–500 件免开模）</option>
+                      <option value="私人来图定制（宠物/人像/专属生活器物建模）">私人来图 1v1 建模定制（1 件起订 · 网页 3D 验货）</option>
                     </optgroup>
-                    <optgroup label="其他跨界与原创定制">
-                      <option value="其他角色 / 来图新建模">其他 IP 角色或创意生活用品 · 来图新建模</option>
+                    <optgroup label="工艺实验室参考结构（个人交流 / 同款结构咨询）">
+                      <option value="上弦之陆 · 妓夫太郎 (V2.1)">上弦之陆 · 妓夫太郎 (V2.1 · 3D 样机)</option>
+                      <option value="灶门炭治郎 (V5 内耳分件版)">灶门炭治郎 (V5 内耳分件版 · 3D 样机)</option>
+                      <option value="上弦之叁 · 猗窝座 (预约 3D 建模/打印)">上弦之叁 · 猗窝座（三视图参考）</option>
+                      <option value="灶门祢豆子 (预约 3D 建模/打印)">灶门祢豆子（三视图参考）</option>
+                      <option value="我妻善逸 (预约 3D 建模/打印)">我妻善逸（三视图参考）</option>
+                      <option value="嘴平伊之助 (预约 3D 建模/打印)">嘴平伊之助（三视图参考）</option>
+                      <option value="宝可梦 · 杰尼龟存钱罐 (预约 3D 建模/打印)">宝可梦 · 杰尼龟存钱罐（结构参考）</option>
                     </optgroup>
                   </select>
                 </label>
                 <label class="field">
                   <span>服务类型</span>
                   <select id="cfService" name="service">
-                    <option value="成品代打与精修组装">成品代打与精修组装</option>
-                    <option value="专属配色 / 改色定制">专属配色 / 改色定制</option>
-                    <option value="IP × 生活实用器物定制（存钱罐/收纳/笔筒等）">IP × 生活实用器物定制（存钱罐/收纳/笔筒）</option>
-                    <option value="200mm 典藏放大版定制">200mm 典藏放大版定制</option>
-                    <option value="来图全新角色 3D 分件建模">来图全新角色 3D 分件建模</option>
+                    <option value="自有原创器物选色 / 刻字直印">自有原创器物选色 / 刻字直印</option>
+                    <option value="私人来图 3D 建模 + 网页验货 + 成品直印">私人来图建模 + 网页 3D 验货 + 成品</option>
+                    <option value="企业/活动小批量伴手礼定制（10–500 件免开模）">企业/活动小批量伴手礼（10–500 件）</option>
+                    <option value="仅定制电子工程图纸（3MF + PDF）">仅定制电子工程图纸（3MF + PDF）</option>
+                    <option value="成品代打与精修组装">已有图纸代打与精修组装</option>
                   </select>
                 </label>
               </div>
@@ -339,7 +425,7 @@
               <div class="form-row-2">
                 <label class="field">
                   <span>期望配色方案</span>
-                  <input type="text" id="cfColorway" name="colorway" value="全绿发 · 绿耳黑衬" placeholder="例如：全绿发绿耳 / 火之神神乐 / 自定义说明">
+                  <input type="text" id="cfColorway" name="colorway" value="陶白 × 焦糖橙 × 曜石炭" placeholder="例如：暖陶白+松石青 / 企业品牌VI色 / 自定义说明">
                 </label>
                 <label class="field">
                   <span>成品高度规格</span>
@@ -399,14 +485,15 @@
     <div class="p-container footer-inner">
       <div class="footer-brand">
         <strong>造物工坊 · 3DPRINT LAB</strong>
-        <span>鬼灭 × LABUBU 分色潮玩 · 宝可梦 × 实用生活器物 · 开源 3D 图纸工坊</span>
+        <span>自有原创实用生活器物 · 私人与企业 3D 定制 · 跨 IP 工艺实验室</span>
       </div>
       <div class="footer-links">
-        <a href="#series">两大系列</a>
+        <a href="#originals">原创与定制</a>
+        <a href="#series">IP 工艺实验</a>
         <a href="#designs">设计原图</a>
         <button type="button" id="footerOpenStudio">3D 拆解展台</button>
-        <a href="#prints">打印图纸下载</a>
-        <a href="#custom">私人定制与联系</a>
+        <a href="#prints">开源图纸</a>
+        <a href="#custom">联系我们</a>
       </div>
       <div class="footer-meta">
         <span>拓竹 X2D 双喷头 · 0.12 mm 层高 · PLA 多色直出</span>

@@ -29,7 +29,7 @@ const state = {
   compareKind: 'split', // 'split' | 'overlay'
   overlayAlpha: 0.48,
   ruler: false,
-  paperMode: false,
+  paperMode: true,
   drawerOpen: false,
   drawerTab: 'palette',
   activePresetId: 'default',
@@ -618,8 +618,8 @@ async function handleLocalFiles(files) {
 function toggleTheme() {
   state.paperMode = !state.paperMode;
   document.body.classList.toggle('paper-mode', state.paperMode);
-  engine.setTheme(state.paperMode, state.char?.accent || '#dfb04c');
-  showToast(state.paperMode ? '已切换至暖白工业画纸风格' : '已切换至暗夜展台风格');
+  engine.setTheme(state.paperMode, state.char?.accent || '#cf5628');
+  showToast(state.paperMode ? '已切换至暖白美术馆画纸风' : '已切换至钛灰工业暗夜展台');
 }
 
 async function openStudio(charId = 'gyutaro', initialMode = 'assembled', presetId = null) {
@@ -829,6 +829,7 @@ function bindUI() {
 }
 
 async function boot() {
+  document.body.classList.toggle('paper-mode', state.paperMode);
   bindUI();
   const resp = await fetch('./data/catalog.json');
   state.catalog = await resp.json();
@@ -855,10 +856,11 @@ async function boot() {
   } else {
     // Default arrival: Welcome Brand Home Portal!
     engine.setPaused(true);
+    engine.setTheme(state.paperMode, '#cf5628');
     document.body.classList.remove('in-studio');
     $('#studioApp').hidden = true;
-    document.documentElement.style.setProperty('--accent', '#dfb04c');
-    document.documentElement.style.setProperty('--accent-glow', 'rgba(223, 176, 76, 0.22)');
+    document.documentElement.style.setProperty('--accent', '#cf5628');
+    document.documentElement.style.setProperty('--accent-glow', 'rgba(207, 86, 40, 0.16)');
     if (rawHash && document.getElementById(rawHash)) {
       setTimeout(() => document.getElementById(rawHash).scrollIntoView({ behavior: 'smooth' }), 80);
     }

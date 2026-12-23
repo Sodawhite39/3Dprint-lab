@@ -1,26 +1,30 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 :root {
-  /* Infinity Castle Dark Showcase Palette */
-  --bg-core: #171026;
-  --bg-mid: #0e0a18;
-  --bg-edge: #07050c;
-  --surface: rgba(20, 15, 32, 0.78);
-  --surface-strong: rgba(24, 18, 39, 0.92);
-  --surface-hover: rgba(34, 26, 54, 0.92);
-  --ink: #f3ead9;
-  --ink-dim: #a99db8;
-  --ink-faint: rgba(243, 234, 217, 0.45);
-  --gold: #dfb04c;
-  --gold-soft: rgba(223, 176, 76, 0.22);
-  --border: rgba(223, 176, 76, 0.20);
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --accent: #9d6bff;
-  --accent-2: #e5b85c;
-  --accent-ink: #0c0815;
-  --accent-glow: rgba(157, 107, 255, 0.24);
-  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.56), 0 2px 8px rgba(0, 0, 0, 0.36);
-  --shadow-sm: 0 6px 22px rgba(0, 0, 0, 0.42);
+  /* Titanium Industrial Dark Studio Palette (Secondary Dark Mode) */
+  --bg-core: #191d24;
+  --bg-mid: #12151b;
+  --bg-edge: #0c0e13;
+  --surface: rgba(24, 28, 36, 0.84);
+  --surface-strong: rgba(28, 33, 42, 0.94);
+  --surface-hover: rgba(38, 44, 56, 0.94);
+  --surface-tinted: rgba(255, 255, 255, 0.045);
+  --ink: #f3f1ec;
+  --ink-dim: #a3a9b6;
+  --ink-faint: rgba(243, 241, 236, 0.45);
+  --brand: #e56d3e;
+  --brand-soft: rgba(229, 109, 62, 0.20);
+  --teal: #38a89d;
+  --gold: #dfa852;
+  --gold-soft: rgba(223, 168, 82, 0.22);
+  --border: rgba(255, 255, 255, 0.12);
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --accent: #e56d3e;
+  --accent-2: #38a89d;
+  --accent-ink: #ffffff;
+  --accent-glow: rgba(229, 109, 62, 0.20);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.48), 0 2px 8px rgba(0, 0, 0, 0.30);
+  --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.34);
   --margin: clamp(16px, 2.4vw, 36px);
   --top: clamp(14px, 2.4vh, 26px);
   --font-serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
@@ -30,22 +34,27 @@
 }
 
 body.paper-mode {
-  --bg-core: #fcfbf8;
-  --bg-mid: #f3f1ec;
-  --bg-edge: #e7e4dc;
-  --surface: rgba(255, 254, 250, 0.88);
-  --surface-strong: rgba(255, 254, 250, 0.96);
+  /* Default Warm Museum Paper & Industrial Design Studio Palette */
+  --bg-core: #fbf9f5;
+  --bg-mid: #f4f0e8;
+  --bg-edge: #ece6da;
+  --surface: rgba(255, 255, 255, 0.88);
+  --surface-strong: #ffffff;
   --surface-hover: #ffffff;
-  --ink: #1e2026;
-  --ink-dim: #68645e;
-  --ink-faint: rgba(30, 32, 38, 0.44);
-  --gold: #9a6c1d;
-  --gold-soft: rgba(154, 108, 29, 0.14);
-  --border: rgba(28, 24, 18, 0.12);
-  --border-subtle: rgba(28, 24, 18, 0.07);
+  --surface-tinted: #f1ece2;
+  --ink: #181a1f;
+  --ink-dim: #5c616c;
+  --ink-faint: rgba(24, 26, 31, 0.42);
+  --brand: #cf5628;
+  --brand-soft: rgba(207, 86, 40, 0.12);
+  --teal: #187a71;
+  --gold: #a96d22;
+  --gold-soft: rgba(169, 109, 34, 0.14);
+  --border: rgba(24, 26, 31, 0.10);
+  --border-subtle: rgba(24, 26, 31, 0.065);
   --accent-ink: #ffffff;
-  --shadow-lg: 0 14px 36px rgba(40, 32, 18, 0.11), 0 2px 5px rgba(0, 0, 0, 0.05);
-  --shadow-sm: 0 4px 16px rgba(40, 32, 18, 0.09);
+  --shadow-lg: 0 14px 36px rgba(34, 28, 20, 0.075), 0 2px 6px rgba(34, 28, 20, 0.04);
+  --shadow-sm: 0 4px 14px rgba(34, 28, 20, 0.055);
 }
 
 html, body {
@@ -102,20 +111,20 @@ svg {
 .shoji-grid {
   position: absolute;
   inset: 0;
-  opacity: 0.26;
+  opacity: 0.24;
   background-image:
-    linear-gradient(to right, rgba(223, 176, 76, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(223, 176, 76, 0.05) 1px, transparent 1px),
-    linear-gradient(to right, rgba(223, 176, 76, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(223, 176, 76, 0.025) 1px, transparent 1px);
-  background-size: 140px 140px, 140px 140px, 28px 28px, 28px 28px;
-  mask-image: radial-gradient(ellipse 76% 68% at 50% 48%, rgba(0,0,0,0.85) 0%, transparent 78%);
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 144px 144px, 144px 144px, 24px 24px, 24px 24px;
+  mask-image: radial-gradient(ellipse 80% 72% at 50% 44%, rgba(0,0,0,0.85) 0%, transparent 80%);
 }
 body.paper-mode .shoji-grid {
-  opacity: 0.35;
+  opacity: 0.48;
   background-image:
-    linear-gradient(to right, rgba(30, 32, 38, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(30, 32, 38, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(24, 26, 31, 0.036) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 26, 31, 0.036) 1px, transparent 1px);
   background-size: 48px 48px;
 }
 .stage-halo {
@@ -126,17 +135,17 @@ body.paper-mode .shoji-grid {
   height: min(560px, 64vh);
   transform: translate(-50%, -50%);
   background: radial-gradient(ellipse at center, var(--accent-glow) 0%, transparent 68%);
-  filter: blur(26px);
-  opacity: 0.72;
+  filter: blur(32px);
+  opacity: 0.45;
   transition: background .45s ease, opacity .4s ease;
 }
-body.paper-mode .stage-halo { opacity: 0.16; }
+body.paper-mode .stage-halo { opacity: 0.10; }
 .vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(4, 2, 8, 0.56) 100%);
+  background: radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(6, 8, 12, 0.46) 100%);
 }
-body.paper-mode .vignette { opacity: 0.08; }
+body.paper-mode .vignette { opacity: 0.04; }
 
 /* ===== Stage Layout ===== */
 #stageWrap {

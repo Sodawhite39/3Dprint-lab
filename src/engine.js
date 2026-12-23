@@ -318,9 +318,9 @@ export class ShowcaseEngine {
       this.rimLight.color.set(accentHex).lerp(new THREE.Color('#ffffff'), 0.45);
     }
     this.groundUniforms.uPaper.value = paperMode ? 1.0 : 0.0;
-    this.dimMat.uniforms.uColor.value.set(paperMode ? '#f3f1ec' : '#0c0816');
-    this.hemi.intensity = paperMode ? 1.15 : 0.95;
-    this.hemi.groundColor.set(paperMode ? 0xf5ecd9 : 0x3b2d47);
+    this.dimMat.uniforms.uColor.value.set(paperMode ? '#f4f0e8' : '#12151b');
+    this.hemi.intensity = paperMode ? 1.15 : 0.98;
+    this.hemi.groundColor.set(paperMode ? 0xf2ebe0 : 0x2a2f3a);
     this.keyLight.intensity = paperMode ? 1.32 : 1.5;
     this.rimLight.intensity = paperMode ? 0.45 : 0.95;
     this.scene.environmentIntensity = paperMode ? 0.34 : 0.46;

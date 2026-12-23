@@ -243,19 +243,17 @@ body.paper-mode .hero-copy h1 em {
   color: var(--ink-dim);
 }
 
-/* Hero Right 5-Character Card Showcase (Top 2 Wide 3D + Bottom 3 Balanced 2D) */
+/* Hero Right 6-Character Card Showcase (Top 2 Wide 3D + 2x2 Compact 2D) */
 .hero-showcase {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
-.hero-card.span-3 { grid-column: span 3; }
-.hero-card.span-2 { grid-column: span 2; }
-.hero-card.span-2 .hero-card-media { aspect-ratio: 4 / 3; padding: 6px; }
-.hero-card.span-2 .hero-card-body { padding: 10px 11px; }
-.hero-card.span-2 .hero-card-body b { font-size: 13.5px; }
-.hero-card.span-2 .hero-card-body span { font-size: 10.5px; }
-.hero-card.span-2 .hero-card-pill { display: none; }
+.hero-card.compact .hero-card-media { aspect-ratio: 2.18 / 1; padding: 5px 8px; }
+.hero-card.compact .hero-card-body { padding: 9px 12px; }
+.hero-card.compact .hero-card-body b { font-size: 13.5px; margin-bottom: 1px; }
+.hero-card.compact .hero-card-body span { font-size: 10.5px; }
+.hero-card.compact .hero-card-pill { padding: 3px 8px; font-size: 10px; }
 .hero-card {
   position: relative;
   border-radius: 20px;
@@ -407,18 +405,16 @@ body.paper-mode .hero-copy h1 em {
   color: var(--ink-dim);
 }
 
-/* ===== Section 2: Design Originals Gallery (Balanced 2 Top + 3 Bottom Grid) ===== */
+/* ===== Section 2: Design Originals Gallery (Balanced 3x2 Grid for 6 Sheets) ===== */
 .design-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
-.design-card.span-3 { grid-column: span 3; }
-.design-card.span-2 { grid-column: span 2; }
-.design-card.span-2 .design-body { padding: 15px 16px; }
-.design-card.span-2 .design-actions { gap: 6px; }
-.design-card.span-2 .design-actions button,
-.design-card.span-2 .design-actions a {
+.design-card .design-body { padding: 16px; }
+.design-card .design-actions { gap: 6px; }
+.design-card .design-actions button,
+.design-card .design-actions a {
   font-size: 11.5px;
   padding: 0 6px;
   white-space: nowrap;
@@ -1097,6 +1093,9 @@ body.paper-mode #siteFooter { background: rgba(235, 232, 224, 0.5); }
   border-color: var(--gold-soft);
 }
 .back-home-btn:hover { border-color: var(--gold); color: var(--gold); }
+@media (max-width: 1480px) {
+  .studio-left-cluster .brand { display: none; }
+}
 
 /* ===== Fullscreen Image Lightbox & QR Modal ===== */
 #lightbox, #qrModal {
@@ -1205,14 +1204,12 @@ body.paper-mode #siteFooter { background: rgba(235, 232, 224, 0.5); }
 @media (max-width: 1040px) {
   .hero-grid, .studio-cards, .print-workbench, .custom-grid { grid-template-columns: 1fr; }
   .design-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .design-card.span-3, .design-card.span-2 { grid-column: span 1; }
   .workflow-ribbon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-links { display: none; }
 }
 @media (max-width: 680px) {
   .design-grid, .hero-metrics, .workflow-ribbon, .form-row-2, .dl-stats-grid, .edition-grid { grid-template-columns: 1fr; }
   .hero-showcase { grid-template-columns: 1fr; }
-  .hero-card.span-3, .hero-card.span-2 { grid-column: span 1; }
   .hero-card.featured { grid-row: auto; }
   .studio-card { grid-template-columns: 1fr; }
 }

@@ -3669,6 +3669,98 @@
           "kind": "turnaround"
         }
       ]
+    },
+    {
+      "id": "inosuke",
+      "faction": "slayer",
+      "rankKanji": "猪",
+      "rankLabel": "鬼杀队",
+      "name": "嘴平伊之助",
+      "enName": "INOSUKE HASHIBIRA",
+      "subtitle": "兽之呼吸 · 猪突猛进 · 山猪头套与锯齿双日轮刀",
+      "tagline": "灰毛山猪獠牙头套 · 碧绿双瞳 · 棕毛腰裙与锯齿双日轮刀三视图",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#4da6e8",
+      "accent2": "#1fb57a",
+      "sizeMm": [
+        132.0,
+        160.0,
+        78.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 16 盘",
+        "colors": 8,
+        "weight": "预计 240 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "灰毛山猪獠牙头套与兔耳",
+          "detail": "立体粉鼻头、象牙白上翘獠牙与蓝瞳猪眼可独立分件插接，配灰耳樱粉内衬。"
+        },
+        {
+          "title": "兽毛鹿皮腰裙与蓝带束腰",
+          "detail": "灰毛上身衔接天蓝腰带、层叠棕毛鹿皮裙、深藏蓝灯笼裤与毛边绑腿。"
+        },
+        {
+          "title": "锯齿刃蓝灰双持日轮刀",
+          "detail": "左右双手对称持握锯齿崩口蓝灰刀刃与白布缠柄，自带可拆卸刀身卡槽。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/inosuke-turnaround.webp",
+        "title": "LABUBU × 鬼杀队 · 嘴平伊之助 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 山猪獠牙头套 + 棕毛腰裙 + 锯齿双日轮刀",
+        "downloadUrl": "./downloads/inosuke-turnaround.jpg",
+        "downloadSize": "210 KB",
+        "palette": [
+          "#858f98",
+          "#ee9fad",
+          "#2898dc",
+          "#8f5a38",
+          "#486a87"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "鬼杀队 · 嘴平伊之助 设计原画三视图（3D 建模中）",
+          "edition": "兽之呼吸标准配色",
+          "src": "./images/inosuke-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "210 KB",
+          "url": "./downloads/inosuke-turnaround.jpg",
+          "filename": "鬼杀队-嘴平伊之助-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 嘴平伊之助 3D 建模三视图",
+          "src": "./images/inosuke-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
     }
   ]
 }

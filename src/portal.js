@@ -38,7 +38,7 @@ export class PortalController {
         ? (ch.finishedPhotos?.[0]?.src || ch.designSheet.src)
         : ch.designSheet.src;
       const card = document.createElement('article');
-      card.className = 'hero-card ' + (ch.has3D ? 'span-3' : 'span-2');
+      card.className = 'hero-card ' + (ch.has3D ? 'is-3d' : 'compact');
       card.style.setProperty('--card-accent', ch.accent);
       card.innerHTML = `
         <div class="hero-card-media">
@@ -67,7 +67,7 @@ export class PortalController {
     for (const ch of this.catalog.characters) {
       const ds = ch.designSheet;
       const card = document.createElement('article');
-      card.className = 'design-card ' + (ch.has3D ? 'span-3' : 'span-2');
+      card.className = 'design-card';
       card.style.setProperty('--card-accent', ch.accent);
       const dlFilename = `${ch.rankLabel}-${ch.name}-高清设计原图.jpg`;
       card.innerHTML = `
@@ -284,6 +284,7 @@ export class PortalController {
       akaza: '上弦之叁 · 猗窝座 (预约 3D 建模/打印)',
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',
+      inosuke: '嘴平伊之助 (预约 3D 建模/打印)',
     };
     if (map[charId]) $('#cfChar').value = map[charId];
     if (colorwayName) $('#cfColorway').value = colorwayName;

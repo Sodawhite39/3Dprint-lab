@@ -343,12 +343,14 @@ SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2c
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
 SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
+SRC_INOSUKE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025660452.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
 img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
+img_inosuke = copy_img(SRC_INOSUKE, 'inosuke-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -416,6 +418,7 @@ dl_tan_img, sz_tan_img = stage_download_file(SRC_TANJIRO, 'tanjiro-turnaround.jp
 dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg')
 dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
 dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
+dl_ino_img, sz_ino_img = stage_download_file(SRC_INOSUKE, 'inosuke-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -764,6 +767,47 @@ catalog = {
             ],
             'gallery': [
                 {'id': 'turn', 'title': 'LABUBU × 我妻善逸 3D 建模三视图', 'src': img_zenitsu, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'inosuke',
+            'faction': 'slayer',
+            'rankKanji': '猪',
+            'rankLabel': '鬼杀队',
+            'name': '嘴平伊之助',
+            'enName': 'INOSUKE HASHIBIRA',
+            'subtitle': '兽之呼吸 · 猪突猛进 · 山猪头套与锯齿双日轮刀',
+            'tagline': '灰毛山猪獠牙头套 · 碧绿双瞳 · 棕毛腰裙与锯齿双日轮刀三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#4da6e8',
+            'accent2': '#1fb57a',
+            'sizeMm': [132.0, 160.0, 78.0],
+            'nominalHeightMm': 160.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 16 盘', 'colors': 8, 'weight': '预计 240 g', 'time': '可预约加急建模'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '灰毛山猪獠牙头套与兔耳', 'detail': '立体粉鼻头、象牙白上翘獠牙与蓝瞳猪眼可独立分件插接，配灰耳樱粉内衬。'},
+                {'title': '兽毛鹿皮腰裙与蓝带束腰', 'detail': '灰毛上身衔接天蓝腰带、层叠棕毛鹿皮裙、深藏蓝灯笼裤与毛边绑腿。'},
+                {'title': '锯齿刃蓝灰双持日轮刀', 'detail': '左右双手对称持握锯齿崩口蓝灰刀刃与白布缠柄，自带可拆卸刀身卡槽。'},
+            ],
+            'designSheet': {
+                'src': img_inosuke,
+                'title': 'LABUBU × 鬼杀队 · 嘴平伊之助 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 山猪獠牙头套 + 棕毛腰裙 + 锯齿双日轮刀',
+                'downloadUrl': dl_ino_img,
+                'downloadSize': sz_ino_img,
+                'palette': ['#858f98', '#ee9fad', '#2898dc', '#8f5a38', '#486a87'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '鬼杀队 · 嘴平伊之助 设计原画三视图（3D 建模中）', 'edition': '兽之呼吸标准配色', 'src': img_inosuke, 'desc': '已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_ino_img, 'url': dl_ino_img, 'filename': '鬼杀队-嘴平伊之助-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': 'LABUBU × 嘴平伊之助 3D 建模三视图', 'src': img_inosuke, 'kind': 'turnaround'},
             ],
         },
     ],

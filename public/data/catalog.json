@@ -1565,11 +1565,11 @@
         }
       ],
       "designSheet": {
-        "src": "./images/gyutaro-green-ears.webp?v=30fe28b9",
-        "title": "上弦之陆 · 妓夫太郎 设计原图（V2 绿耳·全身毛绒版）",
-        "spec": "正视图 / 侧视图 / 背面 · 全绿发壳绿耳黑衬 + 全身深灰黑毛绒双腿 + 双血镰",
-        "downloadUrl": "./downloads/gyutaro-turnaround.jpg?v=3cb23491",
-        "downloadSize": "268 KB",
+        "src": "./images/gyutaro-green-ears.webp?v=d2b5ac73",
+        "title": "LABUBU × 上弦之陆 · 妓夫太郎 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 全绿发壳绿耳黑衬 + 全身深灰黑毛绒腿 + 绯红梅紫腰带双血镰",
+        "downloadUrl": "./downloads/gyutaro-turnaround.jpg?v=065bc33d",
+        "downloadSize": "271 KB",
         "palette": [
           "#74c828",
           "#1f2024",
@@ -1578,44 +1578,13 @@
           "#f1be9d"
         ]
       },
-      "designVersions": [
-        {
-          "id": "v2-full-fur",
-          "short": "V2 全身毛绒",
-          "label": "V2 · 绿耳黑衬 + 全身深灰黑毛绒腿（最新）",
-          "src": "./images/gyutaro-green-ears.webp?v=30fe28b9",
-          "title": "上弦之陆 · 妓夫太郎 三视图（V2 全身毛绒版）",
-          "spec": "正视图 / 侧视图 / 背面 · 绿耳黑衬 + 全身深灰黑毛绒腿 + 绯红梅紫腰带双血镰",
-          "downloadUrl": "./downloads/gyutaro-turnaround.jpg?v=3cb23491",
-          "downloadSize": "268 KB",
-          "filename": "上弦之陆-妓夫太郎-V2全身毛绒版-设计三视图.jpg"
-        },
-        {
-          "id": "v1-pants",
-          "short": "V1 绿耳·黑裤",
-          "label": "V1 · 绿耳黑衬 + 墨黑宽裤版（新标准三视图）",
-          "src": "./images/gyutaro-v1-pants.webp?v=5ef19d77",
-          "title": "上弦之陆 · 妓夫太郎 三视图（V1 绿耳黑裤版）",
-          "spec": "正视图 / 侧视图 / 背面 · 绿耳黑衬 + 灰黑毛绒上身 + 墨黑宽裤与双血镰",
-          "downloadUrl": "./downloads/gyutaro-v1-pants.jpg?v=0addf890",
-          "downloadSize": "265 KB",
-          "filename": "上弦之陆-妓夫太郎-V1绿耳黑裤版-设计三视图.jpg"
-        }
-      ],
       "finishedPhotos": [
         {
           "id": "green-fur",
-          "title": "V2 绿耳黑衬 · 全身毛绒腿版（最新三视图）",
+          "title": "绿耳黑衬 · 全身毛绒腿定稿三视图",
           "edition": "全绿发 · 绿耳黑衬",
-          "src": "./images/gyutaro-green-ears.webp?v=30fe28b9",
-          "desc": "全身连贯深灰黑毛绒双腿设计，与 LABUBU 怪兽系列比例高度统一。"
-        },
-        {
-          "id": "green-pants",
-          "title": "V1 绿耳黑衬 · 墨黑宽裤版（标准三视图）",
-          "edition": "全绿发 · 绿耳黑衬",
-          "src": "./images/gyutaro-v1-pants.webp?v=5ef19d77",
-          "desc": "高饱和嫩绿发壳配炭黑内耳、墨黑宽裤与血纹双镰，与 V2.1 3D 实模一致。"
+          "src": "./images/gyutaro-green-ears.webp?v=d2b5ac73",
+          "desc": "全绿发壳配炭黑内耳与全身连贯深灰黑毛绒双腿，手持血纹双镰。"
         },
         {
           "id": "v21-render",
@@ -1673,33 +1642,19 @@
           "desc": "29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览"
         },
         {
-          "title": "高清设计原图三视图（V2 全身毛绒版 · 最新）",
+          "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "268 KB",
-          "url": "./downloads/gyutaro-turnaround.jpg?v=3cb23491",
-          "filename": "上弦之陆-妓夫太郎-V2全身毛绒版-设计三视图.jpg",
-          "desc": "正/侧/背标准三视角高分辨率全身毛绒腿设计图"
-        },
-        {
-          "title": "高清设计原图三视图（V1 绿耳黑裤版）",
-          "format": "JPG",
-          "size": "265 KB",
-          "url": "./downloads/gyutaro-v1-pants.jpg?v=0addf890",
-          "filename": "上弦之陆-妓夫太郎-V1绿耳黑裤版-设计三视图.jpg",
-          "desc": "正/侧/背标准三视角高分辨率黑裤版设计图"
+          "size": "271 KB",
+          "url": "./downloads/gyutaro-turnaround.jpg?v=065bc33d",
+          "filename": "上弦之陆-妓夫太郎-高清建模设计三视图.jpg",
+          "desc": "正/侧/背标准三视角高分辨率全身毛绒腿设计定稿图"
         }
       ],
       "gallery": [
         {
-          "id": "turn-v2",
-          "title": "妓夫太郎 V2 · 绿耳全身毛绒版",
-          "src": "./images/gyutaro-green-ears.webp?v=30fe28b9",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v1",
-          "title": "妓夫太郎 V1 · 绿耳黑裤版",
-          "src": "./images/gyutaro-v1-pants.webp?v=5ef19d77",
+          "id": "turn",
+          "title": "LABUBU × 妓夫太郎 3D 建模三视图",
+          "src": "./images/gyutaro-green-ears.webp?v=d2b5ac73",
           "kind": "turnaround"
         },
         {
@@ -3463,11 +3418,11 @@
         }
       ],
       "designSheet": {
-        "src": "./images/tanjiro-turnaround.webp?v=b201aa01",
-        "title": "LABUBU × 灶门炭治郎 3D 建模三视图（V4 酒红全毛版）",
+        "src": "./images/tanjiro-turnaround.webp?v=a2c59139",
+        "title": "LABUBU × 鬼杀队 · 灶门炭治郎 3D 建模三视图原稿",
         "spec": "正视图 / 侧视图 / 背面 · 全身酒红毛绒 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪",
-        "downloadUrl": "./downloads/tanjiro-turnaround.jpg?v=6d62e958",
-        "downloadSize": "227 KB",
+        "downloadUrl": "./downloads/tanjiro-turnaround.jpg?v=295ad028",
+        "downloadSize": "207 KB",
         "palette": [
           "#208462",
           "#702e39",
@@ -3476,52 +3431,6 @@
           "#b6242d"
         ]
       },
-      "designVersions": [
-        {
-          "id": "v4-burgundy-fur",
-          "short": "V4 酒红全毛",
-          "label": "V4 · 全身酒红毛绒 + 银扣白腰带 + 怪兽脚爪（最新）",
-          "src": "./images/tanjiro-turnaround.webp?v=b201aa01",
-          "title": "LABUBU × 灶门炭治郎 三视图（V4 酒红全毛版）",
-          "spec": "全身酒红毛绒与发壳一体呼应 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪（最新迭代）",
-          "downloadUrl": "./downloads/tanjiro-turnaround.jpg?v=6d62e958",
-          "downloadSize": "227 KB",
-          "filename": "灶门炭治郎-V4酒红全毛版-设计三视图.jpg"
-        },
-        {
-          "id": "v3-beige-fur",
-          "short": "V3 米黄全毛",
-          "label": "V3 · 全身米黄毛绒 + 银扣白腰带 + 怪兽脚爪",
-          "src": "./images/tanjiro-v3-beige-fur.webp?v=ccfe2476",
-          "title": "LABUBU × 灶门炭治郎 三视图（V3 米黄全毛版）",
-          "spec": "全身米黄毛绒身体与双腿 + 银扣白腰带 + 绿黑市松羽织 + 怪兽脚爪",
-          "downloadUrl": "./downloads/tanjiro-v3-beige-fur.jpg?v=b0d6360c",
-          "downloadSize": "220 KB",
-          "filename": "灶门炭治郎-V3米黄全毛版-设计三视图.jpg"
-        },
-        {
-          "id": "v2-fur-chest",
-          "short": "V2 毛绒胸·黑裤",
-          "label": "V2 · 米黄毛绒内胸 + 墨黑队服裤草履版",
-          "src": "./images/tanjiro-v2-fur-chest.webp?v=bc61a689",
-          "title": "LABUBU × 灶门炭治郎 三视图（V2 毛绒胸黑裤版）",
-          "spec": "米黄毛绒内胸 + 墨黑队服宽裤与绑腿草履 + 绿黑市松格羽织",
-          "downloadUrl": "./downloads/tanjiro-v2-fur-chest.jpg?v=017b6ffe",
-          "downloadSize": "222 KB",
-          "filename": "灶门炭治郎-V2毛绒胸黑裤版-设计三视图.jpg"
-        },
-        {
-          "id": "v1-uniform",
-          "short": "V1 队服金扣",
-          "label": "V1 · 鬼杀队服金扣内衬版",
-          "src": "./images/tanjiro-v1-uniform.webp?v=79b7b1ec",
-          "title": "LABUBU × 灶门炭治郎 三视图（V1 队服金扣版）",
-          "spec": "墨黑鬼杀队立领金扣内衬 + 绿黑市松格羽织 + 花札耳坠（对应 V5 3D 实模）",
-          "downloadUrl": "./downloads/tanjiro-v1-uniform.jpg?v=c0f13d96",
-          "downloadSize": "237 KB",
-          "filename": "灶门炭治郎-V1队服金扣版-设计三视图.jpg"
-        }
-      ],
       "finishedPhotos": [
         {
           "id": "hero",
@@ -3531,32 +3440,11 @@
           "desc": "肤色浮雕眉骨 + 11 色 PLA 分色直出，呈现细腻手工潮玩质感。"
         },
         {
-          "id": "orig-v4",
-          "title": "V4 酒红全毛 + 白腰带版三视图（最新）",
+          "id": "orig",
+          "title": "酒红全毛 + 银扣白腰带定稿三视图",
           "edition": "市松正统",
-          "src": "./images/tanjiro-turnaround.webp?v=b201aa01",
-          "desc": "全身酒红毛绒与发色一体呼应，配银扣白腰带与怪兽脚爪。"
-        },
-        {
-          "id": "orig-v3",
-          "title": "V3 米黄全毛 + 白腰带版三视图",
-          "edition": "市松正统",
-          "src": "./images/tanjiro-v3-beige-fur.webp?v=ccfe2476",
-          "desc": "全身米黄毛绒身体双腿配银扣白腰带，纯正 LABUBU 潮玩质感。"
-        },
-        {
-          "id": "orig-v2",
-          "title": "V2 毛绒胸口 + 黑裤草履版三视图",
-          "edition": "市松正统",
-          "src": "./images/tanjiro-v2-fur-chest.webp?v=bc61a689",
-          "desc": "米黄毛绒内胸衔接墨黑队服宽裤与日式草履。"
-        },
-        {
-          "id": "orig-v1",
-          "title": "V1 队服金扣版设计三视图",
-          "edition": "市松正统",
-          "src": "./images/tanjiro-v1-uniform.webp?v=79b7b1ec",
-          "desc": "初代鬼杀队立领金扣内衬设计稿，对应当前 V5 3D 工程实模。"
+          "src": "./images/tanjiro-turnaround.webp?v=a2c59139",
+          "desc": "全身酒红毛绒与发色一体呼应，配绿黑市松羽织、银扣白腰带与怪兽脚爪。"
         },
         {
           "id": "3view",
@@ -3628,61 +3516,19 @@
           "desc": "35 个独立分件彩模，兼容 Blender / Web / 手机端查看"
         },
         {
-          "title": "高清设计三视图（V4 酒红全毛版 · 最新）",
+          "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "227 KB",
-          "url": "./downloads/tanjiro-turnaround.jpg?v=6d62e958",
-          "filename": "灶门炭治郎-V4酒红全毛版-设计三视图.jpg",
-          "desc": "全身酒红毛绒 + 银扣白腰带最新迭代原图"
-        },
-        {
-          "title": "高清设计三视图（V3 米黄全毛版）",
-          "format": "JPG",
-          "size": "220 KB",
-          "url": "./downloads/tanjiro-v3-beige-fur.jpg?v=b0d6360c",
-          "filename": "灶门炭治郎-V3米黄全毛版-设计三视图.jpg",
-          "desc": "全身米黄毛绒 + 银扣白腰带迭代原图"
-        },
-        {
-          "title": "高清设计三视图（V2 毛绒胸黑裤版）",
-          "format": "JPG",
-          "size": "222 KB",
-          "url": "./downloads/tanjiro-v2-fur-chest.jpg?v=017b6ffe",
-          "filename": "灶门炭治郎-V2毛绒胸黑裤版-设计三视图.jpg",
-          "desc": "米黄毛绒内胸 + 墨黑队服裤草履版原图"
-        },
-        {
-          "title": "高清设计三视图（V1 队服金扣版）",
-          "format": "JPG",
-          "size": "237 KB",
-          "url": "./downloads/tanjiro-v1-uniform.jpg?v=c0f13d96",
-          "filename": "灶门炭治郎-V1队服金扣版-设计三视图.jpg",
-          "desc": "初代墨黑队服金扣内衬三视图原稿"
+          "size": "207 KB",
+          "url": "./downloads/tanjiro-turnaround.jpg?v=295ad028",
+          "filename": "鬼杀队-灶门炭治郎-高清建模设计三视图.jpg",
+          "desc": "全身酒红毛绒 + 银扣白腰带 + 绿黑市松羽织定稿三视图原图"
         }
       ],
       "gallery": [
         {
-          "id": "turn-v4",
-          "title": "炭治郎 V4 · 酒红全毛版",
-          "src": "./images/tanjiro-turnaround.webp?v=b201aa01",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v3",
-          "title": "炭治郎 V3 · 米黄全毛版",
-          "src": "./images/tanjiro-v3-beige-fur.webp?v=ccfe2476",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v2",
-          "title": "炭治郎 V2 · 毛绒胸黑裤版",
-          "src": "./images/tanjiro-v2-fur-chest.webp?v=bc61a689",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v1",
-          "title": "炭治郎 V1 · 队服金扣版",
-          "src": "./images/tanjiro-v1-uniform.webp?v=79b7b1ec",
+          "id": "turn",
+          "title": "LABUBU × 灶门炭治郎 3D 建模三视图",
+          "src": "./images/tanjiro-turnaround.webp?v=a2c59139",
           "kind": "turnaround"
         },
         {
@@ -3708,12 +3554,12 @@
       "rankLabel": "上弦之壹",
       "name": "黑死牟",
       "enName": "KOKUSHIBO",
-      "subtitle": "月之呼吸 · 绯尖高马尾六目 · 虚哭神去血目长刀",
-      "tagline": "墨黑绯红挑染高马尾 · 六只红边金瞳与斑纹 · 血目日轮刀与黑刀鞘三视图",
+      "subtitle": "月之呼吸 · 紫黑六边形羽织 · 六目金瞳与血目长刀",
+      "tagline": "纯黑尖刺高马尾 · 六目星瞳与绯红斑纹 · 紫黑龟甲羽织与全身黑毛绒三视图",
       "has3D": false,
       "printReady": false,
-      "accent": "#b5283a",
-      "accent2": "#e2b23b",
+      "accent": "#8542b3",
+      "accent2": "#b5283a",
       "sizeMm": [
         126.0,
         160.0,
@@ -3739,47 +3585,47 @@
       "defaultVersion": "design-v1",
       "designNotes": [
         {
-          "title": "墨黑绯红挑染刺发与高马尾",
-          "detail": "双层尖刺发簇与脑后层次高马尾均带暗绯红发梢，配绯尖黑兔耳与杏粉耳衬。"
+          "title": "纯黑层次尖刺高马尾与黑毛兔耳",
+          "detail": "双层尖刺黑发与脑后蓬松高马尾层次凌厉，配纯黑毛绒长耳与杏粉内耳衬。"
         },
         {
-          "title": "六目红边金瞳与额颌斑纹",
-          "detail": "主眼刻「上弦」「壹」，上下辅眼对称排布并衔接额头与下颌绯红斑纹。"
+          "title": "六目星瞳与额颌绯红斑纹",
+          "detail": "主眼刻「壹」「上弦」，上下四枚红边金星辅眼对称排布，衔接额角与下颌绯红斑纹。"
         },
         {
-          "title": "虚哭神去血目长刀 × 素白腰带剑道袴",
-          "detail": "右手持嵌满金瞳的暗红肉刃长刀，左手握黑刀鞘，配白结腰带与褶皱墨黑武士袴。"
+          "title": "紫黑六边形羽织 × 全身黑毛绒与虚哭神去",
+          "detail": "敞怀紫黑六边形龟甲纹羽织配素白结带腰带与全身黑毛绒双腿，右手持血目肉刃长刀、左手握黑鞘。"
         }
       ],
       "designSheet": {
-        "src": "./images/kokushibo-turnaround.webp?v=21f6b90b",
+        "src": "./images/kokushibo-turnaround.webp?v=f844a196",
         "title": "LABUBU × 上弦之壹 · 黑死牟 3D 建模三视图原稿",
-        "spec": "正视图 / 侧视图 / 背面 · 绯尖高马尾 + 六目金瞳 + 虚哭神去血目长刀",
-        "downloadUrl": "./downloads/kokushibo-turnaround.jpg?v=70a06432",
-        "downloadSize": "292 KB",
+        "spec": "正视图 / 侧视图 / 背面 · 纯黑高马尾 + 六目星瞳 + 紫黑六边形羽织 + 全身黑毛绒腿",
+        "downloadUrl": "./downloads/kokushibo-turnaround.jpg?v=2e59d929",
+        "downloadSize": "312 KB",
         "palette": [
           "#1e1f24",
+          "#7e42a8",
           "#9e2030",
           "#e5bc3a",
-          "#f2efe9",
-          "#e8c4a6"
+          "#f2efe9"
         ]
       },
       "finishedPhotos": [
         {
           "id": "turn",
           "title": "上弦之壹 · 黑死牟 设计原画三视图（3D 建模中）",
-          "edition": "月之呼吸标准配色",
-          "src": "./images/kokushibo-turnaround.webp?v=21f6b90b",
-          "desc": "已完成高清三视图定稿，支持免费下载原图与结构参考检视。"
+          "edition": "紫黑龟甲羽织定稿版",
+          "src": "./images/kokushibo-turnaround.webp?v=f844a196",
+          "desc": "纯黑尖刺高马尾、紫黑六边形龟甲纹羽织配全身黑毛绒双腿与血目长刀定稿三视图。"
         }
       ],
       "downloads": [
         {
           "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "292 KB",
-          "url": "./downloads/kokushibo-turnaround.jpg?v=70a06432",
+          "size": "312 KB",
+          "url": "./downloads/kokushibo-turnaround.jpg?v=2e59d929",
           "filename": "上弦之壹-黑死牟-高清建模设计三视图.jpg",
           "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
         }
@@ -3788,7 +3634,7 @@
         {
           "id": "turn",
           "title": "LABUBU × 黑死牟 3D 建模三视图",
-          "src": "./images/kokushibo-turnaround.webp?v=21f6b90b",
+          "src": "./images/kokushibo-turnaround.webp?v=f844a196",
           "kind": "turnaround"
         }
       ]
@@ -3803,7 +3649,7 @@
       "name": "童磨",
       "enName": "DOUMA",
       "subtitle": "血鬼术 · 莲叶冰 · 万世极乐教冠与双持金莲折扇",
-      "tagline": "墨金教主冠与红泼墨浅金发 · 虹彩字瞳 · 绯红金边教袍与浮雕金莲双扇三视图",
+      "tagline": "墨金教主冠与浅金发 · 领口血滴纹与复古金扣腰带 · 全身米白毛绒腿与双金莲折扇",
       "has3D": false,
       "printReady": false,
       "accent": "#c89a34",
@@ -3833,24 +3679,24 @@
       "defaultVersion": "design-v1",
       "designNotes": [
         {
-          "title": "墨黑镶金教主冠与泼红发顶",
-          "detail": "几何折面黑金冠帽与双垂系带独立分件，衔接浅金发顶绯红泼墨色块与脑后低马尾。"
+          "title": "墨黑镶金教主冠与浅金低马尾",
+          "detail": "几何折面黑金冠帽与双垂系带独立分件，搭配浅米金发壳、兔耳与脑后低马尾。"
         },
         {
-          "title": "虹彩碧蓝字瞳与浅金毛绒内胸",
-          "detail": "双瞳刻「上弦」「贰」配清透青蓝渐变感，与浅米金毛绒胸口及经典九齿笑线呼应。"
+          "title": "虹彩碧蓝字瞳与领口血滴毛绒身",
+          "detail": "双瞳刻「上弦」「贰」配清透青蓝渐变，颈部暗红血滴饰纹衔接全身米白毛绒身腿。"
         },
         {
-          "title": "绯红金边教袍 × 双持莲花浮雕金折扇",
-          "detail": "酒红宽袍镶古金滚边与金穗腰带，双手对称持握立体莲花浮雕金色铁扇。"
+          "title": "绯红金边教袍 × 复古金扣腰带与双金莲扇",
+          "detail": "酒红敞怀教袍镶古金滚边，腰束复古金扣宽皮带，双手对称持握浮雕莲花金折扇。"
         }
       ],
       "designSheet": {
-        "src": "./images/douma-turnaround.webp?v=06d4083b",
-        "title": "LABUBU × 上弦之贰 · 童磨 3D 建模三视图（V4 毛绒腿红绳版）",
-        "spec": "正视图 / 侧视图 / 背面 · 发顶红泼墨 + 红绳金穗腰带 + 全身毛绒光脚爪（最新迭代）",
-        "downloadUrl": "./downloads/douma-turnaround.jpg?v=2a3e82d4",
-        "downloadSize": "257 KB",
+        "src": "./images/douma-turnaround.webp?v=8ea464d9",
+        "title": "LABUBU × 上弦之贰 · 童磨 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 墨金教冠 + 领口红滴 + 金扣腰带 + 全身米白毛绒腿与双金莲折扇",
+        "downloadUrl": "./downloads/douma-turnaround.jpg?v=7ba63381",
+        "downloadSize": "260 KB",
         "palette": [
           "#e5dcc2",
           "#9a2430",
@@ -3859,139 +3705,30 @@
           "#7ac4c8"
         ]
       },
-      "designVersions": [
-        {
-          "id": "v4-fur-rope",
-          "short": "V4 毛绒·红绳",
-          "label": "V4 · 全身毛绒腿 + 发顶红泼墨 + 红绳金穗（最新）",
-          "src": "./images/douma-turnaround.webp?v=06d4083b",
-          "title": "LABUBU × 上弦之贰 · 童磨 三视图（V4 毛绒腿红绳版）",
-          "spec": "发顶绯红泼墨 + 绯红绳结金穗腰带 + 全身米白毛绒腿与怪兽脚爪（最新迭代）",
-          "downloadUrl": "./downloads/douma-turnaround.jpg?v=2a3e82d4",
-          "downloadSize": "257 KB",
-          "filename": "上弦之贰-童磨-V4毛绒腿红绳版-设计三视图.jpg"
-        },
-        {
-          "id": "v3-fur-belt",
-          "short": "V3 毛绒·金扣",
-          "label": "V3 · 全身毛绒腿 + 领口红滴 + 金扣皮带版",
-          "src": "./images/douma-v3-fur-belt.webp?v=b65e5417",
-          "title": "LABUBU × 上弦之贰 · 童磨 三视图（V3 毛绒腿金扣版）",
-          "spec": "纯浅金发 + 领口血滴饰纹 + 复古金扣腰带 + 全身米白毛绒腿与怪兽脚爪",
-          "downloadUrl": "./downloads/douma-v3-fur-belt.jpg?v=68f8375f",
-          "downloadSize": "255 KB",
-          "filename": "上弦之贰-童磨-V3毛绒腿金扣版-设计三视图.jpg"
-        },
-        {
-          "id": "v2-hakama-ref",
-          "short": "V2 黑袴精修",
-          "label": "V2 · 墨黑剑道袴 + 草履精修版",
-          "src": "./images/douma-v2-hakama-refined.webp?v=aab6f5ee",
-          "title": "LABUBU × 上弦之贰 · 童磨 三视图（V2 黑袴精修版）",
-          "spec": "发顶红泼墨 + 绯红金边教袍 + 墨黑剑道袴 + 红绳金穗与日式草履（精修版）",
-          "downloadUrl": "./downloads/douma-v2-hakama-refined.jpg?v=3ca042d6",
-          "downloadSize": "256 KB",
-          "filename": "上弦之贰-童磨-V2黑袴精修版-设计三视图.jpg"
-        },
-        {
-          "id": "v1-hakama",
-          "short": "V1 黑袴初版",
-          "label": "V1 · 墨黑剑道袴初版归档",
-          "src": "./images/douma-v1-hakama.webp?v=c93f5684",
-          "title": "LABUBU × 上弦之贰 · 童磨 三视图（V1 黑袴初版）",
-          "spec": "发顶红泼墨 + 绯红金边教袍 + 墨黑剑道袴 + 红绳金穗与日式草履（初版归档）",
-          "downloadUrl": "./downloads/douma-v1-hakama.jpg?v=a90feebb",
-          "downloadSize": "253 KB",
-          "filename": "上弦之贰-童磨-V1黑袴初版-设计三视图.jpg"
-        }
-      ],
       "finishedPhotos": [
         {
-          "id": "turn-v4",
-          "title": "童磨 V4 · 全身毛绒腿 + 红绳金穗版（最新）",
+          "id": "turn",
+          "title": "上弦之贰 · 童磨 设计原画三视图（3D 建模中）",
           "edition": "万世极乐教标准配色",
-          "src": "./images/douma-turnaround.webp?v=06d4083b",
-          "desc": "保留发顶绯红泼墨与红绳金穗，融合 LABUBU 全身毛绒腿与光脚爪。"
-        },
-        {
-          "id": "turn-v3",
-          "title": "童磨 V3 · 全身毛绒腿 + 领口血滴金扣版",
-          "edition": "万世极乐教标准配色",
-          "src": "./images/douma-v3-fur-belt.webp?v=b65e5417",
-          "desc": "纯浅金发配领口血滴纹与复古金扣腰带，纯正毛绒怪兽腿风格。"
-        },
-        {
-          "id": "turn-v2",
-          "title": "童磨 V2 · 墨黑剑道袴 + 草履精修版",
-          "edition": "万世极乐教标准配色",
-          "src": "./images/douma-v2-hakama-refined.webp?v=aab6f5ee",
-          "desc": "经典黑袴红绳与日式草履装扮精修版，细节完整保留。"
-        },
-        {
-          "id": "turn-v1",
-          "title": "童磨 V1 · 墨黑剑道袴初版归档",
-          "edition": "万世极乐教标准配色",
-          "src": "./images/douma-v1-hakama.webp?v=c93f5684",
-          "desc": "初代墨黑剑道袴原稿留存，方便全程对比四版迭代演进。"
+          "src": "./images/douma-turnaround.webp?v=8ea464d9",
+          "desc": "墨金教冠、纯浅金发配领口血滴饰纹、复古金扣腰带与全身米白毛绒双腿定稿三视图。"
         }
       ],
       "downloads": [
         {
-          "title": "高清设计三视图（V4 毛绒腿红绳版 · 最新）",
+          "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "257 KB",
-          "url": "./downloads/douma-turnaround.jpg?v=2a3e82d4",
-          "filename": "上弦之贰-童磨-V4毛绒腿红绳版-设计三视图.jpg",
-          "desc": "发顶红泼墨 + 红绳金穗 + 全身毛绒腿最新迭代原图"
-        },
-        {
-          "title": "高清设计三视图（V3 毛绒腿金扣版）",
-          "format": "JPG",
-          "size": "255 KB",
-          "url": "./downloads/douma-v3-fur-belt.jpg?v=68f8375f",
-          "filename": "上弦之贰-童磨-V3毛绒腿金扣版-设计三视图.jpg",
-          "desc": "领口红滴 + 金扣皮带 + 全身毛绒腿迭代原图"
-        },
-        {
-          "title": "高清设计三视图（V2 黑袴精修版）",
-          "format": "JPG",
-          "size": "256 KB",
-          "url": "./downloads/douma-v2-hakama-refined.jpg?v=3ca042d6",
-          "filename": "上弦之贰-童磨-V2黑袴精修版-设计三视图.jpg",
-          "desc": "墨黑剑道袴 + 红绳草履精修版原图"
-        },
-        {
-          "title": "高清设计三视图（V1 黑袴初版归档）",
-          "format": "JPG",
-          "size": "253 KB",
-          "url": "./downloads/douma-v1-hakama.jpg?v=a90feebb",
-          "filename": "上弦之贰-童磨-V1黑袴初版-设计三视图.jpg",
-          "desc": "初代墨黑剑道袴原稿留存"
+          "size": "260 KB",
+          "url": "./downloads/douma-turnaround.jpg?v=7ba63381",
+          "filename": "上弦之贰-童磨-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计定稿图，可直接用于参考建模"
         }
       ],
       "gallery": [
         {
-          "id": "turn-v4",
-          "title": "童磨 V4 · 毛绒腿红绳版",
-          "src": "./images/douma-turnaround.webp?v=06d4083b",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v3",
-          "title": "童磨 V3 · 毛绒腿金扣版",
-          "src": "./images/douma-v3-fur-belt.webp?v=b65e5417",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v2",
-          "title": "童磨 V2 · 黑袴精修版",
-          "src": "./images/douma-v2-hakama-refined.webp?v=aab6f5ee",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v1",
-          "title": "童磨 V1 · 黑袴初版",
-          "src": "./images/douma-v1-hakama.webp?v=c93f5684",
+          "id": "turn",
+          "title": "LABUBU × 童磨 3D 建模三视图",
+          "src": "./images/douma-turnaround.webp?v=8ea464d9",
           "kind": "turnaround"
         }
       ]
@@ -4049,11 +3786,11 @@
         }
       ],
       "designSheet": {
-        "src": "./images/akaza-turnaround.webp?v=cd069aba",
+        "src": "./images/akaza-turnaround.webp?v=6a7a63f7",
         "title": "LABUBU × 上弦之叁 · 猗窝座 3D 建模三视图原稿",
         "spec": "正视图 / 侧视图 / 背面 · 玫红刺发 + 藏蓝刺青 + 暗紫金边马甲",
-        "downloadUrl": "./downloads/akaza-turnaround.jpg?v=b5590dec",
-        "downloadSize": "270 KB",
+        "downloadUrl": "./downloads/akaza-turnaround.jpg?v=26504c22",
+        "downloadSize": "249 KB",
         "palette": [
           "#e24d6e",
           "#253752",
@@ -4067,7 +3804,7 @@
           "id": "turn",
           "title": "上弦之叁 · 猗窝座 设计原画三视图（3D 建模中）",
           "edition": "标准破坏杀配色",
-          "src": "./images/akaza-turnaround.webp?v=cd069aba",
+          "src": "./images/akaza-turnaround.webp?v=6a7a63f7",
           "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
         }
       ],
@@ -4075,8 +3812,8 @@
         {
           "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "270 KB",
-          "url": "./downloads/akaza-turnaround.jpg?v=b5590dec",
+          "size": "249 KB",
+          "url": "./downloads/akaza-turnaround.jpg?v=26504c22",
           "filename": "上弦之叁-猗窝座-高清建模设计三视图.jpg",
           "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
         }
@@ -4085,7 +3822,7 @@
         {
           "id": "turn",
           "title": "LABUBU × 猗窝座 3D 建模三视图",
-          "src": "./images/akaza-turnaround.webp?v=cd069aba",
+          "src": "./images/akaza-turnaround.webp?v=6a7a63f7",
           "kind": "turnaround"
         }
       ]
@@ -4143,11 +3880,11 @@
         }
       ],
       "designSheet": {
-        "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
+        "src": "./images/zohakuten-turnaround.webp?v=836f43fc",
         "title": "LABUBU × 上弦之肆 · 憎珀天 3D 建模三视图原稿",
         "spec": "正视图 / 侧视图 / 背面 · 双褐角黑发 + 五面憎字雷鼓环 + 古金领与金柄骨刃鼓槌",
-        "downloadUrl": "./downloads/zohakuten-turnaround.jpg?v=8d43a9e9",
-        "downloadSize": "294 KB",
+        "downloadUrl": "./downloads/zohakuten-turnaround.jpg?v=272c03ac",
+        "downloadSize": "298 KB",
         "palette": [
           "#232328",
           "#5b4030",
@@ -4161,7 +3898,7 @@
           "id": "turn",
           "title": "上弦之肆 · 憎珀天 设计原画三视图（3D 建模中）",
           "edition": "五雷鼓古金标准配色",
-          "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
+          "src": "./images/zohakuten-turnaround.webp?v=836f43fc",
           "desc": "已完成高清三视图定稿，补齐上弦壹至陆全员三视图档案。"
         }
       ],
@@ -4169,8 +3906,8 @@
         {
           "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "294 KB",
-          "url": "./downloads/zohakuten-turnaround.jpg?v=8d43a9e9",
+          "size": "298 KB",
+          "url": "./downloads/zohakuten-turnaround.jpg?v=272c03ac",
           "filename": "上弦之肆-憎珀天-高清建模设计三视图.jpg",
           "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
         }
@@ -4179,7 +3916,7 @@
         {
           "id": "turn",
           "title": "LABUBU × 憎珀天 3D 建模三视图",
-          "src": "./images/zohakuten-turnaround.webp?v=90203ac0",
+          "src": "./images/zohakuten-turnaround.webp?v=836f43fc",
           "kind": "turnaround"
         }
       ]
@@ -4416,8 +4153,8 @@
           "detail": "双层块状发梢天然适配双色分区，搭配橙尖明黄兔耳与樱粉耳衬。"
         },
         {
-          "title": "白三角鳞纹黄橙羽织",
-          "detail": "羽织表面浮雕白色等边三角鳞纹，与米金毛绒内身独立分件插接。"
+          "title": "白三角鳞纹黄橙羽织 × 浅米毛绒身与白腰带",
+          "detail": "羽织表面浮雕白色等边三角鳞纹，敞怀衔接全身浅米金毛绒双腿与银扣白腰带。"
         },
         {
           "title": "雷之呼吸 · 金雷纹日轮刀",
@@ -4425,120 +4162,43 @@
         }
       ],
       "designSheet": {
-        "src": "./images/zenitsu-turnaround.webp?v=ffb52a8d",
-        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图（V3 队服金扣版）",
-        "spec": "正视图 / 侧视图 / 背面 · 墨黑鬼杀队立领金扣制服 + 白腰带草履 + 金雷纹日轮刀",
-        "downloadUrl": "./downloads/zenitsu-turnaround.jpg?v=92633ae4",
-        "downloadSize": "237 KB",
+        "src": "./images/zenitsu-turnaround.webp?v=37b23fc9",
+        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 浅米毛绒全身腿 + 银扣白腰带 + 三角鳞纹羽织 + 金雷纹日轮刀",
+        "downloadUrl": "./downloads/zenitsu-turnaround.jpg?v=10e6ced6",
+        "downloadSize": "232 KB",
         "palette": [
           "#f5cc38",
           "#ef7d22",
-          "#1d2024",
+          "#c8b28e",
           "#ffffff",
-          "#c7ab88"
+          "#1d2024"
         ]
       },
-      "designVersions": [
-        {
-          "id": "v3-uniform",
-          "short": "V3 队服金扣",
-          "label": "V3 · 鬼杀队立领金扣制服 + 白绑腿草履（最新）",
-          "src": "./images/zenitsu-turnaround.webp?v=ffb52a8d",
-          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V3 队服金扣版）",
-          "spec": "墨黑鬼杀队立领金扣制服 + 银扣白腰带 + 白绑腿黄系绳与日式草履（最新迭代）",
-          "downloadUrl": "./downloads/zenitsu-turnaround.jpg?v=92633ae4",
-          "downloadSize": "237 KB",
-          "filename": "鬼杀队-我妻善逸-V3队服金扣版-设计三视图.jpg"
-        },
-        {
-          "id": "v2-gold-belt",
-          "short": "V2 金毛·白腰带",
-          "label": "V2 · 亮金橙毛绒身 + 鬼杀队银扣白腰带",
-          "src": "./images/zenitsu-v2-gold-belt.webp?v=dfefb020",
-          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V2 金毛白腰带版）",
-          "spec": "亮金橙渐变毛绒内身 + 鬼杀队银扣白腰带 + 黑色指尖与金雷纹日轮刀",
-          "downloadUrl": "./downloads/zenitsu-v2-gold-belt.jpg?v=cfd52df6",
-          "downloadSize": "231 KB",
-          "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg"
-        },
-        {
-          "id": "v1-beige-fur",
-          "short": "V1 浅米毛绒",
-          "label": "V1 · 浅米金毛绒无腰带初版",
-          "src": "./images/zenitsu-v1-beige-fur.webp?v=d06daf6a",
-          "title": "LABUBU × 鬼杀队 · 我妻善逸 三视图（V1 浅米毛绒版）",
-          "spec": "明黄炽橙方尾短发 + 三角鳞纹羽织 + 浅米金毛绒内身初版归档",
-          "downloadUrl": "./downloads/zenitsu-v1-beige-fur.jpg?v=17616b6c",
-          "downloadSize": "231 KB",
-          "filename": "鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg"
-        }
-      ],
       "finishedPhotos": [
         {
-          "id": "turn-v3",
-          "title": "我妻善逸 V3 · 鬼杀队立领金扣制服版（最新）",
+          "id": "turn",
+          "title": "鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）",
           "edition": "雷之呼吸标准配色",
-          "src": "./images/zenitsu-turnaround.webp?v=ffb52a8d",
-          "desc": "墨黑鬼杀队金扣队服 + 银扣白腰带 + 白色绑腿与日式草履，还原动画正装造型。"
-        },
-        {
-          "id": "turn-v2",
-          "title": "我妻善逸 V2 · 亮金毛绒 + 鬼杀队白腰带版",
-          "edition": "雷之呼吸标准配色",
-          "src": "./images/zenitsu-v2-gold-belt.webp?v=dfefb020",
-          "desc": "亮金橙渐变毛绒身体配银扣白腰带与怪兽脚爪版本留存。"
-        },
-        {
-          "id": "turn-v1",
-          "title": "我妻善逸 V1 · 浅米毛绒初版归档",
-          "edition": "雷之呼吸标准配色",
-          "src": "./images/zenitsu-v1-beige-fur.webp?v=d06daf6a",
-          "desc": "初版浅米金毛绒无腰带设计原稿完整留存，便于三版细节对比。"
+          "src": "./images/zenitsu-turnaround.webp?v=37b23fc9",
+          "desc": "明黄炽橙方尾发壳、浅米毛绒全身双腿配银扣白腰带、三角鳞纹羽织与金雷纹日轮刀定稿三视图。"
         }
       ],
       "downloads": [
         {
-          "title": "高清建模设计三视图（V3 队服金扣版 · 最新）",
+          "title": "高清建模设计三视图原稿",
           "format": "JPG",
-          "size": "237 KB",
-          "url": "./downloads/zenitsu-turnaround.jpg?v=92633ae4",
-          "filename": "鬼杀队-我妻善逸-V3队服金扣版-设计三视图.jpg",
-          "desc": "正/侧/背三视角高分辨率 V3 鬼杀队立领金扣制服原图"
-        },
-        {
-          "title": "高清建模设计三视图（V2 金毛白腰带版）",
-          "format": "JPG",
-          "size": "231 KB",
-          "url": "./downloads/zenitsu-v2-gold-belt.jpg?v=cfd52df6",
-          "filename": "鬼杀队-我妻善逸-V2金毛白腰带版-设计三视图.jpg",
-          "desc": "正/侧/背三视角高分辨率 V2 亮金毛绒 + 银扣白腰带原图"
-        },
-        {
-          "title": "高清建模设计三视图（V1 浅米毛绒初版）",
-          "format": "JPG",
-          "size": "231 KB",
-          "url": "./downloads/zenitsu-v1-beige-fur.jpg?v=17616b6c",
-          "filename": "鬼杀队-我妻善逸-V1浅米毛绒版-设计三视图.jpg",
-          "desc": "正/侧/背三视角浅米毛绒初版原稿留存"
+          "size": "232 KB",
+          "url": "./downloads/zenitsu-turnaround.jpg?v=10e6ced6",
+          "filename": "鬼杀队-我妻善逸-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率浅米毛绒 + 银扣白腰带定稿原图"
         }
       ],
       "gallery": [
         {
-          "id": "turn-v3",
-          "title": "我妻善逸 V3 · 队服金扣版",
-          "src": "./images/zenitsu-turnaround.webp?v=ffb52a8d",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v2",
-          "title": "我妻善逸 V2 · 金毛白腰带版",
-          "src": "./images/zenitsu-v2-gold-belt.webp?v=dfefb020",
-          "kind": "turnaround"
-        },
-        {
-          "id": "turn-v1",
-          "title": "我妻善逸 V1 · 浅米毛绒版",
-          "src": "./images/zenitsu-v1-beige-fur.webp?v=d06daf6a",
+          "id": "turn",
+          "title": "LABUBU × 我妻善逸 3D 建模三视图",
+          "src": "./images/zenitsu-turnaround.webp?v=37b23fc9",
           "kind": "turnaround"
         }
       ]

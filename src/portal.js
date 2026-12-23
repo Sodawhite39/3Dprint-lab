@@ -5,16 +5,19 @@ export class PortalController {
     this.catalog = catalog;
     this.cb = callbacks; // { openStudio(charId, mode?, presetId?), toggleTheme(), showToast(msg), getStudioState() }
     this.activeSeriesFilter = 'all';
+    this.activeDesignVer = {}; // charId -> version index
     this.activePrintCharId = catalog.characters[0]?.id || 'gyutaro';
     this.activePhotoIdx = 0;
     this.selectedEdition = {};
 
-    // Lightbox pan/zoom state
+    // Lightbox pan/zoom + version state
     this.lbScale = 1;
     this.lbTx = 0;
     this.lbTy = 0;
     this.lbDragging = false;
     this.lbLast = { x: 0, y: 0 };
+    this.lbVersionsList = [];
+    this.lbVersionIdx = 0;
 
     for (const ch of catalog.characters) {
       const def = ch.presets?.find((p) => p.id === (ch.defaultPreset || 'default')) || ch.presets?.[0];
@@ -279,7 +282,7 @@ export class PortalController {
           const ch = featured4.find((c) => c.id === btn.dataset.mosaicId);
           if (!ch) return;
           if (ch.has3D) this.cb.openStudio(ch.id, 'assembled');
-          else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
+          else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl, ch.designVersions || [], 0);
         });
       });
       host.appendChild(mosaic);
@@ -360,7 +363,7 @@ export class PortalController {
           const ch = items.find((c) => c.id === btn.dataset.sOpen);
           if (!ch) return;
           if (ch.has3D) this.cb.openStudio(ch.id, 'assembled');
-          else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
+          else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl, ch.designVersions || [], 0);
         });
       });
       const filterMoreBtn = card.querySelector('[data-s-filter-more]');
@@ -435,14 +438,29 @@ export class PortalController {
 
     for (const ch of list) {
       const ds = ch.designSheet;
+      const versions = ch.designVersions?.length ? ch.designVersions : [ds];
+      const vIdx = Math.min(this.activeDesignVer[ch.id] || 0, versions.length - 1);
+      const curVer = versions[vIdx] || ds;
       const ser = this._seriesOf(ch);
       const card = document.createElement('article');
       card.className = 'design-card';
       card.style.setProperty('--card-accent', ch.accent);
-      const dlFilename = `${ch.rankLabel}-${ch.name}-高清设计原图.jpg`;
+      const dlFilename = curVer.filename || `${ch.rankLabel}-${ch.name}-高清设计原图.jpg`;
+      const verBarHtml = versions.length > 1
+        ? `
+          <div class="design-ver-bar" role="group" aria-label="切换设计原图版本">
+            <span class="dv-count">共 ${versions.length} 版</span>
+            ${versions.map((v, i) => `
+              <button type="button" class="dv-pill${i === vIdx ? ' active' : ''}" data-ver-idx="${i}">${v.short || `V${versions.length - i}`}</button>
+            `).join('')}
+          </div>
+        `
+        : '';
+
       card.innerHTML = `
         <div class="design-media" data-zoom-char="${ch.id}">
-          <img src="${ds.src}" alt="${ds.title}">
+          <img src="${curVer.src}" alt="${curVer.title || ds.title}">
+          ${versions.length > 1 ? `<span class="design-multi-badge">${versions.length} 版原图可切换</span>` : ''}
           <span class="design-zoom-tag">
             <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>
             高清放大原图
@@ -457,20 +475,34 @@ export class PortalController {
             <h3>${ch.name}</h3>
             <span class="design-rank">${ch.rankLabel}</span>
           </div>
-          <p>${ds.spec}</p>
+          ${verBarHtml}
+          <p>${curVer.spec || ds.spec}</p>
           <div class="design-actions">
             <button type="button" class="act-primary" data-act="zoom">看原图</button>
             <button type="button" data-act="studio">${ch.has3D ? '3D 对照' : '标尺检视'}</button>
-            <a href="${ds.downloadUrl}" download="${dlFilename}">下载 (${ds.downloadSize})</a>
+            <a href="${curVer.downloadUrl || ds.downloadUrl}" download="${dlFilename}">下载 (${curVer.downloadSize || ds.downloadSize})</a>
           </div>
         </div>
       `;
-      card.querySelector('.design-media').addEventListener('click', () => {
-        this.openLightbox(ds.src, ds.title, ds.spec, ds.downloadUrl);
+      card.querySelectorAll('[data-ver-idx]').forEach((vb) => {
+        vb.addEventListener('click', (e) => {
+          e.stopPropagation();
+          this.activeDesignVer[ch.id] = Number(vb.dataset.verIdx);
+          this._renderDesignGrid();
+        });
       });
-      card.querySelector('[data-act="zoom"]').addEventListener('click', () => {
-        this.openLightbox(ds.src, ds.title, ds.spec, ds.downloadUrl);
-      });
+      const openVerLightbox = () => {
+        this.openLightbox(
+          curVer.src,
+          curVer.title || ds.title,
+          curVer.spec || ds.spec,
+          curVer.downloadUrl || ds.downloadUrl,
+          versions,
+          vIdx
+        );
+      };
+      card.querySelector('.design-media').addEventListener('click', openVerLightbox);
+      card.querySelector('[data-act="zoom"]').addEventListener('click', openVerLightbox);
       card.querySelector('[data-act="studio"]').addEventListener('click', () => {
         this.cb.openStudio(ch.id, ch.has3D ? 'compare' : 'full');
       });
@@ -724,19 +756,54 @@ export class PortalController {
     this.cb.showToast(`已为你带入「${map[charId] || charId} · ${colorwayName || '默认配色'}」定制配置`);
   }
 
-  openLightbox(src, title, sub, downloadUrl) {
-    $('#lbImg').src = src;
-    $('#lbTitle').textContent = title || '高清原图预览';
-    $('#lbSub').textContent = sub || '滚轮缩放 · 拖拽平移 · 按 ESC 关闭';
+  openLightbox(src, title, sub, downloadUrl, versions = [], activeIdx = 0) {
+    this.lbVersionsList = Array.isArray(versions) && versions.length > 1 ? versions : [];
+    this.lbVersionIdx = Math.max(0, Math.min(activeIdx || 0, Math.max(0, this.lbVersionsList.length - 1)));
+    this._applyLightboxItem({ src, title, spec: sub, downloadUrl }, true);
+    this._renderLightboxVersions();
+    $('#lightbox').hidden = false;
+  }
+
+  _applyLightboxItem(item, resetZoom = false) {
+    $('#lbImg').src = item.src;
+    $('#lbTitle').textContent = item.title || '高清原图预览';
+    $('#lbSub').textContent = item.spec || item.sub || '滚轮缩放 · 拖拽平移 · 按 ESC 关闭';
     const dl = $('#lbDownload');
-    if (downloadUrl) {
-      dl.href = downloadUrl;
+    if (item.downloadUrl) {
+      dl.href = item.downloadUrl;
+      if (item.filename) dl.setAttribute('download', item.filename);
+      else dl.removeAttribute('download');
       dl.hidden = false;
     } else {
       dl.hidden = true;
     }
-    this._setLbView('full');
-    $('#lightbox').hidden = false;
+    if (resetZoom) this._setLbView('full');
+  }
+
+  _renderLightboxVersions() {
+    const host = $('#lbVersions');
+    if (!host) return;
+    if (!this.lbVersionsList.length) {
+      host.hidden = true;
+      host.innerHTML = '';
+      return;
+    }
+    host.hidden = false;
+    host.innerHTML = '';
+    this.lbVersionsList.forEach((v, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'lb-ver-pill' + (idx === this.lbVersionIdx ? ' active' : '');
+      btn.textContent = v.short || `V${this.lbVersionsList.length - idx}`;
+      btn.title = v.label || v.title || '';
+      btn.addEventListener('click', () => {
+        this.lbVersionIdx = idx;
+        // Keep current zoom/pan so user can directly A/B compare details across versions!
+        this._applyLightboxItem(v, false);
+        this._renderLightboxVersions();
+      });
+      host.appendChild(btn);
+    });
   }
 
   _setLbView(preset) {

@@ -339,23 +339,33 @@ def parse_parts_and_plates(glb_meta: dict, parts_csv: str, plates_csv: str, colo
 
 # ===== 1. Design Original Turnaround Sheets (原图照片) =====
 SRC_NEZUKO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_0_1798005559785.jpg'
+SRC_TANJIRO_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1_1798005559785.jpg'
 SRC_TANJIRO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028489072.jpg'
+SRC_GYUTARO_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798004109178.jpg'
 SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_2_1798005559785.jpg'
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
 SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
 SRC_INOSUKE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025660452.jpg'
 SRC_SQUIRTLE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025799069.jpg'
 SRC_KOKUSHIBO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028392333.jpg'
-SRC_DOUMA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029114074.jpg'
+SRC_DOUMA_V1 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798028664115.jpg'
+SRC_DOUMA_V2 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029114074.jpg'
+SRC_DOUMA_V3 = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029595143.jpg'
+SRC_DOUMA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798029597398.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
+img_tanjiro_v1 = copy_img(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
+img_gyutaro_v1 = copy_img(SRC_GYUTARO_V1, 'gyutaro-v1-black-ears.webp')
 img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
 img_inosuke = copy_img(SRC_INOSUKE, 'inosuke-turnaround.webp')
 img_squirtle = copy_img(SRC_SQUIRTLE, 'squirtle-turnaround.webp')
 img_kokushibo = copy_img(SRC_KOKUSHIBO, 'kokushibo-turnaround.webp')
+img_douma_v1 = copy_img(SRC_DOUMA_V1, 'douma-v1-hakama.webp')
+img_douma_v2 = copy_img(SRC_DOUMA_V2, 'douma-v2-hakama-refined.webp')
+img_douma_v3 = copy_img(SRC_DOUMA_V3, 'douma-v3-fur-belt.webp')
 img_douma = copy_img(SRC_DOUMA, 'douma-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
@@ -393,6 +403,7 @@ dl_gyu_bom, sz_gyu_bom = build_zip(
     ]
 )
 dl_gyu_img, sz_gyu_img = stage_download_file(SRC_GYUTARO, 'gyutaro-turnaround.jpg')
+dl_gyu_img_v1, sz_gyu_img_v1 = stage_download_file(SRC_GYUTARO_V1, 'gyutaro-v1-black-ears.jpg')
 
 dl_tan_pdf, sz_tan_pdf = stage_download_file(
     '/Users/qianzhang/Documents/guoguo-company/Tanjiro-3EE27365-X2D/EarInlays/kit/X2D_160mm_炭治郎_内耳与侧耳分件版_插销装配图册.pdf',
@@ -421,6 +432,7 @@ dl_tan_bom, sz_tan_bom = build_zip(
     ]
 )
 dl_tan_img, sz_tan_img = stage_download_file(SRC_TANJIRO, 'tanjiro-turnaround.jpg')
+dl_tan_img_v1, sz_tan_img_v1 = stage_download_file(SRC_TANJIRO_V1, 'tanjiro-v1-uniform.jpg')
 dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg')
 dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
 dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
@@ -428,6 +440,9 @@ dl_ino_img, sz_ino_img = stage_download_file(SRC_INOSUKE, 'inosuke-turnaround.jp
 dl_squ_img, sz_squ_img = stage_download_file(SRC_SQUIRTLE, 'squirtle-turnaround.jpg')
 dl_kok_img, sz_kok_img = stage_download_file(SRC_KOKUSHIBO, 'kokushibo-turnaround.jpg')
 dl_dou_img, sz_dou_img = stage_download_file(SRC_DOUMA, 'douma-turnaround.jpg')
+dl_dou_img_v3, sz_dou_img_v3 = stage_download_file(SRC_DOUMA_V3, 'douma-v3-fur-belt.jpg')
+dl_dou_img_v2, sz_dou_img_v2 = stage_download_file(SRC_DOUMA_V2, 'douma-v2-hakama-refined.jpg')
+dl_dou_img_v1, sz_dou_img_v1 = stage_download_file(SRC_DOUMA_V1, 'douma-v1-hakama.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -644,14 +659,39 @@ catalog = {
             'plates': gyu_plates,
             'designSheet': {
                 'src': img_gyutaro,
-                'title': '上弦之陆 · 妓夫太郎 全绿发三面设计原图',
-                'spec': '正面 / 侧前 / 背面 · 全绿发壳 + 双血镰设定',
+                'title': '上弦之陆 · 妓夫太郎 设计原图（V2 绿耳黑衬版）',
+                'spec': '正面 / 侧前 / 背面 · 全绿发壳绿耳 + 炭黑耳衬 + 干净面壳设定',
                 'downloadUrl': dl_gyu_img,
                 'downloadSize': sz_gyu_img,
                 'palette': ['#74c828', '#1f2024', '#d4262a', '#713649', '#f1be9d'],
             },
+            'designVersions': [
+                {
+                    'id': 'v2-green-ears',
+                    'short': 'V2 绿耳黑衬版',
+                    'label': 'V2 · 全绿发绿耳黑衬版（定稿）',
+                    'src': img_gyutaro,
+                    'title': '上弦之陆 · 妓夫太郎 设计原图（V2 全绿发绿耳版）',
+                    'spec': '正面 / 侧前 / 背面 · 全绿发壳绿耳 + 炭黑耳衬 + 干净面壳设定',
+                    'downloadUrl': dl_gyu_img,
+                    'downloadSize': sz_gyu_img,
+                    'filename': '上弦之陆-妓夫太郎-V2绿耳黑衬版-设计三视图.jpg',
+                },
+                {
+                    'id': 'v1-black-ears',
+                    'short': 'V1 黑耳绿衬版',
+                    'label': 'V1 · 黑耳绿衬斑纹初版',
+                    'src': img_gyutaro_v1,
+                    'title': '上弦之陆 · 妓夫太郎 设计原图（V1 黑耳绿衬斑纹版）',
+                    'spec': '正面 / 侧前 / 背面 · 炭黑双耳绿耳衬 + 额头与两颊血斑纹初版设定',
+                    'downloadUrl': dl_gyu_img_v1,
+                    'downloadSize': sz_gyu_img_v1,
+                    'filename': '上弦之陆-妓夫太郎-V1黑耳绿衬版-设计三视图.jpg',
+                },
+            ],
             'finishedPhotos': [
-                {'id': 'green-render', 'title': '全绿发 · 绿耳黑衬版（推荐成品）', 'edition': '全绿发 · 绿耳黑衬', 'src': img_gyutaro, 'desc': '高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。'},
+                {'id': 'green-render', 'title': '全绿发 · 绿耳黑衬版（V2 设计定稿）', 'edition': '全绿发 · 绿耳黑衬', 'src': img_gyutaro, 'desc': '高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。'},
+                {'id': 'v1-orig',      'title': '黑耳绿衬 · 面部斑纹版（V1 原图归档）', 'edition': '黑绿挑染 · 粉耳原版', 'src': img_gyutaro_v1, 'desc': '早期炭黑外耳配嫩绿耳衬与面部散斑方案，保留完整版本对比。'},
                 {'id': 'v21-render',   'title': 'V2.1 黑绿挑染 · 粉耳标准成品', 'edition': '黑绿挑染 · 粉耳原版', 'src': gyu_prod_3view, 'desc': '拓竹 X2D 双喷头直出 12 盘多色 PLA 分区渲染效果。'},
                 {'id': 'face-diff',    'title': 'V2.1 面部精修微距对比', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_face, 'desc': '移除额头与两颊散斑，保留干净肤色面壳、鼻梁黑纹与九齿笑线。'},
                 {'id': 'pegs-check',   'title': '颈肩实心方块插销结构预览', 'edition': '全绿发 · 绿耳黑衬', 'src': gyu_prod_pegs, 'desc': '含 00 盘三档尺寸试配销，先试手感再印大件，免胶稳固承托双镰。'},
@@ -661,12 +701,14 @@ catalog = {
                 {'title': '拓竹 X2D 全套 13 盘 3MF 工程包', 'format': '3MF ZIP', 'size': sz_gyu_3mf, 'url': dl_gyu_3mf, 'filename': '上弦之陆-妓夫太郎-V2.1-X2D全套13盘3MF工程.zip', 'desc': '00_Fit 至 12_Scythes 完整 3MF 切片工程 + CSV + 先读我'},
                 {'title': '逐盘装料表与逐件壁厚清单', 'format': 'CSV ZIP', 'size': sz_gyu_bom, 'url': dl_gyu_bom, 'filename': '上弦之陆-妓夫太郎-V2.1-装料表与壁厚清单.zip', 'desc': '耗材克重估算、打印时长、填充与每件最薄壁厚抽样数据'},
                 {'title': '轻量化 3D 预览彩模（GLB）', 'format': 'GLB', 'size': gyu_glb_sz, 'url': './models/gyutaro-v2.1.glb', 'filename': '上弦之陆-妓夫太郎-V2.1-3D彩模.glb', 'desc': '29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览'},
-                {'title': '高清设计原图三视图', 'format': 'JPG', 'size': sz_gyu_img, 'url': dl_gyu_img, 'filename': '上弦之陆-妓夫太郎-全绿发设计三视图.jpg', 'desc': '正/侧前/背三视角高分辨率原始设计图'},
+                {'title': '高清设计原图三视图（V2 绿耳黑衬版）', 'format': 'JPG', 'size': sz_gyu_img, 'url': dl_gyu_img, 'filename': '上弦之陆-妓夫太郎-V2绿耳黑衬版-设计三视图.jpg', 'desc': '正/侧前/背三视角高分辨率 V2 定稿设计图'},
+                {'title': '高清设计原图三视图（V1 黑耳绿衬斑纹版）', 'format': 'JPG', 'size': sz_gyu_img_v1, 'url': dl_gyu_img_v1, 'filename': '上弦之陆-妓夫太郎-V1黑耳绿衬版-设计三视图.jpg', 'desc': '早期炭黑双耳、绿耳衬与面部斑纹初版设计原图归档'},
             ],
             'gallery': [
-                {'id': 'turn', 'title': '上弦之陆 · 妓夫太郎 全绿发三面设计图', 'src': img_gyutaro, 'kind': 'turnaround'},
-                {'id': 'prod', 'title': 'V2.1 工程分色三面预览', 'src': gyu_prod_3view, 'kind': 'render'},
-                {'id': 'face', 'title': 'V2.1 面部微调对比图', 'src': gyu_prod_face, 'kind': 'diff'},
+                {'id': 'turn',    'title': '妓夫太郎 V2 · 全绿发绿耳黑衬版', 'src': img_gyutaro, 'kind': 'turnaround'},
+                {'id': 'turn-v1', 'title': '妓夫太郎 V1 · 黑耳绿衬斑纹版', 'src': img_gyutaro_v1, 'kind': 'turnaround'},
+                {'id': 'prod',    'title': 'V2.1 工程分色三面预览', 'src': gyu_prod_3view, 'kind': 'render'},
+                {'id': 'face',    'title': 'V2.1 面部微调对比图', 'src': gyu_prod_face, 'kind': 'diff'},
             ],
         },
         {
@@ -718,14 +760,40 @@ catalog = {
             'filamentSummary': tan_colors,
             'designSheet': {
                 'src': img_tanjiro,
-                'title': 'LABUBU × 灶门炭治郎 3D 建模三视图原稿',
-                'spec': '正视图 / 侧视图 / 背面 · 绿黑市松格羽织 + 花札耳坠',
+                'title': 'LABUBU × 灶门炭治郎 3D 建模三视图（V2 毛绒胸版）',
+                'spec': '正视图 / 侧视图 / 背面 · 米黄毛绒内胸 + 绿黑市松格羽织 + 花札耳坠',
                 'downloadUrl': dl_tan_img,
                 'downloadSize': sz_tan_img,
-                'palette': ['#208462', '#702e39', '#1d2023', '#b6242d', '#f4bf91'],
+                'palette': ['#208462', '#702e39', '#e2cfa8', '#1d2023', '#b6242d'],
             },
+            'designVersions': [
+                {
+                    'id': 'v2-fur',
+                    'short': 'V2 毛绒胸版',
+                    'label': 'V2 · LABUBU 毛绒胸口版（最新）',
+                    'src': img_tanjiro,
+                    'title': 'LABUBU × 灶门炭治郎 3D 建模三视图（V2 毛绒胸版）',
+                    'spec': '正视图 / 侧视图 / 背面 · 米黄毛绒内胸 + 绿黑市松格羽织 + 花札耳坠',
+                    'downloadUrl': dl_tan_img,
+                    'downloadSize': sz_tan_img,
+                    'filename': '灶门炭治郎-V2毛绒胸版-高清建模设计三视图.jpg',
+                },
+                {
+                    'id': 'v1-uniform',
+                    'short': 'V1 队服金扣版',
+                    'label': 'V1 · 鬼杀队服金扣内衬版',
+                    'src': img_tanjiro_v1,
+                    'title': 'LABUBU × 灶门炭治郎 3D 建模三视图（V1 队服金扣版）',
+                    'spec': '正视图 / 侧视图 / 背面 · 墨黑队服金扣内衬 + 绿黑市松格羽织 + 花札耳坠',
+                    'downloadUrl': dl_tan_img_v1,
+                    'downloadSize': sz_tan_img_v1,
+                    'filename': '灶门炭治郎-V1队服金扣版-高清建模设计三视图.jpg',
+                },
+            ],
             'finishedPhotos': [
                 {'id': 'hero',   'title': '160mm 彩色成品渲染正面', 'edition': '市松正统', 'src': tan_prod_hero, 'desc': '肤色浮雕眉骨 + 11 色 PLA 分色直出，呈现细腻手工潮玩质感。'},
+                {'id': 'orig-v2','title': 'V2 毛绒胸口版设计三视图', 'edition': '市松正统', 'src': img_tanjiro, 'desc': '最新 LABUBU 毛绒内胸造型定稿，与善逸/伊之助/童磨系列风格统一。'},
+                {'id': 'orig-v1','title': 'V1 队服金扣版设计三视图', 'edition': '市松正统', 'src': img_tanjiro_v1, 'desc': '初代鬼杀队立领金扣内衬设计稿，对应当前 V5 3D 工程实模。'},
                 {'id': '3view',  'title': 'A3 1:1 插销装配三视尺寸图', 'edition': '市松正统', 'src': tan_prod_3view, 'desc': '精确标注总高 160.00 mm × 宽 100.54 mm × 深 86.24 mm 与接缝基准。'},
                 {'id': 'head',   'title': '头部拆件总览（内耳/侧耳/火焰纹）', 'edition': '市松正统', 'src': tan_prod_head, 'desc': '独立樱粉内耳、两侧小耳、额头火焰纹与隐藏斜销一图看清。'},
                 {'id': 'exp',    'title': '全身 35 件插销装配分解示意', 'edition': '市松正统', 'src': tan_prod_exp, 'desc': '大销、肩销、面销、十四辐透空刀镡全结构分解路线。'},
@@ -737,12 +805,14 @@ catalog = {
                 {'title': '拓竹 X2D 全套 20 盘 3MF 工程包', 'format': '3MF ZIP', 'size': sz_tan_3mf, 'url': dl_tan_3mf, 'filename': '灶门炭治郎-V5-X2D全套20盘3MF工程.zip', 'desc': '00_Fit 至 20 盘完整 3MF 工程 + 换料清单图 + CSV + 先读我'},
                 {'title': '20 盘换料清单与尺寸壁厚包', 'format': 'BOM ZIP', 'size': sz_tan_bom, 'url': dl_tan_bom, 'filename': '灶门炭治郎-V5-20盘换料清单与尺寸表.zip', 'desc': '含换料清单 PNG、A3 三视尺寸图 PNG、分色备料与零件壁厚 CSV'},
                 {'title': '轻量化 3D 预览彩模（GLB）', 'format': 'GLB', 'size': tan_glb_sz, 'url': './models/tanjiro-v5.glb', 'filename': '灶门炭治郎-V5-3D彩模.glb', 'desc': '35 个独立分件彩模，兼容 Blender / Web / 手机端查看'},
-                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_tan_img, 'url': dl_tan_img, 'filename': '灶门炭治郎-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图'},
+                {'title': '高清建模设计三视图（V2 毛绒胸版）', 'format': 'JPG', 'size': sz_tan_img, 'url': dl_tan_img, 'filename': '灶门炭治郎-V2毛绒胸版-高清建模设计三视图.jpg', 'desc': '最新 LABUBU 毛绒内胸正/侧/背高分辨率三视图'},
+                {'title': '高清建模设计三视图（V1 队服金扣版）', 'format': 'JPG', 'size': sz_tan_img_v1, 'url': dl_tan_img_v1, 'filename': '灶门炭治郎-V1队服金扣版-高清建模设计三视图.jpg', 'desc': '初代墨黑队服金扣内衬高分辨率三视图原稿'},
             ],
             'gallery': [
-                {'id': 'turn',  'title': 'LABUBU × 炭治郎 3D 建模三视图', 'src': img_tanjiro, 'kind': 'turnaround'},
-                {'id': 'hero',  'title': 'V5 彩色成品渲染正面', 'src': tan_prod_hero, 'kind': 'render'},
-                {'id': '3view', 'title': '160mm A3 等比例三视尺寸图', 'src': tan_prod_3view, 'kind': 'blueprint'},
+                {'id': 'turn',    'title': '炭治郎 V2 · 毛绒胸口版三视图', 'src': img_tanjiro, 'kind': 'turnaround'},
+                {'id': 'turn-v1', 'title': '炭治郎 V1 · 队服金扣版三视图', 'src': img_tanjiro_v1, 'kind': 'turnaround'},
+                {'id': 'hero',    'title': 'V5 彩色成品渲染正面', 'src': tan_prod_hero, 'kind': 'render'},
+                {'id': '3view',   'title': '160mm A3 等比例三视尺寸图', 'src': tan_prod_3view, 'kind': 'blueprint'},
             ],
         },
         {
@@ -815,20 +885,75 @@ catalog = {
             ],
             'designSheet': {
                 'src': img_douma,
-                'title': 'LABUBU × 上弦之贰 · 童磨 3D 建模三视图原稿',
-                'spec': '正视图 / 侧视图 / 背面 · 墨金教主冠 + 绯红金边教袍 + 莲花浮雕双金扇',
+                'title': 'LABUBU × 上弦之贰 · 童磨 3D 建模三视图（V4 毛绒腿红绳版）',
+                'spec': '正视图 / 侧视图 / 背面 · 发顶红泼墨 + 红绳金穗腰带 + 全身毛绒光脚爪（最新迭代）',
                 'downloadUrl': dl_dou_img,
                 'downloadSize': sz_dou_img,
                 'palette': ['#e5dcc2', '#9a2430', '#d2a238', '#222429', '#7ac4c8'],
             },
+            'designVersions': [
+                {
+                    'id': 'v4-fur-rope',
+                    'short': 'V4 毛绒·红绳',
+                    'label': 'V4 · 全身毛绒腿 + 发顶红泼墨 + 红绳金穗（最新）',
+                    'src': img_douma,
+                    'title': 'LABUBU × 上弦之贰 · 童磨 三视图（V4 毛绒腿红绳版）',
+                    'spec': '发顶绯红泼墨 + 绯红绳结金穗腰带 + 全身米白毛绒腿与怪兽脚爪（最新迭代）',
+                    'downloadUrl': dl_dou_img,
+                    'downloadSize': sz_dou_img,
+                    'filename': '上弦之贰-童磨-V4毛绒腿红绳版-设计三视图.jpg',
+                },
+                {
+                    'id': 'v3-fur-belt',
+                    'short': 'V3 毛绒·金扣',
+                    'label': 'V3 · 全身毛绒腿 + 领口红滴 + 金扣皮带版',
+                    'src': img_douma_v3,
+                    'title': 'LABUBU × 上弦之贰 · 童磨 三视图（V3 毛绒腿金扣版）',
+                    'spec': '纯浅金发 + 领口血滴饰纹 + 复古金扣腰带 + 全身米白毛绒腿与怪兽脚爪',
+                    'downloadUrl': dl_dou_img_v3,
+                    'downloadSize': sz_dou_img_v3,
+                    'filename': '上弦之贰-童磨-V3毛绒腿金扣版-设计三视图.jpg',
+                },
+                {
+                    'id': 'v2-hakama-ref',
+                    'short': 'V2 黑袴精修',
+                    'label': 'V2 · 墨黑剑道袴 + 草履精修版',
+                    'src': img_douma_v2,
+                    'title': 'LABUBU × 上弦之贰 · 童磨 三视图（V2 黑袴精修版）',
+                    'spec': '发顶红泼墨 + 绯红金边教袍 + 墨黑剑道袴 + 红绳金穗与日式草履（精修版）',
+                    'downloadUrl': dl_dou_img_v2,
+                    'downloadSize': sz_dou_img_v2,
+                    'filename': '上弦之贰-童磨-V2黑袴精修版-设计三视图.jpg',
+                },
+                {
+                    'id': 'v1-hakama',
+                    'short': 'V1 黑袴初版',
+                    'label': 'V1 · 墨黑剑道袴初版归档',
+                    'src': img_douma_v1,
+                    'title': 'LABUBU × 上弦之贰 · 童磨 三视图（V1 黑袴初版）',
+                    'spec': '发顶红泼墨 + 绯红金边教袍 + 墨黑剑道袴 + 红绳金穗与日式草履（初版归档）',
+                    'downloadUrl': dl_dou_img_v1,
+                    'downloadSize': sz_dou_img_v1,
+                    'filename': '上弦之贰-童磨-V1黑袴初版-设计三视图.jpg',
+                },
+            ],
             'finishedPhotos': [
-                {'id': 'turn', 'title': '上弦之贰 · 童磨 设计原画三视图（3D 建模中）', 'edition': '万世极乐教标准配色', 'src': img_douma, 'desc': '已完成高清三视图定稿，支持免费下载原图与结构参考检视。'},
+                {'id': 'turn-v4', 'title': '童磨 V4 · 全身毛绒腿 + 红绳金穗版（最新）', 'edition': '万世极乐教标准配色', 'src': img_douma, 'desc': '保留发顶绯红泼墨与红绳金穗，融合 LABUBU 全身毛绒腿与光脚爪。'},
+                {'id': 'turn-v3', 'title': '童磨 V3 · 全身毛绒腿 + 领口血滴金扣版', 'edition': '万世极乐教标准配色', 'src': img_douma_v3, 'desc': '纯浅金发配领口血滴纹与复古金扣腰带，纯正毛绒怪兽腿风格。'},
+                {'id': 'turn-v2', 'title': '童磨 V2 · 墨黑剑道袴 + 草履精修版', 'edition': '万世极乐教标准配色', 'src': img_douma_v2, 'desc': '经典黑袴红绳与日式草履装扮精修版，细节完整保留。'},
+                {'id': 'turn-v1', 'title': '童磨 V1 · 墨黑剑道袴初版归档', 'edition': '万世极乐教标准配色', 'src': img_douma_v1, 'desc': '初代墨黑剑道袴原稿留存，方便全程对比四版迭代演进。'},
             ],
             'downloads': [
-                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_dou_img, 'url': dl_dou_img, 'filename': '上弦之贰-童磨-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+                {'title': '高清设计三视图（V4 毛绒腿红绳版 · 最新）', 'format': 'JPG', 'size': sz_dou_img, 'url': dl_dou_img, 'filename': '上弦之贰-童磨-V4毛绒腿红绳版-设计三视图.jpg', 'desc': '发顶红泼墨 + 红绳金穗 + 全身毛绒腿最新迭代原图'},
+                {'title': '高清设计三视图（V3 毛绒腿金扣版）', 'format': 'JPG', 'size': sz_dou_img_v3, 'url': dl_dou_img_v3, 'filename': '上弦之贰-童磨-V3毛绒腿金扣版-设计三视图.jpg', 'desc': '领口红滴 + 金扣皮带 + 全身毛绒腿迭代原图'},
+                {'title': '高清设计三视图（V2 黑袴精修版）', 'format': 'JPG', 'size': sz_dou_img_v2, 'url': dl_dou_img_v2, 'filename': '上弦之贰-童磨-V2黑袴精修版-设计三视图.jpg', 'desc': '墨黑剑道袴 + 红绳草履精修版原图'},
+                {'title': '高清设计三视图（V1 黑袴初版归档）', 'format': 'JPG', 'size': sz_dou_img_v1, 'url': dl_dou_img_v1, 'filename': '上弦之贰-童磨-V1黑袴初版-设计三视图.jpg', 'desc': '初代墨黑剑道袴原稿留存'},
             ],
             'gallery': [
-                {'id': 'turn', 'title': 'LABUBU × 童磨 3D 建模三视图', 'src': img_douma, 'kind': 'turnaround'},
+                {'id': 'turn-v4', 'title': '童磨 V4 · 毛绒腿红绳版', 'src': img_douma, 'kind': 'turnaround'},
+                {'id': 'turn-v3', 'title': '童磨 V3 · 毛绒腿金扣版', 'src': img_douma_v3, 'kind': 'turnaround'},
+                {'id': 'turn-v2', 'title': '童磨 V2 · 黑袴精修版', 'src': img_douma_v2, 'kind': 'turnaround'},
+                {'id': 'turn-v1', 'title': '童磨 V1 · 黑袴初版', 'src': img_douma_v1, 'kind': 'turnaround'},
             ],
         },
         {

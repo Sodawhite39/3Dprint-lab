@@ -344,6 +344,7 @@ SRC_GYUTARO = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2c
 SRC_AKAZA = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798024077149.jpg'
 SRC_ZENITSU = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025370050.jpg'
 SRC_INOSUKE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025660452.jpg'
+SRC_SQUIRTLE = '/Users/qianzhang/Library/Application Support/orca/agy-sessions/2cc72832139ca4afaa46ec2c794112be/brain/651aa370-0efd-4f66-ad72-666b34edd8f7/.user_uploaded/uploaded_media_1798025799069.jpg'
 
 img_nezuko = copy_img(SRC_NEZUKO, 'nezuko-turnaround.webp')
 img_tanjiro = copy_img(SRC_TANJIRO, 'tanjiro-turnaround.webp')
@@ -351,6 +352,7 @@ img_gyutaro = copy_img(SRC_GYUTARO, 'gyutaro-green-ears.webp')
 img_akaza = copy_img(SRC_AKAZA, 'akaza-turnaround.webp')
 img_zenitsu = copy_img(SRC_ZENITSU, 'zenitsu-turnaround.webp')
 img_inosuke = copy_img(SRC_INOSUKE, 'inosuke-turnaround.webp')
+img_squirtle = copy_img(SRC_SQUIRTLE, 'squirtle-turnaround.webp')
 
 # ===== 2. Finished Product & Blueprint Render Sheets (打印成品与工程图) =====
 gyu_prod_3view = copy_img('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-三面预览.png', 'gyutaro-prod-3view.webp')
@@ -419,6 +421,7 @@ dl_nez_img, sz_nez_img = stage_download_file(SRC_NEZUKO, 'nezuko-turnaround.jpg'
 dl_aka_img, sz_aka_img = stage_download_file(SRC_AKAZA, 'akaza-turnaround.jpg')
 dl_zen_img, sz_zen_img = stage_download_file(SRC_ZENITSU, 'zenitsu-turnaround.jpg')
 dl_ino_img, sz_ino_img = stage_download_file(SRC_INOSUKE, 'inosuke-turnaround.jpg')
+dl_squ_img, sz_squ_img = stage_download_file(SRC_SQUIRTLE, 'squirtle-turnaround.jpg')
 
 # ===== 4. Extract 3D Node Metadata & Explosion Offsets =====
 gyu_asm = read_glb_nodes('/Users/qianzhang/Documents/guoguo-company/Gyutaro-X2D/V2.1/print/双镰小怪兽-160mm.glb')
@@ -808,6 +811,47 @@ catalog = {
             ],
             'gallery': [
                 {'id': 'turn', 'title': 'LABUBU × 嘴平伊之助 3D 建模三视图', 'src': img_inosuke, 'kind': 'turnaround'},
+            ],
+        },
+        {
+            'id': 'squirtle',
+            'faction': 'pokemon',
+            'rankKanji': '龟',
+            'rankLabel': '宝可梦',
+            'name': '杰尼龟存钱罐',
+            'enName': 'SQUIRTLE PIGGY BANK',
+            'subtitle': '水系经典 · 坐姿 Q 版 · 背壳投币口实用潮玩',
+            'tagline': '晴空蓝坐姿圆润本体 · 奶黄六边形腹甲 · 褐白双色龟壳投币存钱罐三视图',
+            'has3D': False,
+            'printReady': False,
+            'accent': '#55b4e8',
+            'accent2': '#b56c43',
+            'sizeMm': [118.0, 150.0, 136.0],
+            'nominalHeightMm': 150.0,
+            'stats': {'parts': '建模排期中', 'plates': '规划 8 盘', 'colors': 6, 'weight': '预计 280 g', 'time': '可预约加急建模'},
+            'versions': [{'id': 'design-v1', 'label': '设计三视图 V1', 'short': '2D', 'model': None, 'note': '高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解'}],
+            'defaultVersion': 'design-v1',
+            'designNotes': [
+                {'title': '坐姿晴空蓝本体与卷浪尾', 'detail': '圆润一体坐姿外壳配立体卷曲螺旋尾，无需复杂支架即可稳定放置桌面。'},
+                {'title': '奶黄六边形腹甲与大眼分件', 'detail': '独立奶黄腹甲板块与红褐高光双瞳插槽，零手涂即可呈现细腻立体分层。'},
+                {'title': '褐白双色龟壳隐藏投币口', 'detail': '背部红褐龟壳配奶白包边，顶部内置横向硬币投币槽，兼顾摆件颜值与存钱功能。'},
+            ],
+            'designSheet': {
+                'src': img_squirtle,
+                'title': '宝可梦 · 坐姿杰尼龟存钱罐 3D 建模三视图原稿',
+                'spec': '正视图 / 侧视图 / 背面 · 晴空蓝坐姿本体 + 奶黄腹甲 + 背部龟壳投币口',
+                'downloadUrl': dl_squ_img,
+                'downloadSize': sz_squ_img,
+                'palette': ['#5ab2df', '#efe39d', '#a25c39', '#f4f4f2', '#7a2c26'],
+            },
+            'finishedPhotos': [
+                {'id': 'turn', 'title': '宝可梦 · 杰尼龟存钱罐 设计原画三视图（3D 建模中）', 'edition': '经典水蓝标准配色', 'src': img_squirtle, 'desc': '已完成高清三视图定稿，含背部硬币投币口设计，支持免费下载原图与预约 3D 建模/首发成品。'},
+            ],
+            'downloads': [
+                {'title': '高清建模设计三视图原稿', 'format': 'JPG', 'size': sz_squ_img, 'url': dl_squ_img, 'filename': '宝可梦-杰尼龟存钱罐-高清建模设计三视图.jpg', 'desc': '正/侧/背三视角高分辨率原始设计图，可直接用于参考建模'},
+            ],
+            'gallery': [
+                {'id': 'turn', 'title': '宝可梦 · 杰尼龟存钱罐 3D 建模三视图', 'src': img_squirtle, 'kind': 'turnaround'},
             ],
         },
     ],

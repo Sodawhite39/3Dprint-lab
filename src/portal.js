@@ -33,17 +33,20 @@ export class PortalController {
   _renderHeroShowcase() {
     const host = $('#heroShowcase');
     host.innerHTML = '';
-    this.catalog.characters.forEach((ch) => {
+    const chars3D = this.catalog.characters.filter((c) => c.has3D);
+    const chars2D = this.catalog.characters.filter((c) => !c.has3D);
+
+    const appendCard = (ch, spanClass) => {
       const thumb = ch.id === 'tanjiro'
         ? (ch.finishedPhotos?.[0]?.src || ch.designSheet.src)
         : ch.designSheet.src;
       const card = document.createElement('article');
-      card.className = 'hero-card ' + (ch.has3D ? 'is-3d' : 'compact');
+      card.className = `hero-card ${spanClass}`;
       card.style.setProperty('--card-accent', ch.accent);
       card.innerHTML = `
         <div class="hero-card-media">
           <img src="${thumb}" alt="${ch.name}">
-          <span class="hero-card-badge">${ch.rankLabel} · ${ch.has3D ? '3D 可拆解' : '2D 原画定稿'}</span>
+          <span class="hero-card-badge">${ch.rankLabel} · ${ch.has3D ? '3D 可拆解' : '原画定稿'}</span>
         </div>
         <div class="hero-card-body">
           <div>
@@ -58,7 +61,27 @@ export class PortalController {
         else this.openLightbox(ch.designSheet.src, ch.designSheet.title, ch.designSheet.spec, ch.designSheet.downloadUrl);
       });
       host.appendChild(card);
-    });
+    };
+
+    chars3D.forEach((ch) => appendCard(ch, 'span-3'));
+    chars2D.forEach((ch) => appendCard(ch, 'span-2 compact'));
+
+    // Balance bottom 3-col grid with a studio custom-slot card whenever 2D count isn't a multiple of 3
+    const rem = chars2D.length % 3;
+    if (rem !== 0) {
+      const fillSpan = rem === 2 ? 'span-2' : 'span-4';
+      const cta = document.createElement('a');
+      cta.href = '#custom';
+      cta.className = `hero-card hero-cta-slot ${fillSpan}`;
+      cta.innerHTML = `
+        <div class="hero-cta-slot-inner">
+          <span class="cta-slot-plus">＋</span>
+          <b>来图新建模</b>
+          <span>已收录 ${this.catalog.characters.length} 款 · 支持私人定制</span>
+        </div>
+      `;
+      host.appendChild(cta);
+    }
   }
 
   _renderDesignGrid() {
@@ -102,6 +125,28 @@ export class PortalController {
         this.cb.openStudio(ch.id, ch.has3D ? 'compare' : 'full');
       });
       grid.appendChild(card);
+    }
+
+    // Balance 3-column Design Originals grid cleanly with a Custom Commission slot if remainder exists
+    const rem = this.catalog.characters.length % 3;
+    if (rem !== 0) {
+      const fillCols = 3 - rem;
+      const slot = document.createElement('article');
+      slot.className = `design-card design-custom-slot span-cols-${fillCols}`;
+      slot.innerHTML = `
+        <div class="custom-slot-inner">
+          <div class="custom-slot-badge">CUSTOM COMMISSION SLOT</div>
+          <h3>你的专属角色席位 · 来图新建模</h3>
+          <p>支持任意动漫 IP、原创潮玩或实用存钱罐三视图转 3D 精密分件建模、拓竹多色切片排盘与成品代打交付。</p>
+          <div class="custom-slot-tags">
+            <span>正/侧/背来图即建</span>
+            <span>免手涂插销分色</span>
+            <span>支持改尺寸与配色</span>
+          </div>
+          <a href="#custom" class="cta-gold">预约来图定制 →</a>
+        </div>
+      `;
+      grid.appendChild(slot);
     }
   }
 
@@ -285,6 +330,7 @@ export class PortalController {
       nezuko: '灶门祢豆子 (预约 3D 建模/打印)',
       zenitsu: '我妻善逸 (预约 3D 建模/打印)',
       inosuke: '嘴平伊之助 (预约 3D 建模/打印)',
+      squirtle: '杰尼龟存钱罐 (预约 3D 建模/打印)',
     };
     if (map[charId]) $('#cfChar').value = map[charId];
     if (colorwayName) $('#cfColorway').value = colorwayName;

@@ -1,0 +1,4012 @@
+{
+  "brand": {
+    "name": "造物工坊",
+    "en": "3DPRINT LAB",
+    "tagline": "原创实用生活器物 · 私人与企业定制 · 网页 3D 在线拆解工坊",
+    "contact": {
+      "wechat": "3DPRINT_LAB_STUDIO",
+      "email": "studio@3dprint-lab.design",
+      "hours": "周一至周日 10:00 – 22:00（48 小时内提供报价与三视图排期）",
+      "note": "自主版权原创器物支持现货改色与企业小批量定制（10–500 件免开模）；私人来图支持 1 件起订与打印前网页 3D 拆解验货"
+    }
+  },
+  "originals": [
+    {
+      "id": "mod-tray",
+      "code": "MOD-01",
+      "badge": "自主版权 · 桌搭收纳",
+      "name": "模块化磁吸桌面收纳与笔筒组",
+      "enName": "MODULAR DESK TRAY & PEN CUP",
+      "dims": "180 × 110 × 95 mm",
+      "spec": "可自由拼接托盘、圆角笔筒与名片卡槽 · 0.12 mm 哑光细腻层纹 · 支持侧面定制企业 LOGO 浮雕",
+      "swatches": [
+        "#f3efe6",
+        "#d15628",
+        "#23262e",
+        "#1a7d74"
+      ],
+      "tags": [
+        "自主版权无顾虑",
+        "支持印刻 LOGO",
+        "10–500 件免开模"
+      ],
+      "formValue": "自有原创 · MOD-01 模块化桌面收纳与笔筒组",
+      "defaultColorway": "陶白 × 焦糖橙 × 曜石炭",
+      "svgKind": "organizer"
+    },
+    {
+      "id": "orig-bank",
+      "code": "BANK-02",
+      "badge": "自主版权 · 实用存钱罐",
+      "name": "原创几何治愈系桌面存钱罐",
+      "enName": "ORIGINAL GEOMETRIC PIGGY BANK",
+      "dims": "135 × 135 × 150 mm",
+      "spec": "背部隐藏硬币投币槽 + 底部旋盖无损取币结构 · 分色免手涂直印 · 适配乔迁/生日/品牌伴手礼",
+      "swatches": [
+        "#e8dfd1",
+        "#1a7d74",
+        "#d15628",
+        "#d9a441"
+      ],
+      "tags": [
+        "底部旋盖取币",
+        "可改品牌配色",
+        "支持礼盒定制"
+      ],
+      "formValue": "自有原创 · BANK-02 原创几何治愈系桌面存钱罐",
+      "defaultColorway": "暖沙白 × 松石青 × 琥珀金",
+      "svgKind": "piggybank"
+    },
+    {
+      "id": "rib-vase",
+      "code": "VASE-03",
+      "badge": "自主版权 · 建筑美学",
+      "name": "建筑棱纹干花花器与香薰底座",
+      "enName": "ARCHITECTURAL RIBBED VASE SET",
+      "dims": "Ø 96 × 165 mm",
+      "spec": "双层卡扣分色底座 + 参数化浮雕棱纹瓶身 · 呈现陶瓷般温润哑光触感 · 适配干花/永生花与扩香石",
+      "swatches": [
+        "#f6f2ea",
+        "#c86036",
+        "#6b7e73",
+        "#2a2d34"
+      ],
+      "tags": [
+        "哑光陶瓷触感",
+        "双色插销底座",
+        "家居 / 礼赠优选"
+      ],
+      "formValue": "自有原创 · VASE-03 建筑棱纹干花花器与香薰底座",
+      "defaultColorway": "暖陶白 × 窑变橙 × 鼠尾草灰",
+      "svgKind": "vase"
+    },
+    {
+      "id": "desk-dock",
+      "code": "DOCK-04",
+      "badge": "自主版权 · 效率桌面",
+      "name": "手机 / 耳机 / 钥匙一体理线支架",
+      "enName": "MULTI-DEVICE DESK STAND",
+      "dims": "148 × 105 × 140 mm",
+      "spec": "60° 人体工学倾角手机槽 + 隐藏式充电线走线槽 + 耳机挂架与底层小物托盘 · 稳固配重防滑",
+      "swatches": [
+        "#23262e",
+        "#f2ede3",
+        "#d15628",
+        "#3c7a96"
+      ],
+      "tags": [
+        "隐藏充电理线槽",
+        "多色分件直出",
+        "支持铭牌刻字"
+      ],
+      "formValue": "自有原创 · DOCK-04 手机/耳机/钥匙一体理线支架",
+      "defaultColorway": "曜石炭 × 暖石白 × 陶土橙",
+      "svgKind": "dock"
+    }
+  ],
+  "series": [
+    {
+      "id": "demon-labubu",
+      "badge": "IP 工艺实验 01 · 复杂分色手办",
+      "shortName": "鬼灭 × LABUBU",
+      "name": "鬼灭之刃 × LABUBU 精密分色实验线",
+      "enName": "DEMON SLAYER × LABUBU CRAFT LAB",
+      "subtitle": "验证 29–35 件实心插销免胶免手涂多色结构工艺",
+      "desc": "以高复杂度动漫角色验证拓竹 X2D 多色分件极限：独立内耳、浮雕面纹、双持武器与实心方块插销全部零手涂直印。已开放 2 款完整网页 3D 爆炸拆解工程与 6 款高清三视图供工艺交流。",
+      "accent": "#2c8c5e",
+      "accent2": "#c94a3d",
+      "highlights": [
+        "工艺演示 · 开源交流",
+        "29–35 件插销分色",
+        "网页 3D 拆解验货样机",
+        "PDF + 3MF 图纸直下"
+      ],
+      "roadmap": [
+        "妓夫太郎 V2.1（3D 可拆）",
+        "灶门炭治郎 V5（3D 可拆）",
+        "6 款三视图档案开放检视"
+      ]
+    },
+    {
+      "id": "pokemon-life",
+      "badge": "IP 工艺实验 02 · 角色 × 生活器物",
+      "shortName": "宝可梦 × 生活用品",
+      "name": "宝可梦 × 实用生活器物实验线",
+      "enName": "POKÉMON × LIFESTYLE CRAFT LAB",
+      "subtitle": "验证「IP 造型语言 × 日常实用结构」的工程落地能力",
+      "desc": "展示如何将圆润可爱的角色造型无违和地转化为实用桌面器物——首发「坐姿杰尼龟存钱罐」内置背部隐藏投币槽，后续围绕笔筒、收纳盒与支架探索更多功能结合方式（亦支持用您自有形象同款定制）。",
+      "accent": "#287eb8",
+      "accent2": "#c47a3b",
+      "highlights": [
+        "造型 + 功能融合演示",
+        "硬币存钱罐结构定稿",
+        "免手涂多色分件直印",
+        "支持自有形象同款定制"
+      ],
+      "roadmap": [
+        "杰尼龟存钱罐（首发三视图）",
+        "笔筒 / 收纳盒结构验证",
+        "可按自有 IP 定制同款器物"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "gyutaro",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "upper",
+      "rankKanji": "陆",
+      "rankLabel": "上弦之陆",
+      "name": "妓夫太郎",
+      "enName": "GYUTARO",
+      "subtitle": "双血镰 · V2.1 面部微调版 · 29 件方块插销装配",
+      "tagline": "全绿发绿耳与黑绿挑染双配色方案 · 实心方块零胶定位",
+      "has3D": true,
+      "printReady": true,
+      "accent": "#85d62d",
+      "accent2": "#e23f4d",
+      "sizeMm": [
+        114.25,
+        160.0,
+        78.12
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": 29,
+        "plates": 13,
+        "colors": 10,
+        "weight": "275.7 g",
+        "time": "29h 59m"
+      },
+      "versions": [
+        {
+          "id": "v2.1",
+          "label": "Ver. 2.1 面部微调版",
+          "short": "V2.1",
+          "model": "./models/gyutaro-v2.1.glb",
+          "note": "移除额头与两颊散斑，保留鼻梁黑纹、鼻头与笑线，29 件方块插销装配"
+        }
+      ],
+      "defaultVersion": "v2.1",
+      "materialNames": {
+        "ink": "炭黑发/裤",
+        "lime": "嫩芽绿发梢",
+        "olive": "橄榄黄字瞳",
+        "pink": "耳衬色",
+        "red": "血镰绯红",
+        "wine": "血纹暗红",
+        "plum": "暗梅紫腰带",
+        "ash": "石墨灰毛衣",
+        "skin": "蜜桃肤",
+        "snow": "暖白齿眼"
+      },
+      "materials": [
+        {
+          "name": "ink",
+          "hex": "#242326"
+        },
+        {
+          "name": "skin",
+          "hex": "#f1be9d"
+        },
+        {
+          "name": "plum",
+          "hex": "#713649"
+        },
+        {
+          "name": "red",
+          "hex": "#b53332"
+        },
+        {
+          "name": "ash",
+          "hex": "#4a4a4d"
+        },
+        {
+          "name": "wine",
+          "hex": "#5b1c22"
+        },
+        {
+          "name": "snow",
+          "hex": "#fff7ed"
+        },
+        {
+          "name": "olive",
+          "hex": "#b8b641"
+        },
+        {
+          "name": "lime",
+          "hex": "#a4c43c"
+        },
+        {
+          "name": "pink",
+          "hex": "#e8949b"
+        }
+      ],
+      "presets": [
+        {
+          "id": "green-full-black-inner",
+          "name": "全绿发 · 绿耳黑衬",
+          "desc": "与设计原图一致（全绿发耳 + 炭黑内耳）",
+          "swatches": [
+            "#74c828",
+            "#1f2024",
+            "#d4262a",
+            "#4c4c50"
+          ],
+          "overrides": {
+            "lime": "#83d633"
+          },
+          "nodeOverrides": {
+            "H01 发壳与双耳": {
+              "ink": "#70c226",
+              "lime": "#86d936"
+            },
+            "H02 左耳内衬": {
+              "pink": "#1f2024"
+            },
+            "H03 右耳内衬": {
+              "pink": "#1f2024"
+            }
+          }
+        },
+        {
+          "id": "v2-original",
+          "name": "黑绿挑染 · 粉耳原版",
+          "desc": "X2D V2.1 实切原厂黑发绿梢 + 藕粉内耳",
+          "swatches": [
+            "#242326",
+            "#A4C43C",
+            "#E8949B",
+            "#B53332"
+          ],
+          "overrides": {},
+          "nodeOverrides": {}
+        },
+        {
+          "id": "blood-toxic",
+          "name": "血镰幽毒",
+          "desc": "荧毒翠发 × 炽绯血镰 × 玄黑毛衣",
+          "swatches": [
+            "#5ee048",
+            "#15151a",
+            "#ff2e3d",
+            "#541a31"
+          ],
+          "overrides": {
+            "lime": "#5ee048",
+            "red": "#ff2e3d",
+            "ash": "#2a2b33"
+          },
+          "nodeOverrides": {
+            "H01 发壳与双耳": {
+              "ink": "#3da82d",
+              "lime": "#6cf054"
+            },
+            "H02 左耳内衬": {
+              "pink": "#18181f"
+            },
+            "H03 右耳内衬": {
+              "pink": "#18181f"
+            }
+          }
+        },
+        {
+          "id": "resin",
+          "name": "素模灰阶",
+          "desc": "工业雕塑审形灰模",
+          "swatches": [
+            "#8f939e",
+            "#636875",
+            "#b8bcc7",
+            "#d8dbe3"
+          ],
+          "overrides": {
+            "ink": "#585d69",
+            "lime": "#9ca1ad",
+            "olive": "#b3b8c4",
+            "pink": "#a6abb8",
+            "red": "#7c818f",
+            "wine": "#626673",
+            "plum": "#6f7482",
+            "ash": "#7b808c",
+            "skin": "#aeb3bf",
+            "snow": "#d9dce6"
+          },
+          "nodeOverrides": {}
+        }
+      ],
+      "defaultPreset": "green-full-black-inner",
+      "callouts": [
+        {
+          "node": "H01 发壳与双耳",
+          "label": "全绿发壳与双耳",
+          "side": "right"
+        },
+        {
+          "node": "F01 上脸面壳",
+          "label": "上弦陆精修面壳",
+          "side": "left"
+        },
+        {
+          "node": "D01 左镰刀与贯穿柄",
+          "label": "左血镰与贯穿柄",
+          "side": "left"
+        },
+        {
+          "node": "D02 右镰刀与贯穿柄",
+          "label": "右血镰与贯穿柄",
+          "side": "right"
+        },
+        {
+          "node": "B04 两色交叠腰带",
+          "label": "绯红暗梅交叠腰带",
+          "side": "left"
+        },
+        {
+          "node": "P02 腰部直方柱",
+          "label": "实心方块插销骨架",
+          "side": "right"
+        }
+      ],
+      "offsetsGrouped": {
+        "B01 左脚": [
+          -10.0,
+          -14.0,
+          0.0
+        ],
+        "B02 右脚": [
+          10.0,
+          -14.0,
+          0.0
+        ],
+        "B03 束脚长裤": [
+          -10.0,
+          -14.0,
+          0.0
+        ],
+        "B04 两色交叠腰带": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B05 毛衣上身": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B06 左整臂连手掌": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "B07 右整臂连手掌": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "D01 左镰刀与贯穿柄": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "D02 右镰刀与贯穿柄": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "D03 左镰刀柄尾": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "D04 右镰刀柄尾": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "F01 上脸面壳": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F02 左眼白": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F03 右眼白": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F04 左瞳 · 上弦": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F05 右瞳 · 陆": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F06 下巴连齿排": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "H01 发壳与双耳": [
+          0.0,
+          44.0,
+          -8.0
+        ],
+        "H02 左耳内衬": [
+          -22.0,
+          62.0,
+          16.0
+        ],
+        "H03 右耳内衬": [
+          22.0,
+          62.0,
+          16.0
+        ],
+        "P01 头颈方块": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P02 腰部直方柱": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P03 面壳定位销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P04 面壳定位销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P05 面壳定位销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P06 内耳短销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P07 内耳短销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P08 左肩方块": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P09 右肩方块": [
+          0.0,
+          14.0,
+          -18.0
+        ]
+      },
+      "offsetsExploded": {
+        "B01 左脚": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "B02 右脚": [
+          0.0,
+          -5.0,
+          0.0
+        ],
+        "B03 束脚长裤": [
+          0.0,
+          7.0,
+          0.0
+        ],
+        "B04 两色交叠腰带": [
+          0.0,
+          36.1,
+          0.0
+        ],
+        "B05 毛衣上身": [
+          0.0,
+          52.0,
+          0.0
+        ],
+        "B06 左整臂连手掌": [
+          -29.0,
+          60.0,
+          0.0
+        ],
+        "B07 右整臂连手掌": [
+          29.0,
+          60.0,
+          0.0
+        ],
+        "D01 左镰刀与贯穿柄": [
+          -43.0,
+          77.38,
+          17.67
+        ],
+        "D02 右镰刀与贯穿柄": [
+          43.0,
+          77.38,
+          17.67
+        ],
+        "D03 左镰刀柄尾": [
+          -23.6,
+          53.28,
+          -6.83
+        ],
+        "D04 右镰刀柄尾": [
+          23.6,
+          53.28,
+          -6.83
+        ],
+        "F01 上脸面壳": [
+          0.0,
+          99.5,
+          10.0
+        ],
+        "F02 左眼白": [
+          -6.0,
+          99.5,
+          25.0
+        ],
+        "F03 右眼白": [
+          6.0,
+          99.5,
+          25.0
+        ],
+        "F04 左瞳 · 上弦": [
+          -12.0,
+          99.5,
+          43.0
+        ],
+        "F05 右瞳 · 陆": [
+          12.0,
+          99.5,
+          43.0
+        ],
+        "F06 下巴连齿排": [
+          0.0,
+          81.5,
+          5.0
+        ],
+        "H01 发壳与双耳": [
+          0.0,
+          99.5,
+          -37.0
+        ],
+        "H02 左耳内衬": [
+          -5.0,
+          104.5,
+          -5.0
+        ],
+        "H03 右耳内衬": [
+          5.0,
+          104.5,
+          -5.0
+        ],
+        "P01 头颈方块": [
+          0.0,
+          68.0,
+          -5.0
+        ],
+        "P02 腰部直方柱": [
+          0.0,
+          18.5,
+          0.0
+        ],
+        "P03 面壳定位销": [
+          0.0,
+          99.5,
+          -13.0
+        ],
+        "P04 面壳定位销": [
+          0.0,
+          99.5,
+          -13.0
+        ],
+        "P05 面壳定位销": [
+          0.0,
+          99.5,
+          -13.0
+        ],
+        "P06 内耳短销": [
+          -2.0,
+          101.5,
+          -19.0
+        ],
+        "P07 内耳短销": [
+          2.0,
+          101.5,
+          -19.0
+        ],
+        "P08 左肩方块": [
+          -14.0,
+          55.86,
+          0.0
+        ],
+        "P09 右肩方块": [
+          14.0,
+          55.86,
+          0.0
+        ]
+      },
+      "parts": [
+        {
+          "nodeName": "B01 左脚",
+          "code": "B01",
+          "label": "左脚",
+          "group": "feet",
+          "groupLabel": "双足与草履",
+          "plate": "07_Feet.3mf",
+          "filament": "蜜桃肤 / 炭黑",
+          "tip": "足底贴平台，脚爪朝前，将一体防转销插入同侧裤脚",
+          "minWallMm": "1.356",
+          "sizeMm": [
+            18.37,
+            11.59,
+            25.13
+          ],
+          "centerMm": [
+            -18.31,
+            5.8,
+            2.41
+          ],
+          "materials": [
+            "ink",
+            "skin"
+          ]
+        },
+        {
+          "nodeName": "B02 右脚",
+          "code": "B02",
+          "label": "右脚",
+          "group": "feet",
+          "groupLabel": "双足与草履",
+          "plate": "07_Feet.3mf",
+          "filament": "蜜桃肤 / 炭黑",
+          "tip": "足底贴平台，脚爪朝前，将一体防转销插入同侧裤脚",
+          "minWallMm": "1.332",
+          "sizeMm": [
+            17.88,
+            11.4,
+            25.18
+          ],
+          "centerMm": [
+            17.74,
+            5.7,
+            2.39
+          ],
+          "materials": [
+            "ink",
+            "skin"
+          ]
+        },
+        {
+          "nodeName": "B03 束脚长裤",
+          "code": "B03",
+          "label": "束脚长裤",
+          "group": "feet",
+          "groupLabel": "双足与草履",
+          "plate": "08_Pants.3mf",
+          "filament": "炭黑",
+          "tip": "裤腰承重环朝下，裤脚插入双脚，腰孔接 P02",
+          "minWallMm": "1.086",
+          "sizeMm": [
+            56.76,
+            27.75,
+            39.5
+          ],
+          "centerMm": [
+            -0.27,
+            18.74,
+            0.04
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "B04 两色交叠腰带",
+          "code": "B04",
+          "label": "两色交叠腰带",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "09_Belt.3mf",
+          "filament": "绯红 / 暗梅紫",
+          "tip": "凸环朝胸口，紫色垂带在正面偏右，穿过 P02 支架",
+          "minWallMm": "1.356",
+          "sizeMm": [
+            56.84,
+            21.38,
+            43.94
+          ],
+          "centerMm": [
+            -0.08,
+            28.77,
+            0.89
+          ],
+          "materials": [
+            "plum",
+            "red"
+          ]
+        },
+        {
+          "nodeName": "B05 毛衣上身",
+          "code": "B05",
+          "label": "毛衣上身",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "10_Chest.3mf",
+          "filament": "石墨灰 / 炭黑",
+          "tip": "腰部承重环朝下，两肩装 P08 和 P09，顶部插入 P01",
+          "minWallMm": "1.277",
+          "sizeMm": [
+            46.29,
+            31.1,
+            42.26
+          ],
+          "centerMm": [
+            -0.27,
+            49.31,
+            1.48
+          ],
+          "materials": [
+            "ash",
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "B06 左整臂连手掌",
+          "code": "B06",
+          "label": "左整臂连手掌",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "11_Arms.3mf",
+          "filament": "石墨灰 / 蜜桃肤",
+          "tip": "肩部装独立插销。清理掌心通孔后，由拇指一侧穿入对应镰刀",
+          "minWallMm": "1.109",
+          "sizeMm": [
+            25.29,
+            31.32,
+            20.95
+          ],
+          "centerMm": [
+            -28.55,
+            48.82,
+            0.86
+          ],
+          "materials": [
+            "ash",
+            "skin"
+          ]
+        },
+        {
+          "nodeName": "B07 右整臂连手掌",
+          "code": "B07",
+          "label": "右整臂连手掌",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "11_Arms.3mf",
+          "filament": "石墨灰 / 蜜桃肤",
+          "tip": "肩部装独立插销。清理掌心通孔后，由拇指一侧穿入对应镰刀",
+          "minWallMm": "1.093",
+          "sizeMm": [
+            25.43,
+            31.85,
+            22.05
+          ],
+          "centerMm": [
+            28.86,
+            48.55,
+            1.58
+          ],
+          "materials": [
+            "ash",
+            "skin"
+          ]
+        },
+        {
+          "nodeName": "D01 左镰刀与贯穿柄",
+          "code": "D01",
+          "label": "左镰刀与贯穿柄",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "12_Scythes.3mf",
+          "filament": "绯红 / 深酒红",
+          "tip": "柄上挡环朝向拇指，柄端从拇指旁沿掌心穿入，弯刃朝外",
+          "minWallMm": "1.03",
+          "sizeMm": [
+            27.78,
+            37.38,
+            32.77
+          ],
+          "centerMm": [
+            -42.66,
+            41.23,
+            14.99
+          ],
+          "materials": [
+            "red",
+            "wine"
+          ]
+        },
+        {
+          "nodeName": "D02 右镰刀与贯穿柄",
+          "code": "D02",
+          "label": "右镰刀与贯穿柄",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "12_Scythes.3mf",
+          "filament": "绯红 / 深酒红",
+          "tip": "柄上挡环朝向拇指，柄端从拇指旁沿掌心穿入，弯刃朝外",
+          "minWallMm": "1.03",
+          "sizeMm": [
+            29.45,
+            38.24,
+            32.92
+          ],
+          "centerMm": [
+            42.97,
+            40.38,
+            14.84
+          ],
+          "materials": [
+            "red",
+            "wine"
+          ]
+        },
+        {
+          "nodeName": "D03 左镰刀柄尾",
+          "code": "D03",
+          "label": "左镰刀柄尾",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "12_Scythes.3mf",
+          "filament": "绯红 / 深酒红",
+          "tip": "孔口朝下印，套入刀柄末端，锁住掌心",
+          "minWallMm": "1.02",
+          "sizeMm": [
+            8.13,
+            9.44,
+            8.14
+          ],
+          "centerMm": [
+            -30.42,
+            32.95,
+            0.49
+          ],
+          "materials": [
+            "red",
+            "wine"
+          ]
+        },
+        {
+          "nodeName": "D04 右镰刀柄尾",
+          "code": "D04",
+          "label": "右镰刀柄尾",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "12_Scythes.3mf",
+          "filament": "绯红 / 深酒红",
+          "tip": "孔口朝下印，套入刀柄末端，锁住掌心",
+          "minWallMm": "1.02",
+          "sizeMm": [
+            8.2,
+            9.14,
+            8.74
+          ],
+          "centerMm": [
+            30.23,
+            32.15,
+            0.29
+          ],
+          "materials": [
+            "red",
+            "wine"
+          ]
+        },
+        {
+          "nodeName": "F01 上脸面壳",
+          "code": "F01",
+          "label": "上脸面壳",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "05_Face.3mf",
+          "filament": "蜜桃肤 / 炭黑",
+          "tip": "背面三孔朝平台，先组装眼睛和下巴，再用三销装入发壳",
+          "minWallMm": "1.154",
+          "sizeMm": [
+            53.7,
+            36.25,
+            23.04
+          ],
+          "centerMm": [
+            0.11,
+            88.1,
+            22.42
+          ],
+          "materials": [
+            "ink",
+            "skin"
+          ]
+        },
+        {
+          "nodeName": "F02 左眼白",
+          "code": "F02",
+          "label": "左眼白",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "06_Smile.3mf",
+          "filament": "暖白",
+          "tip": "宽口向前，薄台阶托住字瞳",
+          "minWallMm": "1.44",
+          "sizeMm": [
+            14.26,
+            16.58,
+            9.3
+          ],
+          "centerMm": [
+            -10.95,
+            85.0,
+            25.63
+          ],
+          "materials": [
+            "snow"
+          ]
+        },
+        {
+          "nodeName": "F03 右眼白",
+          "code": "F03",
+          "label": "右眼白",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "06_Smile.3mf",
+          "filament": "暖白",
+          "tip": "宽口向前，薄台阶托住字瞳",
+          "minWallMm": "1.44",
+          "sizeMm": [
+            14.26,
+            16.58,
+            9.3
+          ],
+          "centerMm": [
+            11.28,
+            85.08,
+            25.53
+          ],
+          "materials": [
+            "snow"
+          ]
+        },
+        {
+          "nodeName": "F04 左瞳 · 上弦",
+          "code": "F04",
+          "label": "左瞳 · 上弦",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "03_Irises.3mf",
+          "filament": "橄榄黄绿 / 炭黑",
+          "tip": "文字朝正前，椭圆柄穿过眼白压入眼窝",
+          "minWallMm": "0.903",
+          "sizeMm": [
+            11.34,
+            13.08,
+            10.03
+          ],
+          "centerMm": [
+            -10.82,
+            85.0,
+            24.8
+          ],
+          "materials": [
+            "ink",
+            "olive"
+          ]
+        },
+        {
+          "nodeName": "F05 右瞳 · 陆",
+          "code": "F05",
+          "label": "右瞳 · 陆",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "03_Irises.3mf",
+          "filament": "橄榄黄绿 / 炭黑",
+          "tip": "文字朝正前，椭圆柄穿过眼白压入眼窝",
+          "minWallMm": "0.903",
+          "sizeMm": [
+            11.34,
+            13.08,
+            10.03
+          ],
+          "centerMm": [
+            11.15,
+            85.08,
+            24.7
+          ],
+          "materials": [
+            "ink",
+            "olive"
+          ]
+        },
+        {
+          "nodeName": "F06 下巴连齿排",
+          "code": "F06",
+          "label": "下巴连齿排",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "06_Smile.3mf",
+          "filament": "暖白 / 蜜桃肤",
+          "tip": "从背面把两根燕尾销推入面壳。九颗白牙一体成型",
+          "minWallMm": "1.04",
+          "sizeMm": [
+            52.91,
+            14.46,
+            16.51
+          ],
+          "centerMm": [
+            0.44,
+            73.5,
+            19.19
+          ],
+          "materials": [
+            "skin",
+            "snow"
+          ]
+        },
+        {
+          "nodeName": "H01 发壳与双耳",
+          "code": "H01",
+          "label": "发壳与双耳",
+          "group": "head",
+          "groupLabel": "发壳与头雕",
+          "plate": "02_Mane.3mf",
+          "filament": "炭黑 / 嫩芽绿",
+          "tip": "承重环落在平台，头底接 P01，脸壳三孔与内耳两孔朝前",
+          "minWallMm": "0.893",
+          "sizeMm": [
+            87.57,
+            98.31,
+            78.12
+          ],
+          "centerMm": [
+            0.2,
+            110.85,
+            -3.45
+          ],
+          "materials": [
+            "ink",
+            "lime"
+          ]
+        },
+        {
+          "nodeName": "H02 左耳内衬",
+          "code": "H02",
+          "label": "左耳内衬",
+          "group": "ears",
+          "groupLabel": "双耳与配饰",
+          "plate": "04_Ears.3mf",
+          "filament": "藕粉 / 炭黑",
+          "tip": "背面朝下印，粉色面朝前，自正面压入",
+          "minWallMm": "0.897",
+          "sizeMm": [
+            12.38,
+            29.61,
+            5.49
+          ],
+          "centerMm": [
+            -14.13,
+            137.79,
+            1.74
+          ],
+          "materials": [
+            "ink",
+            "pink"
+          ]
+        },
+        {
+          "nodeName": "H03 右耳内衬",
+          "code": "H03",
+          "label": "右耳内衬",
+          "group": "ears",
+          "groupLabel": "双耳与配饰",
+          "plate": "04_Ears.3mf",
+          "filament": "藕粉 / 炭黑",
+          "tip": "背面朝下印，粉色面朝前，自正面压入",
+          "minWallMm": "0.833",
+          "sizeMm": [
+            12.94,
+            29.76,
+            5.8
+          ],
+          "centerMm": [
+            13.88,
+            138.72,
+            1.9
+          ],
+          "materials": [
+            "ink",
+            "pink"
+          ]
+        },
+        {
+          "nodeName": "P01 头颈方块",
+          "code": "P01",
+          "label": "头颈方块",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "任一方形面朝下。装进上身后将头底方孔对准压下",
+          "minWallMm": "8.8",
+          "sizeMm": [
+            8.8,
+            8.8,
+            8.8
+          ],
+          "centerMm": [
+            0.0,
+            61.69,
+            0.0
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P02 腰部直方柱",
+          "code": "P02",
+          "label": "腰部直方柱",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "沿长边放平打印。穿过腰带，两端分别插入裤腰与上身",
+          "minWallMm": "8.8",
+          "sizeMm": [
+            8.8,
+            20.0,
+            8.8
+          ],
+          "centerMm": [
+            0.0,
+            36.18,
+            0.0
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P03 面壳定位销",
+          "code": "P03",
+          "label": "面壳定位销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "横放，三支分别装到面壳背面",
+          "minWallMm": "3.82",
+          "sizeMm": [
+            5.08,
+            3.82,
+            8.8
+          ],
+          "centerMm": [
+            -13.6,
+            94.1,
+            10.9
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P04 面壳定位销",
+          "code": "P04",
+          "label": "面壳定位销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "横放，三支分别装到面壳背面",
+          "minWallMm": "3.82",
+          "sizeMm": [
+            5.08,
+            3.82,
+            8.8
+          ],
+          "centerMm": [
+            13.6,
+            94.1,
+            10.9
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P05 面壳定位销",
+          "code": "P05",
+          "label": "面壳定位销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "横放，三支分别装到面壳背面",
+          "minWallMm": "3.82",
+          "sizeMm": [
+            5.08,
+            3.82,
+            8.8
+          ],
+          "centerMm": [
+            0.0,
+            78.8,
+            10.9
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P06 内耳短销",
+          "code": "P06",
+          "label": "内耳短销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "横放，插两耳粉色件背孔",
+          "minWallMm": "2.08",
+          "sizeMm": [
+            2.38,
+            3.96,
+            4.0
+          ],
+          "centerMm": [
+            -17.78,
+            134.7,
+            -1.03
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P07 内耳短销",
+          "code": "P07",
+          "label": "内耳短销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "横放，插两耳粉色件背孔",
+          "minWallMm": "2.08",
+          "sizeMm": [
+            2.38,
+            3.96,
+            4.0
+          ],
+          "centerMm": [
+            17.78,
+            134.7,
+            -1.03
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P08 左肩方块",
+          "code": "P08",
+          "label": "左肩方块",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "左右通用，放入臂根方孔。扶住肩根对正上身，沿肩孔推合",
+          "minWallMm": "5.4",
+          "sizeMm": [
+            6.5,
+            6.5,
+            5.4
+          ],
+          "centerMm": [
+            -17.96,
+            51.7,
+            -0.75
+          ],
+          "materials": [
+            "ink"
+          ]
+        },
+        {
+          "nodeName": "P09 右肩方块",
+          "code": "P09",
+          "label": "右肩方块",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01_Keys.3mf",
+          "filament": "炭黑",
+          "tip": "左右通用，放入臂根方孔。扶住肩根对正上身，沿肩孔推合",
+          "minWallMm": "5.4",
+          "sizeMm": [
+            6.5,
+            6.5,
+            5.4
+          ],
+          "centerMm": [
+            17.89,
+            51.7,
+            -0.48
+          ],
+          "materials": [
+            "ink"
+          ]
+        }
+      ],
+      "plates": [
+        {
+          "plate": "00",
+          "title": "颈肩方块试配",
+          "parts": "T01 / T02 / T03 / T04 / T05 / T06 / T07 / T08 / T09 / T10 / T11 / T12",
+          "partCodes": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08",
+            "T09",
+            "T10",
+            "T11",
+            "T12"
+          ],
+          "colors": "炭黑",
+          "weight": "7.91 g",
+          "time": "47 分钟",
+          "note": "方块 100% 填充，试座 40%。先试标准，过紧换小，偏松换大。合适的方块可直接使用"
+        },
+        {
+          "plate": "01",
+          "title": "实心插销",
+          "parts": "P01 / P02 / P03 / P04 / P05 / P06 / P07 / P08 / P09",
+          "partCodes": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "colors": "炭黑",
+          "weight": "3.77 g",
+          "time": "24 分钟",
+          "note": "正方块任一面贴板，腰柱长边贴板。两支内耳短销带外沿，剪开再取"
+        },
+        {
+          "plate": "02",
+          "title": "发壳和双耳",
+          "parts": "H01",
+          "partCodes": [
+            "H01"
+          ],
+          "colors": "炭黑 + 嫩芽绿",
+          "weight": "124.66 g",
+          "time": "13 小时 45 分钟",
+          "note": "颈环着板。保留承重环、方孔和绿色尖端"
+        },
+        {
+          "plate": "03",
+          "title": "左右字瞳",
+          "parts": "F04 / F05",
+          "partCodes": [
+            "F04",
+            "F05"
+          ],
+          "colors": "橄榄黄绿 + 炭黑",
+          "weight": "2.66 g",
+          "time": "20 分钟",
+          "note": "字面朝上，图案齐平。左上弦，右陆"
+        },
+        {
+          "plate": "04",
+          "title": "内耳",
+          "parts": "H02 / H03",
+          "partCodes": [
+            "H02",
+            "H03"
+          ],
+          "colors": "藕粉 + 炭黑",
+          "weight": "5.62 g",
+          "time": "42 分钟",
+          "note": "平背朝下。粉色框外缘从两端托起"
+        },
+        {
+          "plate": "05",
+          "title": "面壳 · 少斑版",
+          "parts": "F01",
+          "partCodes": [
+            "F01"
+          ],
+          "colors": "蜜桃肤 + 炭黑",
+          "weight": "23.02 g",
+          "time": "2 小时 08 分钟",
+          "note": "额头和两颊为肤色。保留鼻梁黑纹、鼻头和笑线，背面三孔向下"
+        },
+        {
+          "plate": "06",
+          "title": "齿排和眼白",
+          "parts": "F02 / F03 / F06",
+          "partCodes": [
+            "F02",
+            "F03",
+            "F06"
+          ],
+          "colors": "暖白 + 蜜桃肤",
+          "weight": "12.81 g",
+          "time": "1 小时 27 分钟",
+          "note": "九颗牙连下巴。另有两只眼白，防止遗失"
+        },
+        {
+          "plate": "07",
+          "title": "双脚",
+          "parts": "B01 / B02",
+          "partCodes": [
+            "B01",
+            "B02"
+          ],
+          "colors": "蜜桃肤 + 炭黑",
+          "weight": "4.79 g",
+          "time": "34 分钟",
+          "note": "足底贴板。脚爪朝前，脚踝销随脚打印"
+        },
+        {
+          "plate": "08",
+          "title": "连体裤腿",
+          "parts": "B03",
+          "partCodes": [
+            "B03"
+          ],
+          "colors": "炭黑",
+          "weight": "18.14 g",
+          "time": "1 小时 56 分钟",
+          "note": "裤腰环贴板。两个脚孔朝上，裤腿连成一件"
+        },
+        {
+          "plate": "09",
+          "title": "腰带",
+          "parts": "B04",
+          "partCodes": [
+            "B04"
+          ],
+          "colors": "绯红 + 暗梅紫",
+          "weight": "28.55 g",
+          "time": "2 小时 58 分钟",
+          "note": "上凸环贴板。拆支撑时托住下垂的飘带"
+        },
+        {
+          "plate": "10",
+          "title": "上身",
+          "parts": "B05",
+          "partCodes": [
+            "B05"
+          ],
+          "colors": "石墨灰 + 炭黑",
+          "weight": "29.37 g",
+          "time": "2 小时 56 分钟",
+          "note": "腰环贴板。肩孔斜向，取件后检查两边"
+        },
+        {
+          "plate": "11",
+          "title": "整臂连手",
+          "parts": "B06 / B07",
+          "partCodes": [
+            "B06",
+            "B07"
+          ],
+          "colors": "石墨灰 + 蜜桃肤",
+          "weight": "13.89 g",
+          "time": "1 小时 42 分钟",
+          "note": "手掌随袖子打印。掌心槽不要加支撑"
+        },
+        {
+          "plate": "12",
+          "title": "双镰和柄尾",
+          "parts": "D01 / D02 / D03 / D04",
+          "partCodes": [
+            "D01",
+            "D02",
+            "D03",
+            "D04"
+          ],
+          "colors": "绯红 + 深酒红",
+          "weight": "8.4 g",
+          "time": "1 小时 07 分钟",
+          "note": "刀身平放。柄尾带外沿，表面小环要保留"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/gyutaro-green-ears.webp",
+        "title": "上弦之陆 · 妓夫太郎 全绿发三面设计原图",
+        "spec": "正面 / 侧前 / 背面 · 全绿发壳 + 双血镰设定",
+        "downloadUrl": "./downloads/gyutaro-turnaround.jpg",
+        "downloadSize": "276 KB",
+        "palette": [
+          "#74c828",
+          "#1f2024",
+          "#d4262a",
+          "#713649",
+          "#f1be9d"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "green-render",
+          "title": "全绿发 · 绿耳黑衬版（推荐成品）",
+          "edition": "全绿发 · 绿耳黑衬",
+          "src": "./images/gyutaro-green-ears.webp",
+          "desc": "高饱和嫩绿发壳配炭黑内耳与血纹双镰，视觉还原度最高。"
+        },
+        {
+          "id": "v21-render",
+          "title": "V2.1 黑绿挑染 · 粉耳标准成品",
+          "edition": "黑绿挑染 · 粉耳原版",
+          "src": "./images/gyutaro-prod-3view.webp",
+          "desc": "拓竹 X2D 双喷头直出 12 盘多色 PLA 分区渲染效果。"
+        },
+        {
+          "id": "face-diff",
+          "title": "V2.1 面部精修微距对比",
+          "edition": "全绿发 · 绿耳黑衬",
+          "src": "./images/gyutaro-prod-face.webp",
+          "desc": "移除额头与两颊散斑，保留干净肤色面壳、鼻梁黑纹与九齿笑线。"
+        },
+        {
+          "id": "pegs-check",
+          "title": "颈肩实心方块插销结构预览",
+          "edition": "全绿发 · 绿耳黑衬",
+          "src": "./images/gyutaro-prod-pegs.webp",
+          "desc": "含 00 盘三档尺寸试配销，先试手感再印大件，免胶稳固承托双镰。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "打印与插销装配图纸（PDF 全册）",
+          "format": "PDF",
+          "size": "26.4 MB",
+          "url": "./downloads/gyutaro-v2.1-blueprint.pdf",
+          "filename": "上弦之陆-妓夫太郎-V2.1-打印与插销装配图纸.pdf",
+          "desc": "含装料表、00 试配盘对照、可拆支撑标注与分步插销组装图"
+        },
+        {
+          "title": "拓竹 X2D 全套 13 盘 3MF 工程包",
+          "format": "3MF ZIP",
+          "size": "31.8 MB",
+          "url": "./downloads/gyutaro-v2.1-3mf-kit.zip",
+          "filename": "上弦之陆-妓夫太郎-V2.1-X2D全套13盘3MF工程.zip",
+          "desc": "00_Fit 至 12_Scythes 完整 3MF 切片工程 + CSV + 先读我"
+        },
+        {
+          "title": "逐盘装料表与逐件壁厚清单",
+          "format": "CSV ZIP",
+          "size": "8 KB",
+          "url": "./downloads/gyutaro-v2.1-bom.zip",
+          "filename": "上弦之陆-妓夫太郎-V2.1-装料表与壁厚清单.zip",
+          "desc": "耗材克重估算、打印时长、填充与每件最薄壁厚抽样数据"
+        },
+        {
+          "title": "轻量化 3D 预览彩模（GLB）",
+          "format": "GLB",
+          "size": "5.7 MB",
+          "url": "./models/gyutaro-v2.1.glb",
+          "filename": "上弦之陆-妓夫太郎-V2.1-3D彩模.glb",
+          "desc": "29 个独立命名分件与材质，兼容 Blender / Bambu / Web 预览"
+        },
+        {
+          "title": "高清设计原图三视图",
+          "format": "JPG",
+          "size": "276 KB",
+          "url": "./downloads/gyutaro-turnaround.jpg",
+          "filename": "上弦之陆-妓夫太郎-全绿发设计三视图.jpg",
+          "desc": "正/侧前/背三视角高分辨率原始设计图"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "上弦之陆 · 妓夫太郎 全绿发三面设计图",
+          "src": "./images/gyutaro-green-ears.webp",
+          "kind": "turnaround"
+        },
+        {
+          "id": "prod",
+          "title": "V2.1 工程分色三面预览",
+          "src": "./images/gyutaro-prod-3view.webp",
+          "kind": "render"
+        },
+        {
+          "id": "face",
+          "title": "V2.1 面部微调对比图",
+          "src": "./images/gyutaro-prod-face.webp",
+          "kind": "diff"
+        }
+      ]
+    },
+    {
+      "id": "tanjiro",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "slayer",
+      "rankKanji": "炭",
+      "rankLabel": "鬼杀队",
+      "name": "灶门炭治郎",
+      "enName": "TANJIRO KAMADO",
+      "subtitle": "水之呼吸 · V5 内耳与侧耳分件版 · 35 件插销装配",
+      "tagline": "肤色浮雕眉骨 · 独立樱粉内耳与额头火焰纹 · 20 盘双喷头工程",
+      "has3D": true,
+      "printReady": true,
+      "accent": "#2fb886",
+      "accent2": "#e05842",
+      "sizeMm": [
+        100.54,
+        160.0,
+        86.24
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": 35,
+        "plates": 20,
+        "colors": 11,
+        "weight": "259.9 g",
+        "time": "20 盘工程"
+      },
+      "versions": [
+        {
+          "id": "v5",
+          "label": "Ver. 5 内耳与侧耳分件版",
+          "short": "V5",
+          "model": "./models/tanjiro-v5.glb",
+          "note": "35 件最新最终版 · 独立粉色内耳、两侧小耳、额头火焰纹与隐藏斜销"
+        }
+      ],
+      "defaultVersion": "v5",
+      "materialNames": {
+        "松石绿": "市松翠绿",
+        "炭黑": "队服炭黑",
+        "酒红": "酒红发壳",
+        "深枣红": "深枣红瞳鼻",
+        "朱红": "火焰纹朱红",
+        "杏肤色": "杏桃肤色",
+        "暖白": "腰带暖白",
+        "金黄": "队服金扣",
+        "铁灰": "刀镡铁灰",
+        "草履棕": "草履浅棕",
+        "樱粉": "樱粉内耳"
+      },
+      "materials": [
+        {
+          "name": "松石绿",
+          "hex": "#208462"
+        },
+        {
+          "name": "炭黑",
+          "hex": "#1d2023"
+        },
+        {
+          "name": "杏肤色",
+          "hex": "#f4bf91"
+        },
+        {
+          "name": "暖白",
+          "hex": "#f7f5ef"
+        },
+        {
+          "name": "草履棕",
+          "hex": "#b78c59"
+        },
+        {
+          "name": "铁灰",
+          "hex": "#67696b"
+        },
+        {
+          "name": "酒红",
+          "hex": "#702e39"
+        },
+        {
+          "name": "金黄",
+          "hex": "#d9a23d"
+        },
+        {
+          "name": "朱红",
+          "hex": "#b6242d"
+        },
+        {
+          "name": "深枣红",
+          "hex": "#541f2b"
+        },
+        {
+          "name": "樱粉",
+          "hex": "#f3a5ad"
+        }
+      ],
+      "presets": [
+        {
+          "id": "default",
+          "name": "市松正统",
+          "desc": "绿黑格羽织 × 酒红发壳（官方原色）",
+          "swatches": [
+            "#23966d",
+            "#1b1d21",
+            "#732631",
+            "#c73a32"
+          ],
+          "overrides": {}
+        },
+        {
+          "id": "hinokami",
+          "name": "火之神神乐",
+          "desc": "赤焰羽织 × 灼红日轮刀",
+          "swatches": [
+            "#c73a2c",
+            "#1b191d",
+            "#8c1f2b",
+            "#f2aa36"
+          ],
+          "overrides": {
+            "松石绿": "#c73a2c",
+            "铁灰": "#c73a2c",
+            "金黄": "#f2aa36"
+          }
+        },
+        {
+          "id": "water",
+          "name": "苍浪水息",
+          "desc": "深海蓝格羽织 × 银辉刀镡",
+          "swatches": [
+            "#2b7cc9",
+            "#161b26",
+            "#692530",
+            "#cdd7e6"
+          ],
+          "overrides": {
+            "松石绿": "#2b7cc9",
+            "铁灰": "#a7b4c9"
+          }
+        },
+        {
+          "id": "resin",
+          "name": "素模灰阶",
+          "desc": "雕塑灰模审形",
+          "swatches": [
+            "#8f939e",
+            "#636875",
+            "#b8bcc7",
+            "#d8dbe3"
+          ],
+          "overrides": {
+            "松石绿": "#808591",
+            "炭黑": "#585d69",
+            "酒红": "#6c707d",
+            "深枣红": "#5c606c",
+            "朱红": "#888d99",
+            "杏肤色": "#aeb3bf",
+            "暖白": "#dadde6",
+            "金黄": "#c4c8d4",
+            "铁灰": "#747985",
+            "草履棕": "#9196a3",
+            "樱粉": "#a1a6b3"
+          }
+        }
+      ],
+      "callouts": [
+        {
+          "node": "H05  垂手侧粉色内耳",
+          "label": "独立樱粉内耳嵌片",
+          "side": "right"
+        },
+        {
+          "node": "F05  额头火焰纹",
+          "label": "独立额头火焰纹与斜销",
+          "side": "left"
+        },
+        {
+          "node": "E01  持刀侧耳坠",
+          "label": "日轮花札耳坠",
+          "side": "left"
+        },
+        {
+          "node": "B01  市松羽织与上衣",
+          "label": "绿黑市松格羽织",
+          "side": "right"
+        },
+        {
+          "node": "K01  弧形钝刃与定向刀茎",
+          "label": "日轮黑刀与十四辐透空镡",
+          "side": "left"
+        },
+        {
+          "node": "P01  颈部大销",
+          "label": "全插销骨架系统",
+          "side": "right"
+        }
+      ],
+      "offsetsGrouped": {
+        "A01  持刀右臂（手袖一体）": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "A02  自然垂下的左臂（手袖一体）": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "B01  市松羽织与上衣": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B02  黑裤与白绑腿": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B03  持刀侧脚与草履": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "B04  垂手侧脚与草履": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "B05  白腰带与灰扣": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B06  白胸袋": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B07  白立领与发梢": [
+          0.0,
+          44.0,
+          -8.0
+        ],
+        "B08  上排金扣": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B09  中排金扣": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "B10  下排金扣": [
+          0.0,
+          4.0,
+          0.0
+        ],
+        "E01  持刀侧耳坠": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "E02  垂手侧耳坠": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "F01  肤色眉骨面壳": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F02  双眼与鼻尖连片": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F04  九齿笑口连片": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "F05  额头火焰纹": [
+          0.0,
+          44.0,
+          42.0
+        ],
+        "H01  酒红头发与长耳": [
+          0.0,
+          44.0,
+          -8.0
+        ],
+        "H04  持刀侧粉色内耳": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "H05  垂手侧粉色内耳": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "H06  持刀侧小耳朵": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "H07  垂手侧小耳朵": [
+          36.0,
+          10.0,
+          10.0
+        ],
+        "K01  弧形钝刃与定向刀茎": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "K02  十四辐透空刀镡与刀鎺": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "K03  朱红菱纹缠柄": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "K04  可拆尾帽与侧挡键": [
+          -36.0,
+          10.0,
+          10.0
+        ],
+        "P01  颈部大销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P02  腰部大销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P03  持刀侧肩销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P04  垂手侧肩销": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P05  面壳定位销 1": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P06  面壳定位销 2": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P07  面壳定位销 3": [
+          0.0,
+          14.0,
+          -18.0
+        ],
+        "P08  火焰纹隐藏斜销": [
+          0.0,
+          14.0,
+          -18.0
+        ]
+      },
+      "offsetsExploded": {
+        "A01  持刀右臂（手袖一体）": [
+          -44.0,
+          24.0,
+          11.5
+        ],
+        "A02  自然垂下的左臂（手袖一体）": [
+          44.0,
+          24.0,
+          11.5
+        ],
+        "B01  市松羽织与上衣": [
+          0.0,
+          24.0,
+          0.0
+        ],
+        "B02  黑裤与白绑腿": [
+          0.0,
+          -4.0,
+          0.0
+        ],
+        "B03  持刀侧脚与草履": [
+          -98.0,
+          42.0,
+          42.0
+        ],
+        "B04  垂手侧脚与草履": [
+          98.0,
+          42.0,
+          42.0
+        ],
+        "B05  白腰带与灰扣": [
+          0.0,
+          12.0,
+          16.0
+        ],
+        "B06  白胸袋": [
+          0.0,
+          28.0,
+          34.0
+        ],
+        "B07  白立领与发梢": [
+          0.0,
+          58.0,
+          -12.0
+        ],
+        "B08  上排金扣": [
+          0.0,
+          28.0,
+          38.0
+        ],
+        "B09  中排金扣": [
+          0.0,
+          28.0,
+          34.0
+        ],
+        "B10  下排金扣": [
+          0.0,
+          28.0,
+          30.0
+        ],
+        "E01  持刀侧耳坠": [
+          -98.0,
+          42.0,
+          42.0
+        ],
+        "E02  垂手侧耳坠": [
+          98.0,
+          42.0,
+          42.0
+        ],
+        "F01  肤色眉骨面壳": [
+          0.0,
+          58.0,
+          44.0
+        ],
+        "F02  双眼与鼻尖连片": [
+          0.0,
+          58.0,
+          68.0
+        ],
+        "F04  九齿笑口连片": [
+          0.0,
+          48.0,
+          64.0
+        ],
+        "F05  额头火焰纹": [
+          8.48,
+          66.0,
+          76.0
+        ],
+        "H01  酒红头发与长耳": [
+          0.0,
+          58.0,
+          -12.0
+        ],
+        "H04  持刀侧粉色内耳": [
+          -98.0,
+          42.0,
+          42.0
+        ],
+        "H05  垂手侧粉色内耳": [
+          98.0,
+          42.0,
+          42.0
+        ],
+        "H06  持刀侧小耳朵": [
+          -98.0,
+          42.0,
+          42.0
+        ],
+        "H07  垂手侧小耳朵": [
+          98.0,
+          42.0,
+          42.0
+        ],
+        "K01  弧形钝刃与定向刀茎": [
+          -98.0,
+          42.0,
+          42.0
+        ],
+        "K02  十四辐透空刀镡与刀鎺": [
+          -86.0,
+          30.0,
+          34.0
+        ],
+        "K03  朱红菱纹缠柄": [
+          -82.0,
+          18.0,
+          24.0
+        ],
+        "K04  可拆尾帽与侧挡键": [
+          -74.0,
+          4.0,
+          12.0
+        ],
+        "P01  颈部大销": [
+          0.0,
+          17.85,
+          16.0
+        ],
+        "P02  腰部大销": [
+          0.0,
+          -5.89,
+          16.0
+        ],
+        "P03  持刀侧肩销": [
+          -15.04,
+          8.25,
+          -22.0
+        ],
+        "P04  垂手侧肩销": [
+          15.04,
+          8.25,
+          -22.0
+        ],
+        "P05  面壳定位销 1": [
+          -8.8,
+          47.62,
+          22.0
+        ],
+        "P06  面壳定位销 2": [
+          8.8,
+          47.62,
+          22.0
+        ],
+        "P07  面壳定位销 3": [
+          0.0,
+          27.15,
+          22.0
+        ],
+        "P08  火焰纹隐藏斜销": [
+          4.39,
+          64.0,
+          60.0
+        ]
+      },
+      "parts": [
+        {
+          "nodeName": "A01  持刀右臂（手袖一体）",
+          "code": "A01",
+          "label": "持刀右臂（手袖一体）",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "08 盘",
+          "filament": "炭黑、松石绿、杏肤色",
+          "tip": "保留指间开窗护圈，肩销 P03 水平插入上衣。刀柄从拇指一侧向小指侧穿入。",
+          "minWallMm": "1.141",
+          "sizeMm": [
+            25.24,
+            29.88,
+            34.83
+          ],
+          "centerMm": [
+            -30.98,
+            51.02,
+            8.64
+          ],
+          "materials": [
+            "松石绿",
+            "炭黑",
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "A02  自然垂下的左臂（手袖一体）",
+          "code": "A02",
+          "label": "自然垂下的左臂（手袖一体）",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "09 盘",
+          "filament": "炭黑、松石绿、杏肤色",
+          "tip": "手指朝下、拇指在前，对准左肩销 P04 水平推入。",
+          "minWallMm": "1.268",
+          "sizeMm": [
+            20.62,
+            36.26,
+            18.0
+          ],
+          "centerMm": [
+            28.5,
+            47.6,
+            0.2
+          ],
+          "materials": [
+            "松石绿",
+            "炭黑",
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "B01  市松羽织与上衣",
+          "code": "B01",
+          "label": "市松羽织与上衣",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "04 盘",
+          "filament": "炭黑、松石绿",
+          "tip": "领口朝下打印。先装衣领、腰带、胸袋和三颗金扣，再接腰、肩及颈部插销。",
+          "minWallMm": "1.017",
+          "sizeMm": [
+            60.49,
+            45.37,
+            40.92
+          ],
+          "centerMm": [
+            0.01,
+            44.06,
+            -1.53
+          ],
+          "materials": [
+            "松石绿",
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "B02  黑裤与白绑腿",
+          "code": "B02",
+          "label": "黑裤与白绑腿",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "03 盘",
+          "filament": "炭黑、暖白",
+          "tip": "腰平面朝下。腰销连接上衣，脚踝孔接两只鞋的 D 形销。",
+          "minWallMm": "2.096",
+          "sizeMm": [
+            48.89,
+            28.44,
+            32.15
+          ],
+          "centerMm": [
+            0.08,
+            20.93,
+            1.47
+          ],
+          "materials": [
+            "炭黑",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "B03  持刀侧脚与草履",
+          "code": "B03",
+          "label": "持刀侧脚与草履",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "02 盘",
+          "filament": "杏肤色、草履棕",
+          "tip": "鞋底贴盘。D 形销平边朝身体外侧，沿脚踝直推到白绑腿底部。",
+          "minWallMm": "1.170",
+          "sizeMm": [
+            17.61,
+            14.22,
+            24.61
+          ],
+          "centerMm": [
+            -15.03,
+            7.11,
+            3.01
+          ],
+          "materials": [
+            "草履棕",
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "B04  垂手侧脚与草履",
+          "code": "B04",
+          "label": "垂手侧脚与草履",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "02 盘",
+          "filament": "杏肤色、草履棕",
+          "tip": "鞋底贴盘。D 形销平边朝身体外侧，沿脚踝直推到白绑腿底部。",
+          "minWallMm": "1.625",
+          "sizeMm": [
+            18.95,
+            14.0,
+            24.66
+          ],
+          "centerMm": [
+            14.77,
+            7.0,
+            3.23
+          ],
+          "materials": [
+            "草履棕",
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "B05  白腰带与灰扣",
+          "code": "B05",
+          "label": "白腰带与灰扣",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "05 盘",
+          "filament": "暖白、铁灰",
+          "tip": "平背贴盘，灰色扣针根部在持刀侧。沿正面腰带槽直推至背面止挡。",
+          "minWallMm": "1.221",
+          "sizeMm": [
+            28.48,
+            6.46,
+            9.08
+          ],
+          "centerMm": [
+            0.8,
+            39.64,
+            15.22
+          ],
+          "materials": [
+            "铁灰",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "B06  白胸袋",
+          "code": "B06",
+          "label": "白胸袋",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "05 盘",
+          "filament": "暖白",
+          "tip": "平背贴盘，正面看袋口窄端朝上。由正面推入垂手侧胸袋槽。",
+          "minWallMm": "1.930",
+          "sizeMm": [
+            5.57,
+            3.63,
+            5.68
+          ],
+          "centerMm": [
+            7.61,
+            56.38,
+            12.06
+          ],
+          "materials": [
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "B07  白立领与发梢",
+          "code": "B07",
+          "label": "白立领与发梢",
+          "group": "head",
+          "groupLabel": "发壳与头雕",
+          "plate": "06 盘",
+          "filament": "暖白、酒红",
+          "tip": "酒红平面贴盘，酒红朝头顶，白色短边向下。装头前从正面直推至挡面。",
+          "minWallMm": "1.047",
+          "sizeMm": [
+            17.73,
+            4.97,
+            11.19
+          ],
+          "centerMm": [
+            0.08,
+            64.32,
+            12.91
+          ],
+          "materials": [
+            "暖白",
+            "酒红"
+          ]
+        },
+        {
+          "nodeName": "B08  上排金扣",
+          "code": "B08",
+          "label": "上排金扣",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "07 盘",
+          "filament": "金黄",
+          "tip": "平背贴盘。背部 D 形平边朝腰带，正面由上至下第一孔，推至止挡。",
+          "minWallMm": "1.876",
+          "sizeMm": [
+            3.26,
+            3.37,
+            4.6
+          ],
+          "centerMm": [
+            0.7,
+            58.83,
+            13.02
+          ],
+          "materials": [
+            "金黄"
+          ]
+        },
+        {
+          "nodeName": "B09  中排金扣",
+          "code": "B09",
+          "label": "中排金扣",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "07 盘",
+          "filament": "金黄",
+          "tip": "平背贴盘。背部 D 形平边朝腰带，正面由上至下第二孔，推至止挡。",
+          "minWallMm": "2.326",
+          "sizeMm": [
+            3.36,
+            3.47,
+            4.67
+          ],
+          "centerMm": [
+            0.58,
+            52.66,
+            15.0
+          ],
+          "materials": [
+            "金黄"
+          ]
+        },
+        {
+          "nodeName": "B10  下排金扣",
+          "code": "B10",
+          "label": "下排金扣",
+          "group": "torso",
+          "groupLabel": "躯干与衣装",
+          "plate": "07 盘",
+          "filament": "金黄",
+          "tip": "平背贴盘。背部 D 形平边朝腰带，正面由上至下第三孔，推至止挡。",
+          "minWallMm": "2.398",
+          "sizeMm": [
+            3.42,
+            3.55,
+            4.13
+          ],
+          "centerMm": [
+            0.73,
+            46.02,
+            16.78
+          ],
+          "materials": [
+            "金黄"
+          ]
+        },
+        {
+          "nodeName": "E01  持刀侧耳坠",
+          "code": "E01",
+          "label": "持刀侧耳坠",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "13 盘",
+          "filament": "暖白、铁灰、朱红",
+          "tip": "红日朝前，方柱向上插入耳垂底面。两边相同可互换。",
+          "minWallMm": "0.949",
+          "sizeMm": [
+            6.83,
+            17.71,
+            6.09
+          ],
+          "centerMm": [
+            -32.68,
+            76.07,
+            2.58
+          ],
+          "materials": [
+            "朱红",
+            "铁灰",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "E02  垂手侧耳坠",
+          "code": "E02",
+          "label": "垂手侧耳坠",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "13 盘",
+          "filament": "暖白、铁灰、朱红",
+          "tip": "红日朝前，方柱向上插入耳垂底面。两边相同可互换。",
+          "minWallMm": "0.949",
+          "sizeMm": [
+            6.83,
+            17.71,
+            6.09
+          ],
+          "centerMm": [
+            32.93,
+            76.07,
+            1.78
+          ],
+          "materials": [
+            "朱红",
+            "铁灰",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "F01  肤色眉骨面壳",
+          "code": "F01",
+          "label": "肤色眉骨面壳",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "10 盘",
+          "filament": "杏肤色",
+          "tip": "正面嵌 F05，背面插 P08 锁住红纹。放入 F02、F04 后，用 P05 至 P07 接发框。",
+          "minWallMm": "0.918",
+          "sizeMm": [
+            55.18,
+            43.93,
+            19.69
+          ],
+          "centerMm": [
+            -0.27,
+            92.16,
+            20.75
+          ],
+          "materials": [
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "F02  双眼与鼻尖连片",
+          "code": "F02",
+          "label": "双眼与鼻尖连片",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "11 盘",
+          "filament": "暖白、深枣红",
+          "tip": "从脸壳背面推入。鼻尖在下，两眼高光朝内。",
+          "minWallMm": "1.680",
+          "sizeMm": [
+            37.84,
+            16.14,
+            20.98
+          ],
+          "centerMm": [
+            -0.14,
+            89.08,
+            21.42
+          ],
+          "materials": [
+            "深枣红",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "F04  九齿笑口连片",
+          "code": "F04",
+          "label": "九齿笑口连片",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "12 盘",
+          "filament": "炭黑、暖白",
+          "tip": "齿尖向下，弧线朝前，从后插入。",
+          "minWallMm": "1.221",
+          "sizeMm": [
+            50.78,
+            21.08,
+            16.18
+          ],
+          "centerMm": [
+            0.1,
+            82.2,
+            19.02
+          ],
+          "materials": [
+            "炭黑",
+            "暖白"
+          ]
+        },
+        {
+          "nodeName": "F05  额头火焰纹",
+          "code": "F05",
+          "label": "额头火焰纹",
+          "group": "face",
+          "groupLabel": "面部与五官",
+          "plate": "19 盘",
+          "filament": "朱红",
+          "tip": "平背贴板。托住中段，从 F01 正面将红纹嵌入，盲孔朝里，再由背面插入斜销 P08。",
+          "minWallMm": "1.147",
+          "sizeMm": [
+            21.5,
+            13.49,
+            16.08
+          ],
+          "centerMm": [
+            15.41,
+            106.79,
+            20.69
+          ],
+          "materials": [
+            "朱红"
+          ]
+        },
+        {
+          "nodeName": "H01  酒红头发与长耳",
+          "code": "H01",
+          "label": "酒红头发与长耳",
+          "group": "head",
+          "groupLabel": "发壳与头雕",
+          "plate": "16 盘",
+          "filament": "酒红",
+          "tip": "颈口贴板。长耳外侧与头发一体。保护两侧短榫，分别装入粉色内耳与侧边小耳朵。",
+          "minWallMm": "0.860",
+          "sizeMm": [
+            86.51,
+            93.13,
+            65.72
+          ],
+          "centerMm": [
+            0.6,
+            113.43,
+            -6.46
+          ],
+          "materials": [
+            "酒红"
+          ]
+        },
+        {
+          "nodeName": "H04  持刀侧粉色内耳",
+          "code": "H04",
+          "label": "持刀侧粉色内耳",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "18 盘",
+          "filament": "樱粉",
+          "tip": "圆弧朝耳尖，平背朝 H01 耳槽。上弧向脸前方倾约 16°，下端先滑入发梢后，再轻压上弧。",
+          "minWallMm": "1.273",
+          "sizeMm": [
+            13.54,
+            24.32,
+            5.09
+          ],
+          "centerMm": [
+            -12.81,
+            141.28,
+            2.0
+          ],
+          "materials": [
+            "樱粉"
+          ]
+        },
+        {
+          "nodeName": "H05  垂手侧粉色内耳",
+          "code": "H05",
+          "label": "垂手侧粉色内耳",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "18 盘",
+          "filament": "樱粉",
+          "tip": "圆弧朝耳尖，平背朝 H01 耳槽。上弧向脸前方倾约 16°，下端先滑入发梢后，再轻压上弧。",
+          "minWallMm": "1.310",
+          "sizeMm": [
+            13.81,
+            25.23,
+            5.59
+          ],
+          "centerMm": [
+            14.64,
+            140.7,
+            2.25
+          ],
+          "materials": [
+            "樱粉"
+          ]
+        },
+        {
+          "nodeName": "H06  持刀侧小耳朵",
+          "code": "H06",
+          "label": "持刀侧小耳朵",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "20 盘",
+          "filament": "杏肤色",
+          "tip": "平背贴板，底部方孔留给耳坠。先把背槽对准酒红短榫，再压入耳坠。",
+          "minWallMm": "1.019",
+          "sizeMm": [
+            9.19,
+            12.04,
+            8.84
+          ],
+          "centerMm": [
+            -32.17,
+            88.07,
+            0.69
+          ],
+          "materials": [
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "H07  垂手侧小耳朵",
+          "code": "H07",
+          "label": "垂手侧小耳朵",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "20 盘",
+          "filament": "杏肤色",
+          "tip": "平背贴板，底部方孔留给耳坠。先把背槽对准酒红短榫，再压入耳坠。",
+          "minWallMm": "1.125",
+          "sizeMm": [
+            9.44,
+            11.67,
+            8.5
+          ],
+          "centerMm": [
+            32.65,
+            87.88,
+            0.03
+          ],
+          "materials": [
+            "杏肤色"
+          ]
+        },
+        {
+          "nodeName": "K01  弧形钝刃与定向刀茎",
+          "code": "K01",
+          "label": "弧形钝刃与定向刀茎",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "14 盘",
+          "filament": "炭黑",
+          "tip": "对齐刀茎大倒角，从灰色凸台一面穿过 K02，再插入 K03 上端约 8.2 mm。",
+          "minWallMm": "0.894",
+          "sizeMm": [
+            21.65,
+            64.2,
+            29.47
+          ],
+          "centerMm": [
+            -45.86,
+            75.65,
+            32.18
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "K02  十四辐透空刀镡与刀鎺",
+          "code": "K02",
+          "label": "十四辐透空刀镡与刀鎺",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "14 盘",
+          "filament": "炭黑、铁灰",
+          "tip": "灰色凸台朝刀尖，黑色平底贴刀柄。对准大倒角，过孔单边留 0.18 mm。",
+          "minWallMm": "1.009",
+          "sizeMm": [
+            17.46,
+            10.34,
+            16.99
+          ],
+          "centerMm": [
+            -38.92,
+            52.56,
+            22.53
+          ],
+          "materials": [
+            "炭黑",
+            "铁灰"
+          ]
+        },
+        {
+          "nodeName": "K03  朱红菱纹缠柄",
+          "code": "K03",
+          "label": "朱红菱纹缠柄",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "15 盘",
+          "filament": "炭黑、朱红",
+          "tip": "先与 K01、K02 组成刀身。带缺口一端从拇指侧向下穿过掌心，缺口朝掌背。掌心不施胶。",
+          "minWallMm": "1.007",
+          "sizeMm": [
+            12.23,
+            21.33,
+            14.0
+          ],
+          "centerMm": [
+            -35.7,
+            42.44,
+            18.07
+          ],
+          "materials": [
+            "炭黑",
+            "朱红"
+          ]
+        },
+        {
+          "nodeName": "K04  可拆尾帽与侧挡键",
+          "code": "K04",
+          "label": "可拆尾帽与侧挡键",
+          "group": "arms",
+          "groupLabel": "双臂与兵器",
+          "plate": "14 盘",
+          "filament": "炭黑、铁灰",
+          "tip": "从小指下方沿柄轴推入，黑侧挡键对准柄端缺口，短销插入约 5 mm。拆刀先拔尾帽，勿粘死。",
+          "minWallMm": "0.963",
+          "sizeMm": [
+            9.49,
+            8.91,
+            7.99
+          ],
+          "centerMm": [
+            -33.57,
+            34.35,
+            14.13
+          ],
+          "materials": [
+            "炭黑",
+            "铁灰"
+          ]
+        },
+        {
+          "nodeName": "P01  颈部大销",
+          "code": "P01",
+          "label": "颈部大销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "平放打印，倒角端先入，销的两端通用。",
+          "minWallMm": "7.400",
+          "sizeMm": [
+            10.21,
+            18.0,
+            7.4
+          ],
+          "centerMm": [
+            0.0,
+            66.8,
+            0.0
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P02  腰部大销",
+          "code": "P02",
+          "label": "腰部大销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "平放打印，倒角端先入，销的两端通用。",
+          "minWallMm": "7.400",
+          "sizeMm": [
+            10.21,
+            18.0,
+            7.4
+          ],
+          "centerMm": [
+            0.0,
+            35.15,
+            0.0
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P03  持刀侧肩销",
+          "code": "P03",
+          "label": "持刀侧肩销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "平放打印，倒角端先入，销的两端通用。",
+          "minWallMm": "5.800",
+          "sizeMm": [
+            14.0,
+            5.8,
+            6.61
+          ],
+          "centerMm": [
+            -18.8,
+            54.0,
+            -0.72
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P04  垂手侧肩销",
+          "code": "P04",
+          "label": "垂手侧肩销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "平放打印，倒角端先入，销的两端通用。",
+          "minWallMm": "5.800",
+          "sizeMm": [
+            14.0,
+            5.8,
+            6.61
+          ],
+          "centerMm": [
+            18.8,
+            54.0,
+            -0.72
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P05  面壳定位销 1",
+          "code": "P05",
+          "label": "面壳定位销 1",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "三根同规格。先装入面壳，再同时对齐发框上的孔。",
+          "minWallMm": "3.792",
+          "sizeMm": [
+            3.99,
+            3.99,
+            10.0
+          ],
+          "centerMm": [
+            -11.0,
+            106.5,
+            10.88
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P06  面壳定位销 2",
+          "code": "P06",
+          "label": "面壳定位销 2",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "三根同规格。先装入面壳，再同时对齐发框上的孔。",
+          "minWallMm": "3.792",
+          "sizeMm": [
+            3.99,
+            3.99,
+            10.0
+          ],
+          "centerMm": [
+            11.0,
+            106.5,
+            10.88
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P07  面壳定位销 3",
+          "code": "P07",
+          "label": "面壳定位销 3",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "01 盘",
+          "filament": "炭黑",
+          "tip": "三根同规格。先装入面壳，再同时对齐发框上的孔。",
+          "minWallMm": "3.792",
+          "sizeMm": [
+            3.99,
+            3.99,
+            10.0
+          ],
+          "centerMm": [
+            0.0,
+            79.2,
+            10.88
+          ],
+          "materials": [
+            "炭黑"
+          ]
+        },
+        {
+          "nodeName": "P08  火焰纹隐藏斜销",
+          "code": "P08",
+          "label": "火焰纹隐藏斜销",
+          "group": "pins",
+          "groupLabel": "内部插销",
+          "plate": "19 盘",
+          "filament": "朱红",
+          "tip": "长平面贴板，剪净底边。两端相同。将 F05 压平后由 F01 背面沿斜孔推入，留在背面以下。",
+          "minWallMm": "1.482",
+          "sizeMm": [
+            8.23,
+            2.03,
+            10.69
+          ],
+          "centerMm": [
+            7.98,
+            110.06,
+            16.48
+          ],
+          "materials": [
+            "朱红"
+          ]
+        }
+      ],
+      "plates": [
+        {
+          "plate": "00 盘",
+          "title": "试孔与三档试销",
+          "parts": "T01、T02、T03、T04、T05、T06、T07、T08",
+          "partCodes": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08"
+          ],
+          "colors": "炭黑",
+          "weight": "6.76 g",
+          "time": "0:43",
+          "note": "先取中间的 T04、T07 试插。"
+        },
+        {
+          "plate": "01 盘",
+          "title": "颈、腰、肩和面销",
+          "parts": "P01、P02、P03、P04、P05、P06、P07",
+          "partCodes": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07"
+          ],
+          "colors": "炭黑",
+          "weight": "3.92 g",
+          "time": "0:29",
+          "note": "大销、小销平放。面销有底边，先剪边。"
+        },
+        {
+          "plate": "02 盘",
+          "title": "双脚与草履",
+          "parts": "B03、B04",
+          "partCodes": [
+            "B03",
+            "B04"
+          ],
+          "colors": "杏肤色 + 草履棕",
+          "weight": "8.34 g",
+          "time": "1:07",
+          "note": "鞋底贴盘，D 销朝上。"
+        },
+        {
+          "plate": "03 盘",
+          "title": "黑裤与白绑腿",
+          "parts": "B02",
+          "partCodes": [
+            "B02"
+          ],
+          "colors": "炭黑 + 暖白",
+          "weight": "14.67 g",
+          "time": "1:17",
+          "note": "腰口朝下，踝孔朝上。"
+        },
+        {
+          "plate": "04 盘",
+          "title": "市松羽织与上衣",
+          "parts": "B01",
+          "partCodes": [
+            "B01"
+          ],
+          "colors": "炭黑 + 松石绿",
+          "weight": "46.19 g",
+          "time": "5:03",
+          "note": "领口朝下。剪开胸前枝条，逐段清带槽、胸袋和领槽。"
+        },
+        {
+          "plate": "05 盘",
+          "title": "腰带与胸袋",
+          "parts": "B05、B06",
+          "partCodes": [
+            "B05",
+            "B06"
+          ],
+          "colors": "暖白 + 铁灰",
+          "weight": "3.94 g",
+          "time": "0:28",
+          "note": "腰带和胸袋平背朝下。"
+        },
+        {
+          "plate": "06 盘",
+          "title": "立领与发梢",
+          "parts": "B07",
+          "partCodes": [
+            "B07"
+          ],
+          "colors": "暖白 + 酒红",
+          "weight": "1.21 g",
+          "time": "0:14",
+          "note": "酒红平面朝下。"
+        },
+        {
+          "plate": "07 盘",
+          "title": "上中下三颗金扣",
+          "parts": "B08、B09、B10",
+          "partCodes": [
+            "B08",
+            "B09",
+            "B10"
+          ],
+          "colors": "金黄",
+          "weight": "0.15 g",
+          "time": "0:08",
+          "note": "左至右为上、中、下扣。沿底边剪开。"
+        },
+        {
+          "plate": "08 盘",
+          "title": "持刀右臂连手",
+          "parts": "A01",
+          "partCodes": [
+            "A01"
+          ],
+          "colors": "炭黑 + 松石绿 + 杏肤色",
+          "weight": "31.27 g",
+          "time": "3:39",
+          "note": "肩底朝下。握袖筒剪肩底分支。保留指间带三个窗的黑色护圈。"
+        },
+        {
+          "plate": "09 盘",
+          "title": "垂放左臂连手",
+          "parts": "A02",
+          "partCodes": [
+            "A02"
+          ],
+          "colors": "炭黑 + 松石绿 + 杏肤色",
+          "weight": "22.88 g",
+          "time": "2:40",
+          "note": "肩底朝下。只剪肩底树枝，保护拇指。"
+        },
+        {
+          "plate": "10 盘",
+          "title": "肤色面壳与眉骨",
+          "parts": "F01",
+          "partCodes": [
+            "F01"
+          ],
+          "colors": "杏肤色",
+          "weight": "12.92 g",
+          "time": "1:32",
+          "note": "面朝上。托厚外缘，保护笑口旁的细边。"
+        },
+        {
+          "plate": "11 盘",
+          "title": "双眼与鼻尖连片",
+          "parts": "F02",
+          "partCodes": [
+            "F02"
+          ],
+          "colors": "暖白 + 深枣红",
+          "weight": "11.58 g",
+          "time": "1:23",
+          "note": "从白色背条下取件，保护眼面。"
+        },
+        {
+          "plate": "12 盘",
+          "title": "九齿笑口连片",
+          "parts": "F04",
+          "partCodes": [
+            "F04"
+          ],
+          "colors": "炭黑 + 暖白",
+          "weight": "13.19 g",
+          "time": "1:59",
+          "note": "托住背条，避开笑线两端和齿尖。"
+        },
+        {
+          "plate": "13 盘",
+          "title": "一对耳坠",
+          "parts": "E01、E02",
+          "partCodes": [
+            "E01",
+            "E02"
+          ],
+          "colors": "暖白 + 铁灰 + 朱红",
+          "weight": "2.42 g",
+          "time": "0:23",
+          "note": "平背贴盘。优先在此盘验证暂停换料。"
+        },
+        {
+          "plate": "14 盘",
+          "title": "刀身、刀镡、尾帽",
+          "parts": "K01、K02、K04",
+          "partCodes": [
+            "K01",
+            "K02",
+            "K04"
+          ],
+          "colors": "炭黑 + 铁灰",
+          "weight": "4.12 g",
+          "time": "0:32",
+          "note": "刀身平放。托刀背，勿捏辐条。"
+        },
+        {
+          "plate": "15 盘",
+          "title": "菱纹刀柄",
+          "parts": "K03",
+          "partCodes": [
+            "K03"
+          ],
+          "colors": "炭黑 + 朱红",
+          "weight": "9.68 g",
+          "time": "1:04",
+          "note": "竖放，沿底边剪开。保留柄端缺口。"
+        },
+        {
+          "plate": "16 盘",
+          "title": "酒红头壳与长耳",
+          "parts": "H01",
+          "partCodes": [
+            "H01"
+          ],
+          "colors": "酒红",
+          "weight": "56.42 g",
+          "time": "5:11",
+          "note": "颈口朝下。托住后脑，剪净面窗、发梢及侧耳槽的树枝，保留两侧短榫。"
+        },
+        {
+          "plate": "18 盘",
+          "title": "两片粉色内耳",
+          "parts": "H04、H05",
+          "partCodes": [
+            "H04",
+            "H05"
+          ],
+          "colors": "樱粉",
+          "weight": "1.71 g",
+          "time": "0:17",
+          "note": "平背贴板。左边 H04，右边 H05。从圆弧下方托起。"
+        },
+        {
+          "plate": "19 盘",
+          "title": "火焰纹与斜销",
+          "parts": "F05、P08",
+          "partCodes": [
+            "F05",
+            "P08"
+          ],
+          "colors": "朱红",
+          "weight": "0.76 g",
+          "time": "0:14",
+          "note": "左 F05 平背贴板，右 P08 横放。斜销有底边，放凉后剪净。"
+        },
+        {
+          "plate": "20 盘",
+          "title": "两只侧耳",
+          "parts": "H06、H07",
+          "partCodes": [
+            "H06",
+            "H07"
+          ],
+          "colors": "杏肤色",
+          "weight": "0.92 g",
+          "time": "0:16",
+          "note": "沿用 10 盘面壳的同一卷杏肤色。平背贴板，左 H06、右 H07。握厚耳廓取件，清理背槽和底孔。"
+        }
+      ],
+      "filamentSummary": [
+        {
+          "name": "炭黑",
+          "hex": "#1D2023",
+          "grams": "91.81",
+          "plates": "00 盘、01 盘、03 盘、04 盘、08 盘、09 盘、12 盘、14 盘、15 盘"
+        },
+        {
+          "name": "酒红",
+          "hex": "#702E39",
+          "grams": "56.91",
+          "plates": "16 盘"
+        },
+        {
+          "name": "松石绿",
+          "hex": "#208462",
+          "grams": "33.10",
+          "plates": ""
+        },
+        {
+          "name": "暖白",
+          "hex": "#F7F5EF",
+          "grams": "24.57",
+          "plates": "05 盘、06 盘、11 盘、13 盘"
+        },
+        {
+          "name": "杏肤色",
+          "hex": "#F4BF91",
+          "grams": "22.21",
+          "plates": "02 盘、10 盘、20 盘"
+        },
+        {
+          "name": "草履棕",
+          "hex": "#B78C59",
+          "grams": "5.18",
+          "plates": ""
+        },
+        {
+          "name": "朱红",
+          "hex": "#B6242D",
+          "grams": "4.40",
+          "plates": "19 盘"
+        },
+        {
+          "name": "深枣红",
+          "hex": "#541F2B",
+          "grams": "3.14",
+          "plates": ""
+        },
+        {
+          "name": "铁灰",
+          "hex": "#67696B",
+          "grams": "3.12",
+          "plates": ""
+        },
+        {
+          "name": "樱粉",
+          "hex": "#F3A5AD",
+          "grams": "1.71",
+          "plates": "18 盘"
+        },
+        {
+          "name": "金黄",
+          "hex": "#D9A23D",
+          "grams": "0.15",
+          "plates": "07 盘"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/tanjiro-turnaround.webp",
+        "title": "LABUBU × 灶门炭治郎 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 绿黑市松格羽织 + 花札耳坠",
+        "downloadUrl": "./downloads/tanjiro-turnaround.jpg",
+        "downloadSize": "237 KB",
+        "palette": [
+          "#208462",
+          "#702e39",
+          "#1d2023",
+          "#b6242d",
+          "#f4bf91"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "hero",
+          "title": "160mm 彩色成品渲染正面",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-hero.webp",
+          "desc": "肤色浮雕眉骨 + 11 色 PLA 分色直出，呈现细腻手工潮玩质感。"
+        },
+        {
+          "id": "3view",
+          "title": "A3 1:1 插销装配三视尺寸图",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-3view.webp",
+          "desc": "精确标注总高 160.00 mm × 宽 100.54 mm × 深 86.24 mm 与接缝基准。"
+        },
+        {
+          "id": "head",
+          "title": "头部拆件总览（内耳/侧耳/火焰纹）",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-head.webp",
+          "desc": "独立樱粉内耳、两侧小耳、额头火焰纹与隐藏斜销一图看清。"
+        },
+        {
+          "id": "exp",
+          "title": "全身 35 件插销装配分解示意",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-explode.webp",
+          "desc": "大销、肩销、面销、十四辐透空刀镡全结构分解路线。"
+        },
+        {
+          "id": "plates",
+          "title": "20 盘换料顺序优化清单",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-plates.webp",
+          "desc": "按推荐顺序打印可将盘间换卷从 25 次缩减至 15 次。"
+        },
+        {
+          "id": "face",
+          "title": "肤色眉骨斜侧微距渲染",
+          "edition": "市松正统",
+          "src": "./images/tanjiro-prod-face.webp",
+          "desc": "一体浮雕杏肤色眉骨，过渡自然无拼接缝隙。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "插销装配图册（16 页高清 PDF）",
+          "format": "PDF",
+          "size": "34.8 MB",
+          "url": "./downloads/tanjiro-v5-blueprint.pdf",
+          "filename": "灶门炭治郎-V5-X2D插销装配图册.pdf",
+          "desc": "A3 等比例三视图、逐盘装料表、拆支撑指引与头部/刀柄装配图解"
+        },
+        {
+          "title": "拓竹 X2D 全套 20 盘 3MF 工程包",
+          "format": "3MF ZIP",
+          "size": "24.9 MB",
+          "url": "./downloads/tanjiro-v5-3mf-kit.zip",
+          "filename": "灶门炭治郎-V5-X2D全套20盘3MF工程.zip",
+          "desc": "00_Fit 至 20 盘完整 3MF 工程 + 换料清单图 + CSV + 先读我"
+        },
+        {
+          "title": "20 盘换料清单与尺寸壁厚包",
+          "format": "BOM ZIP",
+          "size": "3.5 MB",
+          "url": "./downloads/tanjiro-v5-bom.zip",
+          "filename": "灶门炭治郎-V5-20盘换料清单与尺寸表.zip",
+          "desc": "含换料清单 PNG、A3 三视尺寸图 PNG、分色备料与零件壁厚 CSV"
+        },
+        {
+          "title": "轻量化 3D 预览彩模（GLB）",
+          "format": "GLB",
+          "size": "3.9 MB",
+          "url": "./models/tanjiro-v5.glb",
+          "filename": "灶门炭治郎-V5-3D彩模.glb",
+          "desc": "35 个独立分件彩模，兼容 Blender / Web / 手机端查看"
+        },
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "237 KB",
+          "url": "./downloads/tanjiro-turnaround.jpg",
+          "filename": "灶门炭治郎-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 炭治郎 3D 建模三视图",
+          "src": "./images/tanjiro-turnaround.webp",
+          "kind": "turnaround"
+        },
+        {
+          "id": "hero",
+          "title": "V5 彩色成品渲染正面",
+          "src": "./images/tanjiro-prod-hero.webp",
+          "kind": "render"
+        },
+        {
+          "id": "3view",
+          "title": "160mm A3 等比例三视尺寸图",
+          "src": "./images/tanjiro-prod-3view.webp",
+          "kind": "blueprint"
+        }
+      ]
+    },
+    {
+      "id": "akaza",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "upper",
+      "rankKanji": "叁",
+      "rankLabel": "上弦之叁",
+      "name": "猗窝座",
+      "enName": "AKAZA",
+      "subtitle": "破坏杀 · 玫粉短刺发 · 金边紫马甲三视图",
+      "tagline": "玫红短刺发壳 · 藏蓝武纹字瞳 · 暗紫金边短袍与红珠腕踝饰",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#eb5879",
+      "accent2": "#38a89d",
+      "sizeMm": [
+        112.0,
+        160.0,
+        78.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 15 盘",
+        "colors": 9,
+        "weight": "预计 230 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "玫红短刺发壳与粉耳衬",
+          "detail": "饱满层次感刺毛发雕配高对比浅粉内耳，适配双喷头分区打印。"
+        },
+        {
+          "title": "破坏杀藏蓝面纹与金黄字瞳",
+          "detail": "额头与面颊对称藏蓝刺青，左右字瞳刻「上弦」「叁」，保留九齿笑线。"
+        },
+        {
+          "title": "暗紫金边马甲 × 青翠腰绳 × 念珠腕踝",
+          "detail": "暗紫无袖背心镶古金滚边、翡翠青编织腰绳配白色武道宽裤与绯红念珠。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/akaza-turnaround.webp",
+        "title": "LABUBU × 上弦之叁 · 猗窝座 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 玫红刺发 + 藏蓝刺青 + 暗紫金边马甲",
+        "downloadUrl": "./downloads/akaza-turnaround.jpg",
+        "downloadSize": "270 KB",
+        "palette": [
+          "#e24d6e",
+          "#253752",
+          "#562b7c",
+          "#2a9d8f",
+          "#f2cb38"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "上弦之叁 · 猗窝座 设计原画三视图（3D 建模中）",
+          "edition": "标准破坏杀配色",
+          "src": "./images/akaza-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "270 KB",
+          "url": "./downloads/akaza-turnaround.jpg",
+          "filename": "上弦之叁-猗窝座-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 猗窝座 3D 建模三视图",
+          "src": "./images/akaza-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
+    },
+    {
+      "id": "nezuko",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "slayer",
+      "rankKanji": "祢",
+      "rankLabel": "鬼杀队",
+      "name": "灶门祢豆子",
+      "enName": "NEZUKO KAMADO",
+      "subtitle": "血鬼术 · 爆血 · 竹筒麻叶纹和服三视图",
+      "tagline": "墨黑炽橙波浪长发 · 翡翠竹筒与樱粉麻叶纹和服 · 3D 分件排期中",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#f28ab2",
+      "accent2": "#63b468",
+      "sizeMm": [
+        102.0,
+        160.0,
+        76.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 16 盘",
+        "colors": 9,
+        "weight": "预计 210 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "墨黑波浪长发 × 炽橙发梢",
+          "detail": "波浪发梢分色接缝沿卷度自然过渡，附左耳樱粉蝴蝶结独立小件。"
+        },
+        {
+          "title": "翡翠竹筒与绯红系带",
+          "detail": "竹节凸环独立插接，卡位贴合面部腮弧，避免遮挡樱粉圆瞳。"
+        },
+        {
+          "title": "麻叶纹粉和服 × 红白市松腰带",
+          "detail": "黑色羽织外罩 + 浮雕麻叶纹粉色和服 + 红白格腰封，层次分明。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/nezuko-turnaround.webp",
+        "title": "LABUBU × 灶门祢豆子 3D 建模三视图原稿",
+        "spec": "正视图 / 侧面 / 背面 · 麻叶纹和服 + 翡翠竹筒设定",
+        "downloadUrl": "./downloads/nezuko-turnaround.jpg",
+        "downloadSize": "232 KB",
+        "palette": [
+          "#1e1e24",
+          "#ff7a1f",
+          "#f28ab2",
+          "#63b468",
+          "#d9363e"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "设计原画三视图（3D 建模中）",
+          "edition": "标准麻叶纹配色",
+          "src": "./images/nezuko-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持预约 3D 分件加急建模与首发成品打印。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "232 KB",
+          "url": "./downloads/nezuko-turnaround.jpg",
+          "filename": "灶门祢豆子-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 祢豆子 3D 建模三视图",
+          "src": "./images/nezuko-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
+    },
+    {
+      "id": "zenitsu",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "slayer",
+      "rankKanji": "善",
+      "rankLabel": "鬼杀队",
+      "name": "我妻善逸",
+      "enName": "ZENITSU AGATSUMA",
+      "subtitle": "雷之呼吸 · 霹雳一闪 · 鳞纹羽织与雷纹日轮刀",
+      "tagline": "明黄炽橙方尾短发 · 三角鳞纹羽织 · 黑身金雷纹日轮刀三视图",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#f5c238",
+      "accent2": "#ef7d22",
+      "sizeMm": [
+        114.0,
+        160.0,
+        76.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 16 盘",
+        "colors": 8,
+        "weight": "预计 225 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "明黄渐变炽橙方尾发壳",
+          "detail": "双层块状发梢天然适配双色分区，搭配橙尖明黄兔耳与樱粉耳衬。"
+        },
+        {
+          "title": "白三角鳞纹黄橙羽织",
+          "detail": "羽织表面浮雕白色等边三角鳞纹，与米金毛绒内身独立分件插接。"
+        },
+        {
+          "title": "雷之呼吸 · 金雷纹日轮刀",
+          "detail": "墨黑刀身镶嵌贯穿金雷纹，配四瓣白底金边刀镡与白绫缠柄。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/zenitsu-turnaround.webp",
+        "title": "LABUBU × 鬼杀队 · 我妻善逸 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 黄橙方尾短发 + 三角鳞纹羽织 + 金雷纹日轮刀",
+        "downloadUrl": "./downloads/zenitsu-turnaround.jpg",
+        "downloadSize": "231 KB",
+        "palette": [
+          "#f5cc38",
+          "#ef7d22",
+          "#e8d0a0",
+          "#1d2024",
+          "#ffffff"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "鬼杀队 · 我妻善逸 设计原画三视图（3D 建模中）",
+          "edition": "雷之呼吸标准配色",
+          "src": "./images/zenitsu-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "231 KB",
+          "url": "./downloads/zenitsu-turnaround.jpg",
+          "filename": "鬼杀队-我妻善逸-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 我妻善逸 3D 建模三视图",
+          "src": "./images/zenitsu-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
+    },
+    {
+      "id": "inosuke",
+      "series": "demon-labubu",
+      "categoryTag": "160mm 分色手办",
+      "faction": "slayer",
+      "rankKanji": "猪",
+      "rankLabel": "鬼杀队",
+      "name": "嘴平伊之助",
+      "enName": "INOSUKE HASHIBIRA",
+      "subtitle": "兽之呼吸 · 猪突猛进 · 山猪头套与锯齿双日轮刀",
+      "tagline": "灰毛山猪獠牙头套 · 碧绿双瞳 · 棕毛腰裙与锯齿双日轮刀三视图",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#4da6e8",
+      "accent2": "#1fb57a",
+      "sizeMm": [
+        132.0,
+        160.0,
+        78.0
+      ],
+      "nominalHeightMm": 160.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 16 盘",
+        "colors": 8,
+        "weight": "预计 240 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "灰毛山猪獠牙头套与兔耳",
+          "detail": "立体粉鼻头、象牙白上翘獠牙与蓝瞳猪眼可独立分件插接，配灰耳樱粉内衬。"
+        },
+        {
+          "title": "兽毛鹿皮腰裙与蓝带束腰",
+          "detail": "灰毛上身衔接天蓝腰带、层叠棕毛鹿皮裙、深藏蓝灯笼裤与毛边绑腿。"
+        },
+        {
+          "title": "锯齿刃蓝灰双持日轮刀",
+          "detail": "左右双手对称持握锯齿崩口蓝灰刀刃与白布缠柄，自带可拆卸刀身卡槽。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/inosuke-turnaround.webp",
+        "title": "LABUBU × 鬼杀队 · 嘴平伊之助 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 山猪獠牙头套 + 棕毛腰裙 + 锯齿双日轮刀",
+        "downloadUrl": "./downloads/inosuke-turnaround.jpg",
+        "downloadSize": "210 KB",
+        "palette": [
+          "#858f98",
+          "#ee9fad",
+          "#2898dc",
+          "#8f5a38",
+          "#486a87"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "鬼杀队 · 嘴平伊之助 设计原画三视图（3D 建模中）",
+          "edition": "兽之呼吸标准配色",
+          "src": "./images/inosuke-turnaround.webp",
+          "desc": "已完成高清三视图定稿，支持免费下载原图与预约 3D 分件加急建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "210 KB",
+          "url": "./downloads/inosuke-turnaround.jpg",
+          "filename": "鬼杀队-嘴平伊之助-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "LABUBU × 嘴平伊之助 3D 建模三视图",
+          "src": "./images/inosuke-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
+    },
+    {
+      "id": "squirtle",
+      "series": "pokemon-life",
+      "categoryTag": "实用生活 · 存钱罐",
+      "faction": "pokemon",
+      "rankKanji": "龟",
+      "rankLabel": "宝可梦",
+      "name": "杰尼龟存钱罐",
+      "enName": "SQUIRTLE PIGGY BANK",
+      "subtitle": "水系经典 · 坐姿 Q 版 · 背壳投币口实用潮玩",
+      "tagline": "晴空蓝坐姿圆润本体 · 奶黄六边形腹甲 · 褐白双色龟壳投币存钱罐三视图",
+      "has3D": false,
+      "printReady": false,
+      "accent": "#55b4e8",
+      "accent2": "#b56c43",
+      "sizeMm": [
+        118.0,
+        150.0,
+        136.0
+      ],
+      "nominalHeightMm": 150.0,
+      "stats": {
+        "parts": "建模排期中",
+        "plates": "规划 8 盘",
+        "colors": 6,
+        "weight": "预计 280 g",
+        "time": "可预约加急建模"
+      },
+      "versions": [
+        {
+          "id": "design-v1",
+          "label": "设计三视图 V1",
+          "short": "2D",
+          "model": null,
+          "note": "高清正/侧/背三视图，拖入 .glb 即刻升级 3D 拆解"
+        }
+      ],
+      "defaultVersion": "design-v1",
+      "designNotes": [
+        {
+          "title": "坐姿晴空蓝本体与卷浪尾",
+          "detail": "圆润一体坐姿外壳配立体卷曲螺旋尾，无需复杂支架即可稳定放置桌面。"
+        },
+        {
+          "title": "奶黄六边形腹甲与大眼分件",
+          "detail": "独立奶黄腹甲板块与红褐高光双瞳插槽，零手涂即可呈现细腻立体分层。"
+        },
+        {
+          "title": "褐白双色龟壳隐藏投币口",
+          "detail": "背部红褐龟壳配奶白包边，顶部内置横向硬币投币槽，兼顾摆件颜值与存钱功能。"
+        }
+      ],
+      "designSheet": {
+        "src": "./images/squirtle-turnaround.webp",
+        "title": "宝可梦 · 坐姿杰尼龟存钱罐 3D 建模三视图原稿",
+        "spec": "正视图 / 侧视图 / 背面 · 晴空蓝坐姿本体 + 奶黄腹甲 + 背部龟壳投币口",
+        "downloadUrl": "./downloads/squirtle-turnaround.jpg",
+        "downloadSize": "171 KB",
+        "palette": [
+          "#5ab2df",
+          "#efe39d",
+          "#a25c39",
+          "#f4f4f2",
+          "#7a2c26"
+        ]
+      },
+      "finishedPhotos": [
+        {
+          "id": "turn",
+          "title": "宝可梦 · 杰尼龟存钱罐 设计原画三视图（3D 建模中）",
+          "edition": "经典水蓝标准配色",
+          "src": "./images/squirtle-turnaround.webp",
+          "desc": "已完成高清三视图定稿，含背部硬币投币口设计，支持免费下载原图与预约 3D 建模/首发成品。"
+        }
+      ],
+      "downloads": [
+        {
+          "title": "高清建模设计三视图原稿",
+          "format": "JPG",
+          "size": "171 KB",
+          "url": "./downloads/squirtle-turnaround.jpg",
+          "filename": "宝可梦-杰尼龟存钱罐-高清建模设计三视图.jpg",
+          "desc": "正/侧/背三视角高分辨率原始设计图，可直接用于参考建模"
+        }
+      ],
+      "gallery": [
+        {
+          "id": "turn",
+          "title": "宝可梦 · 杰尼龟存钱罐 3D 建模三视图",
+          "src": "./images/squirtle-turnaround.webp",
+          "kind": "turnaround"
+        }
+      ]
+    }
+  ]
+}

@@ -106,7 +106,7 @@ export class PortalController {
         <div class="mosaic-grid">${tiles}</div>
         <div class="hero-card-body">
           <div>
-            <b>鬼灭 × LABUBU 原画档案</b>
+            <b>鬼灭原画档案</b>
             <span>${demon2D.map((c) => c.name.replace('灶门', '').replace('我妻', '').replace('嘴平', '')).join(' · ')} 共 ${demon2D.length} 款</span>
           </div>
           <a href="#designs" class="hero-card-pill" id="mosaicAllLink">全部原图</a>
@@ -270,7 +270,6 @@ export class PortalController {
       card.innerHTML = `
         <div class="design-media" data-zoom-char="${ch.id}">
           <img src="${ds.src}" alt="${ds.title}">
-          <span class="design-series-tag" style="--tag-accent:${ser?.accent || ch.accent}">${ser?.shortName || ch.rankLabel} · ${ch.categoryTag || '设计稿'}</span>
           <span class="design-zoom-tag">
             <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>
             高清放大原图
@@ -278,10 +277,13 @@ export class PortalController {
         </div>
         <div class="design-body">
           <div class="design-top">
-            <span class="design-rank">${ch.rankLabel} · ${ch.enName}</span>
+            <span class="design-series-tag" style="--tag-accent:${ser?.accent || ch.accent}">${ser?.shortName || ch.rankLabel} · ${ch.categoryTag || '设计稿'}</span>
             <span class="design-swatches">${(ds.palette || []).map((c) => `<i style="background:${c}"></i>`).join('')}</span>
           </div>
-          <h3>${ch.name}</h3>
+          <div class="design-name-row">
+            <h3>${ch.name}</h3>
+            <span class="design-rank">${ch.rankLabel}</span>
+          </div>
           <p>${ds.spec}</p>
           <div class="design-actions">
             <button type="button" class="act-primary" data-act="zoom">看原图</button>
